@@ -10,6 +10,11 @@
       "maxDuration": 300,
       "memory": 1024,
       "includeFiles": "node_modules/{obsidian-headless,better-sqlite3,bindings,file-uri-to-path,commander}/**"
+    },
+    "api/partage-mcp.ts": {
+      "maxDuration": 300,
+      "memory": 1024,
+      "includeFiles": "node_modules/{obsidian-headless,better-sqlite3,bindings,file-uri-to-path,commander}/**"
     }
   },
   "rewrites": [
@@ -24,6 +29,10 @@
     {
       "source": "/p/:k/a/:op",
       "destination": "/api/partage?k=:k&op=:op"
+    },
+    {
+      "source": "/g/:k/mcp",
+      "destination": "/api/partage-mcp?k=:k"
     }
   ],
   "outputDirectory": "public"

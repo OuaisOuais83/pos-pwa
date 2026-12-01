@@ -1,0 +1,103 @@
+// Connecteur MCP en lecture seule pour une collègue :
+// https://<projet>.vercel.app/g/<CLE_DE_PARTAGE>/mcp
+// Mêmes clés et même périmètre que la page de partage : le seul dossier des
+// conditions générales et de leurs fiches. Aucun outil d'écriture.
+import type { IncomingMessage, ServerResponse } from "node:http";
+import { timingSafeEqual } from "node:crypto";
+import { z } from "zod";
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
+import { aJour, lister, lireBrut, chercher, cheminPdf, SHARED } from "../lib/partage.js";
+import { readPdf } from "../lib/pdf.js";
+
+export const config = { maxDuration: 300 };
+
+function cleValide(given: string | undefined): boolean {
+  if (!given) return false;
+  const a = Buffer.from(given);
+  let ok = false;
+  for (const k of (process.env.PARTAGE_KEYS ?? "").split(",").map((s) => s.trim()).filter((s) => s.length >= 24)) {
+    const b = Buffer.from(k);
+    if (a.length === b.length && timingSafeEqual(a, b)) ok = true;
+  }
+  return ok;
+}
+
+const INSTRUCTIONS = `Bibliothèque en lecture seule des conditions générales GPM et de leurs fiches sourcées (dossier « ${SHARED} »).
+- Chemins relatifs à ce dossier, ex : « Fiches CG/Accidents de la Vie/Accidents de la Vie 3 Exclusions.md », « Documents/CG GPM Accidents de la Vie 2026 (A.ACC26.1).pdf ».
+- Pour une question contractuelle : \`chercher\`, puis \`lire\` la fiche, et citer l'article et la page donnés par la fiche.
+- Statut des fiches (propriété maturite) : « Validé » = citations contrôlées mot pour mot et testées sur des cas réels ; « À tester » ou « Brouillon » = le dire, et vérifier dans le PDF ou le texte intégral avant de répondre.
+- Les sections « Points ambigus » et « Ce que les CG ne disent pas » doivent être signalées, jamais tranchées.
+- En cas de doute, le texte des conditions générales fait foi : le lire avec \`lire\` (PDF, paramètre \`pages\`) ou dans « Textes intégraux ».`;
+
+const txt = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
+const err = (s: string) => ({ ...txt(s), isError: true });
+
+function serveur(): McpServer {
+  const s = new McpServer({ name: "conditions-generales-gpm", version: "1.0.0" }, { instructions: INSTRUCTIONS });
+  s.tool("lister", "Liste les documents disponibles : fiches CG (avec leur statut), synthèses par produit, PDF des conditions générales, textes intégraux.", {}, async () => {
+    await aJour();
+    const docs = await lister();
+    return txt(JSON.stringify(docs.map((d) => ({ chemin: d.chemin, genre: d.genre, maturite: d.maturite, type: d.type })), null, 1));
+  });
+  s.tool(
+    "lire",
+    "Lit une ou plusieurs notes (Markdown complet), ou le texte d'un PDF de conditions générales (paramètre pages pour les longs documents).",
+    { chemins: z.array(z.string()).min(1).max(15), pages: z.string().optional().describe("Pour un PDF : « 3 », « 2-5 », « 1,4-6 »") },
+    async ({ chemins, pages }) => {
+      await aJour();
+      const out: string[] = [];
+      for (const c of chemins) {
+        if (/\.pdf$/i.test(c)) {
+          const abs = await cheminPdf(c);
+          out.push(abs ? `### ${c}\n${await readPdf(abs, pages, 60_000)}` : `### ${c}\nIntrouvable dans la bibliothèque.`);
+        } else {
+          const md = await lireBrut(c);
+          out.push(md ? `### ${c}\n${md}` : `### ${c}\nIntrouvable dans la bibliothèque.`);
+        }
+      }
+      return txt(out.join("\n\n"));
+    },
+  );
+  s.tool(
+    "chercher",
+    "Recherche plein texte, sans tenir compte des accents ni de la casse, dans les fiches et le texte intégral des conditions générales (page indiquée pour le texte intégral).",
+    { texte: z.string().min(2) },
+    async ({ texte }) => {
+      await aJour();
+      const r = await chercher(texte);
+      return r.length ? txt(JSON.stringify(r, null, 1)) : txt(`Aucun résultat pour « ${texte} ».`);
+    },
+  );
+  return s;
+}
+
+export default async function handler(req: IncomingMessage & { body?: unknown; query?: Record<string, string | string[]> }, res: ServerResponse) {
+  const k = req.query?.k;
+  if (!cleValide(Array.isArray(k) ? k[0] : k)) {
+    res.statusCode = 404;
+    res.end("Not found");
+    return;
+  }
+  if (req.method !== "POST") {
+    res.statusCode = 405;
+    res.setHeader("Allow", "POST");
+    res.end(JSON.stringify({ jsonrpc: "2.0", error: { code: -32000, message: "Method not allowed" }, id: null }));
+    return;
+  }
+  try {
+    const server = serveur();
+    const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
+    res.on("close", () => {
+      transport.close();
+      server.close();
+    });
+    await server.connect(transport);
+    await transport.handleRequest(req, res, req.body);
+  } catch {
+    if (!res.headersSent) {
+      res.statusCode = 503;
+      res.end(JSON.stringify({ jsonrpc: "2.0", error: { code: -32000, message: "Bibliothèque momentanément indisponible." }, id: null }));
+    }
+  }
+}

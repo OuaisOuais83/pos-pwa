@@ -289,3 +289,22 @@ export async function chercher(q: unknown): Promise<Trouve[]> {
 }
 
 export { esc };
+
+/** Texte brut d'une note du dossier partagé (liens vers l'extérieur réduits à leur texte). */
+export async function lireBrut(rel: string): Promise<string | null> {
+  const abs = await resoudre(rel);
+  if (!abs || !/\.md$/i.test(abs)) return null;
+  const brut = nfc(await fs.readFile(abs, "utf8"));
+  const noms = new Set((await lister()).map((e) => e.chemin.slice(e.chemin.lastIndexOf("/") + 1).toLowerCase()));
+  return brut.replace(/\[\[([^\]\n]+?)\]\]/g, (m, inner: string) => {
+    const cible = inner.split(/\\?\|/)[0].split("#")[0].trim().split("/").pop()!.toLowerCase();
+    if (noms.has(cible) || noms.has(`${cible}.md`)) return m;
+    const alias = inner.split(/\\?\|/)[1];
+    return (alias ?? cible).trim();
+  });
+}
+
+export async function cheminPdf(rel: string): Promise<string | null> {
+  const abs = await resoudre(rel);
+  return abs && /\.pdf$/i.test(abs) ? abs : null;
+}
