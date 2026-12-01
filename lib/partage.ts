@@ -20,8 +20,9 @@ const BASE = process.env.PARTAGE_TMP_DIR || "/tmp/obsidian-partage";
 const VAULT = path.join(BASE, "vault");
 const CONFIG_HOME = path.join(BASE, "config");
 
-/** Seul dossier visible par ce partage. */
-export const SHARED = "CRM GPM/Métier/Produits GPM";
+/** Racine du partage, et seuls sous-dossiers visibles (pas de clients, pas de perso). */
+export const SHARED = "CRM GPM";
+export const DOSSIERS = ["Métier", "Playbook"];
 
 /** Dossiers que la copie de partage ne télécharge même pas. */
 const NON_TELECHARGES = [
@@ -32,16 +33,12 @@ const NON_TELECHARGES = [
   "CRM GPM/Formation",
   "CRM GPM/Inbox",
   "CRM GPM/Mantras",
-  "CRM GPM/Playbook",
   "CRM GPM/Revues",
   "CRM GPM/Templates",
   "CRM GPM/Vues",
   "CRM GPM/_système",
   "CRM GPM/Échanges",
   "CRM GPM/Échéances",
-  "CRM GPM/Métier/Caisses",
-  "CRM GPM/Métier/Fiscalité",
-  "CRM GPM/Métier/Profils",
 ];
 
 const FRAICHEUR_MS = 3 * 60_000;
@@ -151,6 +148,8 @@ export async function resoudre(rel: unknown): Promise<string | null> {
     return null;
   }
   if (!real.startsWith(root + path.sep)) return null;
+  const premier = nfc(path.relative(root, real).split(path.sep)[0]);
+  if (!DOSSIERS.includes(premier)) return null;
   const st = await fs.stat(real);
   return st.isFile() ? real : null;
 }
@@ -170,7 +169,12 @@ export type Entree = { chemin: string; titre: string; dossier: string; genre: "n
 export async function lister(): Promise<Entree[]> {
   const root = await racine();
   const out: Entree[] = [];
-  for (const rel of (await parcourir(root, root)).sort((a, b) => a.localeCompare(b, "fr", { numeric: true }))) {
+  const tous: string[] = [];
+  for (const d of DOSSIERS) {
+    const abs = await descendre(root, d);
+    if (abs) await parcourir(abs, root, tous);
+  }
+  for (const rel of tous.sort((a, b) => a.localeCompare(b, "fr", { numeric: true }))) {
     const abs = path.join(root, rel);
     const dossier = rel.includes("/") ? rel.slice(0, rel.lastIndexOf("/")) : "";
     const nom = rel.slice(rel.lastIndexOf("/") + 1);

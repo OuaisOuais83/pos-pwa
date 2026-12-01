@@ -95,20 +95,26 @@ const JS = `
     li.appendChild(a);
     return li;
   }
+  var P = 'Métier/Produits GPM';
   function nomGroupe(dossier) {
-    if (dossier === '') return 'Synthèses par produit';
-    if (dossier === 'Documents') return 'Conditions générales (PDF)';
-    if (dossier === 'Textes intégraux') return 'Texte intégral des conditions générales';
-    return dossier.replace(/^Fiches CG\\//, 'Fiches · ').replace(/\\//g, ' · ');
+    if (dossier === P) return 'Synthèses par produit';
+    if (dossier === P + '/Documents') return 'Conditions générales (PDF)';
+    if (dossier === P + '/Textes intégraux') return 'Texte intégral des conditions générales';
+    if (dossier.indexOf(P + '/Fiches CG/') === 0) return 'Fiches · ' + dossier.slice((P + '/Fiches CG/').length).replace(/\\//g, ' · ');
+    if (dossier === 'Métier') return 'Repères métier';
+    if (dossier === 'Métier/Profils') return 'Profils clients';
+    return dossier.replace(/^Métier\\//, '').replace(/\\//g, ' · ');
   }
   function rang(dossier) {
-    if (dossier.indexOf('Fiches CG') === 0) return 0;
-    if (dossier === '') return 1;
-    if (dossier === 'Documents') return 2;
-    return 3;
+    if (dossier.indexOf(P + '/Fiches CG') === 0) return 0;
+    if (dossier === P) return 1;
+    if (dossier === P + '/Documents') return 2;
+    if (dossier === P + '/Textes intégraux') return 3;
+    if (dossier.indexOf('Métier') === 0) return 4;
+    return 5;
   }
   function accueil() {
-    document.title = 'Conditions générales GPM';
+    document.title = 'Bibliothèque GPM';
     var groupes = {};
     docs.forEach(function (d) { (groupes[d.dossier] = groupes[d.dossier] || []).push(d); });
     var noms = Object.keys(groupes).sort(function (a, b) { return rang(a) - rang(b) || a.localeCompare(b, 'fr'); });
@@ -210,12 +216,12 @@ export function page(nonce: string): string {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Conditions générales GPM</title>
+<title>Bibliothèque GPM</title>
 <style>${CSS}</style>
 </head>
 <body>
 <header><div class="bar">
-<a class="brand" href="#/">Conditions générales GPM<small>Fiches sourcées et textes de référence</small></a>
+<a class="brand" href="#/">Bibliothèque GPM<small>Produits, conditions générales et savoir métier</small></a>
 <input id="q" type="search" placeholder="Rechercher : délai de carence, franchise, résiliation…" autocomplete="off" aria-label="Rechercher dans les documents">
 </div></header>
 <main id="vue"></main>

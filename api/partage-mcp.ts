@@ -7,7 +7,7 @@ import { timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
-import { aJour, lister, lireBrut, chercher, cheminPdf, SHARED } from "../lib/partage.js";
+import { aJour, lister, lireBrut, chercher, cheminPdf } from "../lib/partage.js";
 import { readPdf } from "../lib/pdf.js";
 
 export const config = { maxDuration: 300 };
@@ -23,19 +23,20 @@ function cleValide(given: string | undefined): boolean {
   return ok;
 }
 
-const INSTRUCTIONS = `Bibliothèque en lecture seule des conditions générales GPM et de leurs fiches sourcées (dossier « ${SHARED} »).
-- Chemins relatifs à ce dossier, ex : « Fiches CG/Accidents de la Vie/Accidents de la Vie 3 Exclusions.md », « Documents/CG GPM Accidents de la Vie 2026 (A.ACC26.1).pdf ».
+const INSTRUCTIONS = `Bibliothèque GPM en lecture seule : produits (conditions générales, fiches sourcées, synthèses), caisses, profils clients, fiscalité, carte des moments de vie et Playbook commercial. Aucune donnée client.
+- Chemins tels que donnés par \`lister\`, ex : « Métier/Produits GPM/Fiches CG/Accidents de la Vie/Accidents de la Vie 3 Exclusions.md », « Métier/Caisses/CARMF.md », « Playbook/Pitch/Pitch GPM 2 minutes.md ».
+- Les synthèses, caisses, profils et le Playbook ne sont pas des fiches sourcées : pour un point contractuel, s’appuyer sur les fiches CG ou le PDF.
 - Pour une question contractuelle : \`chercher\`, puis \`lire\` la fiche, et citer l'article et la page donnés par la fiche.
 - Statut des fiches (propriété maturite) : « Validé » = citations contrôlées mot pour mot et testées sur des cas réels ; « À tester » ou « Brouillon » = le dire, et vérifier dans le PDF ou le texte intégral avant de répondre.
 - Les sections « Points ambigus » et « Ce que les CG ne disent pas » doivent être signalées, jamais tranchées.
-- En cas de doute, le texte des conditions générales fait foi : le lire avec \`lire\` (PDF, paramètre \`pages\`) ou dans « Textes intégraux ».`;
+- En cas de doute, le texte des conditions générales fait foi : le lire avec \`lire\` (PDF, paramètre \`pages\`) ou dans « Métier/Produits GPM/Textes intégraux ».`;
 
 const txt = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
 const err = (s: string) => ({ ...txt(s), isError: true });
 
 function serveur(): McpServer {
-  const s = new McpServer({ name: "conditions-generales-gpm", version: "1.0.0" }, { instructions: INSTRUCTIONS });
-  s.tool("lister", "Liste les documents disponibles : fiches CG (avec leur statut), synthèses par produit, PDF des conditions générales, textes intégraux.", {}, async () => {
+  const s = new McpServer({ name: "bibliotheque-gpm", version: "1.0.0" }, { instructions: INSTRUCTIONS });
+  s.tool("lister", "Liste les documents disponibles : fiches CG (avec leur statut), synthèses par produit, PDF et textes intégraux des conditions générales, caisses, profils, fiscalité, Playbook.", {}, async () => {
     await aJour();
     const docs = await lister();
     return txt(JSON.stringify(docs.map((d) => ({ chemin: d.chemin, genre: d.genre, maturite: d.maturite, type: d.type })), null, 1));
