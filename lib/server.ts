@@ -68,13 +68,18 @@ async function dernierEchange(nom: string): Promise<{ note: string; texte: strin
 }
 
 /** Garde-fou : signale toute note touchée qui est marquée validée sans preuve complète (sans changer son statut). */
-async function declasserSiNonProuvee(abs: string): Promise<string | null> {
+async function declasserSiNonProuvee(abs: string, valideeAvant = true): Promise<string | null> {
   if (!abs.endsWith(".md") || !existsSync(abs)) return null;
   const md = await readText(abs);
   const props = parseProps(md);
   if (!estValidee(props)) return null;
   const motifs = await motifsNonProuvee(abs, md, props);
   if (!motifs.length) return null;
+  if (!valideeAvant) {
+    // Verrou : on ne peut pas faire passer une note en « Validé » sans preuve complète.
+    await writeText(abs, setProps(md, { maturite: "À tester" }));
+    return `REFUSÉ : ${toRel(abs)} ne peut pas passer en « Validé » (${motifs.length} motif(s), dont : ${motifs[0].slice(0, 160)}). Laissée en « À tester » : corriger jusqu'à ce que \`verifier\` la donne conforme sans aucun avertissement.`;
+  }
   return `ATTENTION : ${toRel(abs)} est marquée « Validé » sans preuve complète (${motifs.length} motif(s), dont : ${motifs[0].slice(0, 160)}). Statut laissé tel quel : à vérifier avec \`verifier\`.`;
 }
 
@@ -575,16 +580,28 @@ export function buildServer(): McpServer {
         await pret();
         await exclusive(async () => {
           if (ageSynchro() >= FRAICHEUR_ECRITURE_MS) await sync();
+          // Statut avant écriture : une note qui devient « Validé » sans preuve est refusée.
+          const touchees = new Set<string>();
+          for (const o of operations) {
+            for (const c of [o.chemin, o.nouveau_chemin]) if (c) touchees.add(await resolveInVault(c).catch(() => ""));
+          }
+          const avant = new Map<string, boolean>();
+          for (const abs of touchees) {
+            avant.set(abs, Boolean(abs && abs.endsWith(".md") && existsSync(abs) && estValidee(parseProps(await readText(abs)))));
+          }
+          for (const o of operations) {
+            // Un renommage garde le statut d'origine.
+            if (o.chemin && o.nouveau_chemin) {
+              const a = await resolveInVault(o.chemin).catch(() => "");
+              const b = await resolveInVault(o.nouveau_chemin).catch(() => "");
+              if (b) avant.set(b, avant.get(a) ?? false);
+            }
+          }
           try {
             for (const o of operations) done.push(await applyOp(o));
           } finally {
-            // Toute note validée sans preuve est signalée après une écriture.
-            const touchees = new Set<string>();
-            for (const o of operations) {
-              for (const c of [o.chemin, o.nouveau_chemin]) if (c) touchees.add(await resolveInVault(c).catch(() => ""));
-            }
             for (const abs of touchees) {
-              const msg = abs ? await declasserSiNonProuvee(abs).catch(() => null) : null;
+              const msg = abs ? await declasserSiNonProuvee(abs, avant.get(abs) ?? false).catch(() => null) : null;
               if (msg) done.push(msg);
             }
           }
