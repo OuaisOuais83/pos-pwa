@@ -1,0 +1,82 @@
+[
+ {
+  "id": 21,
+  "question": "Combien va coûter la cotisation de mon client dentiste de 45 ans, et augmentera-t-elle avec l'âge ? Que se passe-t-il s'il ne paie pas ? Et devra-t-il payer s'il est reconnu invalide à taux plein le 15 mai ?"
+ },
+ {
+  "id": 22,
+  "question": "Une dentiste fait du parapente en loisir et a un accident grave. Elle a IJCD, rente invalidité, capital perte de profession et capital invalidité accident, sans exclusion levée. Qu'est-ce qui joue ?"
+ },
+ {
+  "id": 23,
+  "question": "Un chirurgien, avec un taux d'alcoolémie au-dessus du seuil légal, tombe dans l'escalier chez lui et se fracture le bras. Il a des IJ, une rente invalidité, le capital perte de profession et le capital invalidité accident. Et si la même chute avait eu lieu dans un accident de voiture ?"
+ },
+ {
+  "id": 24,
+  "question": "Une infirmière est arrêtée pour lombalgie, mais l'IRM est normale. Une autre a une hernie discale visible à l'IRM. Une troisième souffre de fibromyalgie. Et une quatrième part en cure de repos. Qui est indemnisé ?"
+ },
+ {
+  "id": 25,
+  "question": "Un médecin est blessé en passant près d'un attentat. Un autre est blessé en mission humanitaire dans un pays en guerre. Un troisième se blesse dans une bagarre qu'il a déclenchée. Un quatrième se blesse volontairement. Lesquels sont couverts en IJ ?"
+ },
+ {
+  "id": 26,
+  "question": "Un kiné pratique la plongée à 50 mètres et le base jump. Peut-on lever ces exclusions ? Comment ?"
+ },
+ {
+  "id": 27,
+  "question": "Une dentiste se casse la jambe en vacances en Espagne et y reste en arrêt. Elle prévoit aussi de s'installer au Portugal l'an prochain. Est-elle couverte ?"
+ },
+ {
+  "id": 28,
+  "question": "Infirmière avec IJCD forfaitaire de 80 €/jour, franchise 14 jours. Elle est hospitalisée 2 nuits pour une pneumonie, puis reste en arrêt 40 jours au total. Combien touche-t-elle ? Et sans hospitalisation ? Et s'il s'agissait d'un accident ?"
+ },
+ {
+  "id": 29,
+  "question": "Un chirurgien-dentiste a des IJCD franchise 7 jours, des IJ relai franchise 90 jours et une rente invalidité. Il est en arrêt maladie longue durée. Comment s'enchaînent les prestations, et que doit-il déclarer pour une éventuelle rente ?"
+ },
+ {
+  "id": 30,
+  "question": "Un kiné en arrêt depuis 3 mois touche des IJ frais professionnels (terme 730 jours). Il cède sa patientèle le 1er juin. Que deviennent ses IJFP ? Et que couvrent-elles exactement ?"
+ },
+ {
+  "id": 31,
+  "question": "Un chirurgien orthopédiste a une IJR de 400 €/jour. Il se casse le poignet au ski (loisir, hors compétition) le 10 janvier. Son remplaçant commence le 14 janvier avec une rétrocession de 70 % sur des honoraires de 500 €/jour. Combien et à partir de quand ?"
+ },
+ {
+  "id": 32,
+  "question": "Une infirmière a des IJCD franchise 14 jours (indemnisation du 15e au 90e jour). Elle a un premier arrêt de 50 jours pour une péricardite, reprend 4 mois, puis rechute de la même péricardite pour 60 jours. Combien de jours seront indemnisés sur le 2e arrêt ? Et si c'était une autre maladie ?"
+ },
+ {
+  "id": 33,
+  "question": "Un kiné avec IJCD forfaitaire de 120 €/jour, franchise 14 jours, a été arrêté 60 jours. Il reprend en mi-temps thérapeutique prescrit pour 3 mois. Que touche-t-il ?"
+ },
+ {
+  "id": 34,
+  "question": "Une infirmière titulaire d'IJCD (40 €/jour), adhérente depuis 1 an, arrête de travailler car son fils de 12 ans est hospitalisé 25 jours de suite pour une méningite. Qu'a-t-elle ? Et si ses deux enfants étaient hospitalisés en même temps ?"
+ },
+ {
+  "id": 35,
+  "question": "Un médecin a des IJCD de 150 €/jour et des IJFP de 100 €/jour. Il suit une chimiothérapie une demi-journée par semaine pendant 6 mois, sans arrêt de travail. A-t-il droit à quelque chose, et combien ?"
+ },
+ {
+  "id": 36,
+  "question": "Une dentiste titulaire d'IJCD (120 €/jour) et d'une IJR doit organiser la prise en charge de sa mère devenue dépendante après un AVC survenu l'an dernier, après son adhésion. Elle s'arrête 5 jours. Plus tard, sa grand-mère devient aussi dépendante. Qu'est-ce qu'elle peut toucher ?"
+ },
+ {
+  "id": 37,
+  "question": "Une chirurgienne-dentiste a une rente invalidité forfaitaire de 36 000 €/an en Formule 3. Après consolidation : incapacité fonctionnelle 40 %, incapacité professionnelle 60 %. Combien touchera-t-elle ? Et un kiné dans la même situation ?"
+ },
+ {
+  "id": 38,
+  "question": "Un kiné a une épaule abîmée après un accident. Il me demande quel taux d'invalidité il aura, et s'il touchera sa rente, selon qu'il est en Formule 4, 5 ou 6."
+ },
+ {
+  "id": 39,
+  "question": "Un chirurgien gaucher a souscrit le capital invalidité accident de 300 000 € avec l'option barème spécial praticiens à activité chirurgicale importante. Au ski, il perd la phalange terminale de l'index droit. Combien touchera-t-il ? Et avec le barème fonctionnel standard ?"
+ },
+ {
+  "id": 40,
+  "question": "Un chirurgien développe une maladie neurologique qui l'empêche définitivement d'opérer, mais il pourrait faire de la consultation. Il a un capital perte de profession de 150 000 €. Est-il payé ? Dans quels délais doit-il agir ? Pourra-t-il ensuite souscrire un capital invalidité accident ?"
+ }
+]

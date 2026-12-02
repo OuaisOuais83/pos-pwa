@@ -1,0 +1,82 @@
+[
+ {
+  "id": 1,
+  "question": "Mon client kiné a des IJCD de 100 €/jour. Il a déclaré son arrêt trop tard à sa caisse obligatoire, qui ne lui verse rien. S'il était en indemnitaire, combien lui verseriez-vous si la caisse aurait normalement payé 50 €/jour ? Et en forfaitaire ? Peut-il changer de mode ?"
+ },
+ {
+  "id": 2,
+  "question": "Une infirmière veut seulement des indemnités journalières de courte durée, 60 €/jour, sans rien d'autre. C'est possible ? Et quel est le montant minimum à souscrire ?"
+ },
+ {
+  "id": 3,
+  "question": "Un médecin libéral, à jour de ses cotisations URSSAF/CARMF, demande quelles garanties Sérénité Revenus il peut mettre en Madelin pour déduire ses cotisations."
+ },
+ {
+  "id": 4,
+  "question": "Infirmière libérale en BNC. Sa 2035 : BNC 45 000 €, dépenses professionnelles totales 30 000 € dont 4 000 € d'achats et 1 000 € de frais financiers. Elle rembourse aussi 6 000 €/an d'un prêt professionnel et rétrocède des honoraires à une remplaçante. Combien peut-elle assurer en IJ frais professionnels et en IJ revenu ?"
+ },
+ {
+  "id": 5,
+  "question": "Trois prospects : une chirurgienne-dentiste de 58 ans, une infirmière de 56 ans et un kiné installé à Nouméa (Nouvelle-Calédonie), tous en activité. Lesquels peuvent adhérer ?"
+ },
+ {
+  "id": 6,
+  "question": "Un dentiste a signé son bulletin le 10 mars, reçu par AGMF le 12. On lui propose une surprime, qu'il accepte le 5 avril. Le premier appel de cotisation est émis le 6 avril. Quand est-il couvert ? Et s'il ne paie pas cet appel ? Et si on lui avait proposé une réserve médicale ?"
+ },
+ {
+  "id": 7,
+  "question": "Une cliente a adhéré par téléphone sans voir de conseiller. Informée le 5 mars de la prise d'effet, elle avait demandé l'exécution immédiate. Elle a perçu 300 € d'IJ pour une entorse, puis elle renonce par lettre recommandée reçue le 20 mars. Qu'en est-il des cotisations et des 300 € ?"
+ },
+ {
+  "id": 8,
+  "question": "Un kiné a adhéré le 1er janvier 2026 sans suppression de carence. Il est arrêté le 1er septembre 2026 pour burn-out, 8 mois après l'adhésion. Est-il pris en charge ? Et s'il fait une rechute en 2027 ?"
+ },
+ {
+  "id": 9,
+  "question": "Un médecin quitte un autre assureur dont il avait une garantie équivalente. Sa radiation volontaire date du 15 février, et il demande l'adhésion le 1er avril. Sera-t-il dispensé des carences ?"
+ },
+ {
+  "id": 10,
+  "question": "Une infirmière a adhéré avec effet au 1er mars. Le 20 mars, elle chute de vélo et se casse le poignet. Le 10 avril, on l'opère d'une appendicite. Puis une complication de l'opération prolonge son arrêt. Qu'est-ce qui est couvert ?"
+ },
+ {
+  "id": 11,
+  "question": "Une sage-femme libérale, titulaire d'IJCD, a adhéré avec effet au 1er février 2026. Conception présumée le 20 juin 2026, grossesse gémellaire. Elle est arrêtée en octobre pour grossesse pathologique, puis part en congé maternité. Que perçoit-elle ?"
+ },
+ {
+  "id": 12,
+  "question": "Un kiné titulaire d'IJCD, adhérent depuis 2 ans, a une compagne pacsée qui accouche de jumeaux. Il n'est pas le père biologique. Il prend son congé paternité versé par la caisse et arrête toute activité. A-t-il droit à quelque chose ?"
+ },
+ {
+  "id": 13,
+  "question": "Un chirurgien-dentiste avec IJCD franchise 14 jours est arrêté pour maladie le 1er mars. Il n'envoie l'attestation de son médecin que le 1er avril. À partir de quand est-il indemnisé ? Peut-il signer lui-même son certificat ?"
+ },
+ {
+  "id": 14,
+  "question": "Un médecin généraliste va atteindre l'âge légal de liquidation de sa retraite mais veut continuer à exercer. Garde-t-il ses IJ ? Avec quelles limites ? Et sa rente invalidité ?"
+ },
+ {
+  "id": 15,
+  "question": "Ma cliente, infirmière née en 1968, me demande à quel âge exact ses IJ s'arrêteront si elle ne demande aucune prorogation."
+ },
+ {
+  "id": 16,
+  "question": "Une kiné veut faire une pause d'un an sans exercer, ou bien elle vient d'être frappée d'une interdiction temporaire d'exercer par son ordre. Que deviennent ses garanties et ses cotisations ? Et si elle tombe malade pendant cette période ?"
+ },
+ {
+  "id": 17,
+  "question": "Mon client refuse l'expertise demandée par AGMF car la CPAM a validé son arrêt. Il conteste aussi la décision du médecin-conseil. Que risque-t-il, et comment se règle le désaccord ?"
+ },
+ {
+  "id": 18,
+  "question": "On découvre après un sinistre qu'un adhérent avait omis, de bonne foi, un antécédent au questionnaire médical. Il paie 1 200 €/an. Avec l'antécédent déclaré, il aurait payé 1 500 €. Son IJ est de 150 €. Que se passe-t-il ? Et s'il avait menti volontairement ?"
+ },
+ {
+  "id": 19,
+  "question": "Un adhérent veut résilier, mais nous sommes le 15 novembre 2026. Quand sa résiliation prendra-t-elle effet, et comment doit-il faire ? S'il fait ensuite une rechute d'un arrêt de 2026, sera-t-il indemnisé ?"
+ },
+ {
+  "id": 20,
+  "question": "Un client conteste un refus d'IJ datant de 3 ans et un refus de capital perte de profession datant de 2 ans et demi. Est-il encore dans les temps ? Quels recours a-t-il ?"
+ }
+]

@@ -50,3 +50,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - B corrigé (fiches 4-6, 115 citations, 3/3, 0 refus).
 - C corrigé (fiches 7-9, 176 citations, 3/3).
 - D corrigé (fiches 10-12, 155). Étape 6a OK. Tests lancés sur sr/test_fiches (copie figée).
+- 21:22 tests lancés (reponses_1/2.json), puis notation (CONSIGNES_NOTATION.md).
