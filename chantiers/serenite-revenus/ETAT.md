@@ -1,0 +1,40 @@
+# Chantier Sérénité revenus — état (relu à chaque reprise automatique)
+
+Objectif (demande de Stive, 2026-12-02 au soir) : TOUT faire seul pendant la nuit, sans coupure, pour
+le matin : fiches CG sourcées de la notice Sérénité revenus (PDF p. 1-44), verifier 0 avertissement,
+relecture de sens indépendante, ~40 tests d'usage, corrections, retest, passage en Validé fiche par
+fiche (seulement si tout passe), synthèse « Sérénité revenus.md » réécrite en porte d'entrée sans chiffre
+non sourcé, liste des points ambigus pour la gestion GPM. Puis supprimer la tâche planifiée de reprise.
+
+Outils : sr/cg.txt (texte par page), ctx.py, sr/gen.py, sr/check.sh <dossier> <specs...>.
+Specs : sr/spec_A.py (fiches 1-3), spec_B.py (4-6), spec_C.py (7-9), spec_D.py (10-12).
+Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (voir méthode AV/RC).
+
+## Étapes
+- [x] 0. 5 notes prévoyance/santé passées « À tester » ; verrou Validé dans modifier (déployé)
+- [x] 1. Carte des articles (voir plus bas)
+- [ ] 2. Rédaction 12 fiches (4 agents rédacteurs)
+- [ ] 3. check.sh 12/12 sans avertissement
+- [ ] 4. Relecture de sens indépendante
+- [ ] 5. Tests d'usage (~40 questions)
+- [ ] 6. Corrections + retest
+- [ ] 7. Import dans le coffre + verifier en prod + maturite Validé fiche par fiche + index + synthèse
+- [ ] 8. Rapport final pour Stive + suppression de la tâche planifiée
+
+## Découpage
+1 Objet, garanties, souscription, montants assurables (Art. 1, p. 3-5)
+2 Adhésion, effet, renonciation, terme, suspension (Art. 2, 3 §1-3 §5-7, p. 5-10)
+3 Délais de carence (Art. 3 §4, p. 7-8)
+4 Déclarations, refus, acceptation sous réserves, fausse déclaration (Art. 4-6, 10, p. 10-12, 14)
+5 Vie du contrat : information, durée, dénonciation, résiliation, modification, forclusion, prescription, réclamation, subrogation (Art. 7-9, 11-12, p. 12-17)
+6 Cotisations, exonération, non-paiement, indexation (Art. 13-15, p. 18-19)
+7 Risques exclus, levées, territorialité (Art. 16, 16 bis, p. 19-22)
+8 IJ en ITT : IJCD, IJ relai, IJFP, IJR, franchises, service, terme, revalorisation (Art. 19-22, p. 22-25, 29-30)
+9 Prestations annexes : mi-temps thérapeutique, maternité, enfant hospitalisé, oncologie, paternité, aidants (Art. 19 bis-septies, p. 25-29)
+10 Invalidité : rente, formules 3/4/5, invalidité professionnelle, indemnitaire/forfaitaire (Art. 23-27, 29, p. 30-36)
+11 Capitaux : perte de profession, capital invalidité accident, barèmes (Art. 30-34, annexe p. 44, p. 37-39)
+12 Contrôle médical, litiges médicaux, déclaration de sinistre et pièces (Art. 17-18, 28, 35-40, p. 22, 35-36, 39-42)
+
+## Journal
+- 2026-12-02 22:10 : étape 0 et 1 faites. 4 rédacteurs lancés (spec_A..D), 1 agent banque de tests (sr/tests.json, sans voir les fiches). Tâche planifiée horaire de reprise créée (trig_015d1BHX2wQcKBZzRLJ5ZXu8).
+- Sauvegarde durable : copier sr/*.py, sr/*.sh, sr/*.md, sr/tests.json dans le repo, dossier chantiers/serenite-revenus/, commit + push à chaque étape (le scratchpad peut disparaître si le conteneur est recyclé). Le PDF se retélécharge via la page de partage (/p/<clé Géraldine>/a/pdf?f=Métier/Produits GPM/Documents/<nom>), cg.txt via sr/pages.mts.

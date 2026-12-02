@@ -1,0 +1,1 @@
+F=[dict(slug="99 Test", titre="t", questions=["q"], items=[("Carence 3 mois.",7,"Art. 3 § 4, p. 7","3 mois suivant la prise d’effet de l’adhésion (ce délai constitue un délai dit « de carence »)")], ambigu=[], nondit=[], ademander=["x"])]
