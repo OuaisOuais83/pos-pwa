@@ -42,3 +42,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - A terminé : spec_A 3/3 (122 citations). Tableau p. 8 lu sur image (point ambigu L.351-8).
 - C terminé : spec_C 3/3 (163 citations).
 - D terminé : spec_D 3/3 (148). Étape 2-3 OK : ensemble w_all.
+- 21:16 : étape 4 lancée, 3 relecteurs (relecture_1..3.md). Ensuite : renvoyer chaque rapport au rédacteur (A: 1-3, B: 4-6, C: 7-9, D: 10-12) pour corriger, puis check.sh w_all, puis tests.
