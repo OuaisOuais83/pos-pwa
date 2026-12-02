@@ -15,7 +15,7 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - [x] 1. Carte des articles (voir plus bas)
 - [x] 2. Rédaction 12 fiches (4 agents rédacteurs)
 - [x] 3. check.sh 12/12 sans avertissement
-- [ ] 4. Relecture de sens indépendante
+- [x] 4. Relecture de sens indépendante
 - [ ] 5. Tests d'usage (~40 questions)
 - [ ] 6. Corrections + retest
 - [ ] 7. Import dans le coffre + verifier en prod + maturite Validé fiche par fiche + index + synthèse
@@ -45,3 +45,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - 21:16 : étape 4 lancée, 3 relecteurs (relecture_1..3.md). Ensuite : renvoyer chaque rapport au rédacteur (A: 1-3, B: 4-6, C: 7-9, D: 10-12) pour corriger, puis check.sh w_all, puis tests.
 - tests.json prêt (40 questions, réponses de référence). Tests lancés APRÈS les corrections de relecture.
 - relecture_1 : 1 bloquant (fiche 4 étranger) + 12 mineurs → envoyés à A (1-3) et B (4).
+- 21:20 relecture_2 (1 bloquant Évin + 15 mineurs) → B (5,6), C (7,8). relecture_3 (3 bloquants : tête 100 %, oncologie carence, forclusion + 18 mineurs) → C (9), D (10-12). Étape 4 faite, corrections en cours.
