@@ -1,0 +1,287 @@
+[
+ {
+  "id": 21,
+  "reponse": "Montant : impossible à chiffrer, la notice ne contient aucun tarif ni barème par âge. Le montant figure sur l'appel de cotisation et le certificat d'adhésion (ou le formulaire tablette).\nHausse avec l'âge : oui, c'est possible. La cotisation peut être révisée au renouvellement annuel en fonction de l'âge atteint et du tarif en vigueur, ou après une modification du tarif (sinistralité). Elle peut aussi être révisée en cours d'année (changement des prestations des régimes obligatoires, de la loi ou de la réglementation) et suivre l'indexation des prestations décidée par le conseil d'administration, dans la limite de l'indice composite.\nImpayé : si une cotisation (ou une fraction) n'est pas payée dans les 10 jours de l'échéance, l'adhérent peut être exclu. L'exclusion intervient 40 jours après la notification de la mise en demeure, qui prévient de ce risque. L'assureur résilie alors l'adhésion et les garanties cessent. Les prestations déjà acquises grâce aux cotisations versées restent dues.\nInvalidité à taux plein le 15 mai (garantie rente invalidité) : la cotisation n'est plus due à partir du 1er jour du trimestre civil qui suit la prise en charge avec rente à taux plein. Si la prise en charge date bien du 15 mai, l'exonération part du 1er juillet : les cotisations d'avant restent dues. Elle s'arrête le 1er jour du trimestre civil qui suit la reconnaissance d'un taux inférieur à 66 %.\nPoint ambigu, à faire confirmer par la gestion : la notice ne dit pas si l'exonération couvre toute la cotisation (IJ, capitaux) ou seulement celle de la rente invalidité. Le point de départ est la date de « prise en charge », qui peut différer de la date où l'invalidité est « reconnue ».",
+  "sources": [
+   "Sérénité revenus 6 (Cotisations, exonération, indexation) – Art. 13 § 1, p. 18",
+   "Sérénité revenus 6 (Cotisations, exonération, indexation) – Art. 13 § 3, p. 18",
+   "Sérénité revenus 6 (Cotisations, exonération, indexation) – Art. 15, p. 19",
+   "Sérénité revenus 6 (Cotisations, exonération, indexation) – Art. 13 § 4, p. 18",
+   "Sérénité revenus 6 (Cotisations, exonération, indexation) – Art. 14, p. 18",
+   "Sérénité revenus 6 (Cotisations, exonération, indexation) – Art. 8 § 2, p. 13",
+   "Sérénité revenus 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5, p. 8"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Aucun tarif ni barème par âge dans la notice, donc pas de montant possible. Portée de l'exonération (toute la cotisation ou seulement la rente invalidité) classée ambiguë."
+ },
+ {
+  "id": 22,
+  "reponse": "IJCD et rente invalidité : NON. Le parapente fait partie des sports aériens exclus pour les incapacités de travail et les invalidités (art. 16 § 1-11°). Sans levée d'exclusion, aucune prestation et aucun remboursement de cotisation.\nSeule exception : un baptême ou une initiation encadrés par un personnel qualifié et breveté, prouvés par une facture ou un certificat. Elle ne s'applique pas à une pratique de loisir habituelle.\nCapital perte de profession : sa liste d'exclusions propre (§ 2) vise l'aile volante, l'ULM et le deltaplane, ainsi que les vols sur appareil sans certificat de navigabilité ou avec un pilote sans brevet, mais ne cite pas le parapente. À la lettre, il pourrait donc jouer, si l'incapacité atteint au moins 66 %, est non révisable et l'empêche définitivement d'exercer comme dentiste.\nCapital invalidité accident : sa liste (§ 3-3° a) exclut les risques aériens « à l'occasion de compétitions, vols sur aile volante, vols sur ULM ». Le parapente de loisir n'est pas cité. À la lettre, le capital serait dû selon le taux d'incapacité (barème de l'article 33, 10 % minimum).\nATTENTION, point classé ambigu dans les fiches : on ne sait pas si les listes des § 2 et § 3 remplacent celle du § 1 (« par dérogation »), ni si le parapente est assimilé à une « aile volante ». Ne rien promettre au client pour les deux capitaux avant confirmation de la gestion.",
+  "sources": [
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 11/, p. 19",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1, p. 20 (baptême/initiation)",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 2 4/ à 7/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 3 3/ a), p. 21",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 5, p. 21",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 30 § 1, p. 37",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 32 § 3, p. 38"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Point classé ambigu : portée du « par dérogation » (les listes des § 2 et § 3 remplacent-elles celle du § 1 ?). Aucune définition de l'« aile volante » pour savoir si le parapente en fait partie."
+ },
+ {
+  "id": 23,
+  "reponse": "Chute dans l'escalier chez lui, avec alcool. IJ et rente invalidité : l'exclusion liée à l'ivresse (art. 16 § 1-20°) ne vise que les accidents de la circulation. Une chute à domicile n'est donc pas exclue à ce titre : l'accident est couvert dès la date d'effet, aux conditions habituelles (franchise, preuve de l'accident à la charge de l'assuré).\nCapital perte de profession : même logique (§ 2-8° limité aux accidents de la circulation). Il ne joue que si l'incapacité atteint au moins 66 %, est non révisable et l'empêche définitivement d'exercer sa profession ou sa spécialité, ce qui est peu probable pour une simple fracture.\nCapital invalidité accident : ATTENTION. Le § 3-9° exclut « les accidents résultant de l'ivresse », sans la mention « de la circulation ». La chute pourrait donc être exclue si elle est due à l'alcool. La fiche classe ce point comme ambigu : à faire confirmer par la gestion.\nMême chute dans un accident de voiture : si l'accident est dû à son ivresse (alcoolémie au moins égale au taux réglementaire le jour du sinistre), les quatre garanties sont exclues (§ 1-20°, § 2-8°, § 3-9°). Aucune prestation et aucun remboursement de cotisation.\nAutre point ambigu : la notice renvoie tantôt à l'article R.234-1, tantôt à l'article R.243-1 du Code de la route (coquille probable).",
+  "sources": [
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 20/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 2 8/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 3 9/, p. 21",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 5, p. 21",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 a/, p. 7",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 30 § 1, p. 37"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Point classé ambigu : portée de l'exclusion ivresse pour le capital invalidité accident (tous les accidents, ou seulement ceux de la circulation). Renvoi R.234-1 / R.243-1 incohérent."
+ },
+ {
+  "id": 24,
+  "reponse": "1) Lombalgie avec IRM normale : probablement NON. Sont exclues les atteintes du dos sans support organique, c'est-à-dire sans cause physique (lésion, microlésion, usure...) constatable par tout moyen (radio, IRM, scanner...) ni pathologie qui l'explique. Une IRM normale ne suffit pas à elle seule : si un autre examen ou une pathologie explique la douleur, elle redevient couverte. Le médecin-conseil apprécie.\n2) Hernie discale visible à l'IRM : OUI, c'est une affection du dos avec support organique. Mais une infirmière n'est pas une profession médicale au sens de la notice : si sa franchise est de 14 jours, elle passe à 30 jours. La carence maladie de 3 mois s'applique aussi.\n3) Fibromyalgie : NON, elle est expressément exclue (avec la spasmophilie, la tétanie, la fatigue chronique et l'asthénie hors grossesse).\n4) Cure de repos : NON en principe. Les séjours en établissement de cure ou de repos sont exclus, sauf s'ils sont prescrits médicalement et suivent sans interruption un arrêt de travail d'au moins 30 jours.",
+  "sources": [
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 16/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 17/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1, p. 20 (cure et repos)",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3/, p. 24 (affections rachidiennes)",
+   "Sérénité revenus 1 (Objet, garanties, souscription, montants) – Art. 2 § 2, p. 5",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 b/, p. 7"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 25,
+  "reponse": "1) Blessé en passant près d'un attentat : COUVERT. Le terrorisme n'est exclu que si l'assuré y prend une part active. C'est un accident garanti, sous réserve de prouver l'accident et son lien avec l'arrêt.\n2) Blessé en mission humanitaire dans un pays en guerre : NON si la blessure résulte de faits de guerre (guerre étrangère déclarée ou non, invasion, conflit militaire, guerre civile), qui sont exclus sans condition de participation. Un accident sans lien avec la guerre n'est pas visé par cette exclusion. Mais un arrêt passé hors de France n'est indemnisé que si le médecin reste affilié à un régime obligatoire français ET garde son domicile fiscal en France. L'état de santé doit être constaté en France, voyage à sa charge.\n3) Blessé dans une bagarre qu'il a déclenchée : NON. Les rixes et agressions auxquelles l'assuré participe activement sont exclues, sauf légitime défense, qui ne peut pas jouer s'il l'a déclenchée.\n4) Blessure volontaire : NON. Le fait intentionnel est exclu, et ce n'est de toute façon pas un « accident », qui suppose une atteinte non intentionnelle.\nDans tous les cas exclus : aucune prestation et aucun remboursement de cotisation.",
+  "sources": [
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 5/, p. 19",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 1/ et 2/, p. 19",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 4/, p. 19",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 3/, p. 19",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 bis, p. 21",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 17 § 1, p. 22",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 a/, p. 7",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 5, p. 21"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Pour le cas 2, la frontière entre une blessure « résultant de faits de guerre » et un accident ordinaire dans un pays en guerre n'est pas précisée."
+ },
+ {
+  "id": 26,
+  "reponse": "Plongée à 50 m : exclue au-delà de 40 m pour les IJ et l'invalidité (§ 1-9°) et pour le capital invalidité accident (§ 3-7°). Cette exclusion PEUT être levée : c'est une activité sportive non professionnelle visée au § 4. Elle n'apparaît pas dans la liste propre au capital perte de profession (§ 2), mais la portée de cette liste est classée ambiguë.\nBase jump : exclu pour toutes les garanties (§ 1-14°, § 2-7°, § 3-8°). Cette exclusion NE PEUT PAS être levée : le § 4 ne vise que les § 1-8° à 12°, § 2-5° et 6°, § 3-3°a, 5° et 7°. L'exception baptême ou initiation ne le couvre pas non plus.\nComment lever l'exclusion plongée : demande à l'adhésion ou en cours de contrat, dans les conditions de l'article 9 (mêmes règles d'âge et d'acceptation qu'une adhésion nouvelle). Il faut une demande écrite, détaillée et signée : nature et conditions de pratique, lieu, fréquence, période de l'année. L'assureur peut demander d'autres renseignements, puis accepte ou non.\nCoût : une cotisation annuelle supplémentaire, dont le montant n'est pas dans la notice. Une levée accordée figure au certificat d'adhésion : c'est là qu'il faut la vérifier.\nÀ noter : le point 7° du § 3 regroupe la plongée au-delà de 40 m et la spéléologie (levée « en bloc », point ambigu).",
+  "sources": [
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 9/, p. 19",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1 14/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 2 4/ à 7/, p. 20",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 3 7/ et 8/, p. 21",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 4, p. 21",
+   "Sérénité revenus 5 (Vie du contrat, résiliation, prescription) – Art. 9 § 1, p. 14"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Montant de la surprime et délai de réponse de l'assureur non précisés."
+ },
+ {
+  "id": 27,
+  "reponse": "Jambe cassée en Espagne et arrêt sur place : couverte SI elle reste affiliée à un régime obligatoire français ET garde son domicile fiscal en France (deux conditions cumulées). L'état de santé doit être constaté médicalement en France. Si l'assureur la convoque, l'examen a lieu en France sous peine de suspension ou de perte des droits ; le voyage est à sa charge, le médecin de l'assureur est payé par l'assureur.\nC'est un accident : pas de carence. Avec une franchise de 30 jours ou moins, l'IJ est due dès le 2e jour d'arrêt. Il faut envoyer l'attestation du médecin traitant dans les 15 jours, la preuve de l'accident et un RIB d'un compte en France.\nInstallation au Portugal : elle doit prévenir l'assureur au moins un mois avant le déménagement. Une personne résidant à l'étranger ne peut pas souscrire ce contrat, et les garanties cessent quand l'adhérent ne remplit plus les conditions de l'article 2. L'IJ frais professionnels est suspendue dès le dernier jour du mois de son installation permanente hors de France.\nCe qui est classé ambigu : la notice ne dit pas en toutes lettres que le départ à l'étranger met fin à toutes les garanties, et n'attache aucune sanction écrite au défaut de préavis. À faire confirmer par la gestion avant son départ, pour qu'elle reçoive le conseil adapté prévu.",
+  "sources": [
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 bis, p. 21",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 17 § 1, p. 22",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 5/, p. 25",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 d), n), o), p. 40",
+   "Sérénité revenus 4 (Déclarations, refus, fausse déclaration) – Art. 4 § 2, p. 11",
+   "Sérénité revenus 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 2 § 2, p. 5",
+   "Sérénité revenus 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5, p. 8",
+   "Sérénité revenus 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 6, p. 9"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Le sort exact des garanties après une installation à l'étranger est classé ambigu (déduit des conditions d'adhésion, pas écrit expressément). Aucune durée maximale de séjour à l'étranger n'est fixée."
+ },
+ {
+  "id": 28,
+  "reponse": "Mode forfaitaire : 80 € par jour indemnisé, sans déduction du régime obligatoire. IJCD versée au plus tard jusqu'au 90e jour ; un arrêt de 40 jours reste dans le crédit.\nAvec hospitalisation d'au moins une nuitée (franchise 14 jours) : IJ versée dès le 3e jour d'arrêt, soit du 3e au 40e jour = 38 jours × 80 € = 3 040 €. Ce calcul suppose que l'hospitalisation est au début de l'arrêt.\nSans hospitalisation : franchise de 14 jours, IJ du 15e au 40e jour = 26 jours × 80 € = 2 080 €.\nAccident (franchise de 30 jours ou moins) : IJ dès le 2e jour, soit du 2e au 40e jour = 39 jours × 80 € = 3 120 €. La pneumonie (maladie) suppose en plus que la carence de 3 mois soit passée.\nRéserves : la notice ne dit pas si les week-ends et jours fériés sont payés (calcul en jours calendaires). L'attestation du médecin traitant doit arriver dans les 15 jours, sinon l'arrêt est réputé commencer à sa réception.",
+  "sources": [
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.1, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 4/, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 5/, p. 25",
+   "Sérénité revenus 1 (Objet, garanties, souscription, montants) – Art. 1 § 2, p. 3",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 b/, p. 7",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 d), p. 40"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Week-ends et jours fériés : non précisé. Si l'hospitalisation a lieu au milieu de l'arrêt, le point de départ du « 3e jour » n'est pas précisé."
+ },
+ {
+  "id": 29,
+  "reponse": "Enchaînement (chirurgien-dentiste = profession médicale) : la maladie doit avoir commencé après la carence de 3 mois. IJCD du 8e au 90e jour d'arrêt (dès le 3e jour en cas d'hospitalisation d'au moins une nuitée, dès le 2e en cas d'accident). IJ relai à partir du 91e jour (franchise de 90 jours, aucune réduction possible). L'IJ relai n'est jamais versée en même temps que l'IJCD, qui est prioritaire.\nFin des IJ relai : au 37e mois d'arrêt, que la notice appelle « terme du service des indemnités journalières » (jusqu'au 1095e jour en cas de trouble psychopathologique).\nRente invalidité, avec IJ relai : s'il ne peut plus exercer aucune activité, la rente démarre au 37e mois. S'il peut exercer une autre activité, ou si son taux est entre 33 et 66 % (15 et 66 % en formule 6), elle démarre à la date où l'assureur reconnaît la consolidation (point ambigu). Une rente d'invalidité totale met fin aux IJ ; une rente partielle peut se cumuler avec les IJ.\nÀ déclarer : attestation du médecin traitant (pas lui-même) dans les 15 jours, puis chaque mois une prolongation et une attestation sur l'honneur de non-exercice. Surtout, déclaration de sinistre de longue durée dans les 6 mois de l'arrêt ET avant consolidation, avec certificat médical sous pli confidentiel (cause, nature et date d'origine, traitement, date de cessation, durée probable ou date de consolidation). Sinon, la consolidation ne peut pas être fixée avant la réception de la demande de rente.\nDemande de rente : dès la consolidation ou l'aggravation, au plus tard 2 ans après la consolidation ou après le 37e mois d'arrêt (IJ relai), ou dès la rente du régime obligatoire. Pièces : certificat (taux, date de consolidation, capacité ou non d'exercer), titre de pension du régime obligatoire, preuve de cessation (cession de clientèle, radiation de l'Ordre) s'il y a lieu, RIB France, carte d'identité, attestation Sécurité sociale. En indemnitaire : décomptes du régime obligatoire et 2035. Titre de rente sous 30 jours après le dossier complet.\nNe pas annoncer la dégressivité 100/75/50 % : son champ d'application est classé ambigu.",
+  "sources": [
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.1, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.2, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 4/, p. 24-25",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 25 § 1 A/ et B/, p. 34",
+   "Sérénité revenus 10 (Invalidité, rente) – Section 4, p. 35",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 28 1/, p. 35",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 a) b) d) e), p. 39-40",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 36, p. 41",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 37, p. 41",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 24, p. 34"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Le terme « normal » de l'IJ relai n'est donné qu'indirectement (37e mois, art. 25). Points ambigus : entrée en jouissance (date de reconnaissance de la consolidation) et dégressivité."
+ },
+ {
+  "id": 30,
+  "reponse": "Fin des IJFP : par dérogation au terme choisi (730 jours), le versement s'arrête 90 jours après la cession de la clientèle. Avec une cession le 1er juin, les IJFP s'arrêtent vers le 30 août, bien avant le 730e jour. Elles s'arrêtent plus tôt s'il reprend une activité (sauf mi-temps thérapeutique indemnisé), si son état ne justifie plus l'arrêt ou si le crédit est épuisé.\nLa cession est un changement ou une cessation d'activité : il doit la déclarer par lettre recommandée avec avis de réception dans le mois.\nCe que couvrent les IJFP : les frais professionnels de l'assuré non salarié qui réside en France. En mode indemnitaire, la prestation journalière ne dépasse pas 1/365e du total des frais professionnels déclarés au fisc : pour un BNC, ce sont les dépenses déductibles au sens de l'article 93-1 du CGI.\nNe sont jamais assurables : les remboursements de prêts, même professionnels, et les rétrocessions d'honoraires. À la souscription, l'IJFP est plafonnée aux dépenses professionnelles hors achats et frais financiers (BNC).\nEn mode forfaitaire, le montant souscrit est versé quels que soient les frais réels. L'IJFP n'est pas prise en compte dans les prestations « cancer » ni « aidants ».",
+  "sources": [
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 21, p. 29",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.5, p. 24",
+   "Sérénité revenus 4 (Déclarations, refus, fausse déclaration) – Art. 4 § 2, p. 11",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 29 § 1 2/, p. 36",
+   "Sérénité revenus 1 (Objet, garanties, souscription, montants) – Art. 1 § 3, p. 4",
+   "Sérénité revenus 4 (Déclarations, refus, fausse déclaration) – Art. 5, p. 11",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 29 § 2, p. 36"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "La notice ne précise pas si le jour de la cession compte dans les 90 jours (date de fin exacte à confirmer)."
+ },
+ {
+  "id": 31,
+  "reponse": "Couverture : le ski de loisir hors compétition n'est pas une exclusion de la notice. C'est un accident, donc pas de carence.\nDépart : l'IJR démarre au 1er jour du remplacement. En principe, pas avant le 8e jour d'arrêt (franchise de 7 jours). Mais en cas d'accident, avec une franchise de 30 jours ou moins, elle est due dès le 1er jour de remplacement et pas avant le 2e jour d'arrêt. Arrêt le 10 janvier, remplaçant le 14 janvier (5e jour d'arrêt) : IJR due à partir du 14 janvier.\nMontant : double limite, coût réel du remplacement et montant souscrit. Coût = 70 % × 500 € = 350 € par jour, inférieur aux 400 € souscrits : il touchera 350 € par jour de remplacement.\nDurée : jusqu'au 365e jour d'arrêt au plus. Arrêt plus tôt en cas de reprise, de fin du contrat de remplacement ou de crédit épuisé.\nPièces : contrat de remplacement (durée, pourcentage rétrocédé), attestation sur l'honneur des honoraires encaissés et rétrocédés, attestation de cessation d'activité médicale libérale. Aussi l'attestation du médecin traitant dans les 15 jours et la preuve de l'accident.\nRéserve : le mode indemnitaire ou forfaitaire de l'IJR n'est pas précisé dans la notice (point ambigu).",
+  "sources": [
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.4, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 4.1, p. 25",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 21, p. 29",
+   "Sérénité revenus 7 (Risques exclus et territorialité) – Art. 16 § 1, p. 19-20",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 a/, p. 7",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 c) d) n), p. 40",
+   "Sérénité revenus 1 (Objet, garanties, souscription, montants) – Points ambigus (mode de l'IJR)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Mode indemnitaire ou forfaitaire de l'IJR non précisé ; paiement des jours sans honoraires (week-ends) non précisé."
+ },
+ {
+  "id": 32,
+  "reponse": "Crédit IJCD = durée contractuelle du 15e au 90e jour, soit 76 jours indemnisables.\n1er arrêt de 50 jours : indemnisé du 15e au 50e jour = 36 jours.\n2e arrêt, même péricardite, après 4 mois de reprise : c'est une rechute à moins d'un an, donc pas de franchise. Mais pour la même pathologie après moins d'un an de reprise, les jours déjà indemnisés sont déduits : il reste 76 − 36 = 40 jours. Sur les 60 jours d'arrêt, 40 seront indemnisés (du 1er au 40e jour), puis le crédit est épuisé.\nSi c'est une autre maladie : l'IJCD repart sur un crédit complet. Mais ce n'est pas une rechute, donc la franchise de 14 jours s'applique à nouveau : indemnisation du 15e au 60e jour = 46 jours.\nRéserves : c'est l'assureur qui apprécie s'il s'agit de la « même pathologie » (pas de définition dans la notice), en se fondant sur une rechute de caractéristiques identiques et de même cause. Si la péricardite avait commencé pendant la carence, aucune rechute ne serait prise en charge.",
+  "sources": [
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 2/, p. 23",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3/, p. 23",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.1, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 6/, p. 25",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 b/, p. 8"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 33,
+  "reponse": "Arrêt de 60 jours : l'IJCD est versée du 15e au 60e jour = 46 jours × 120 € = 5 520 € (sauf hospitalisation ou accident, qui réduisent la franchise).\nMi-temps thérapeutique : il y a droit. C'est un libéral titulaire d'une IJCD, son arrêt total (60 jours) est au moins égal à sa franchise, et le mi-temps est prescrit et médicalement justifié. Montant : la moitié de l'IJ souscrite, soit 60 € par jour.\nDurée : 365 jours consécutifs au plus par mi-temps, mais ces jours s'imputent sur le crédit de l'IJCD (15e-90e jour, soit 76 jours, dont 46 déjà pris). Il resterait environ 30 jours × 60 € = 1 800 €, et non 3 mois. Lecture littérale de la notice : à confirmer par la gestion.\nDémarches : déclarer la reprise partielle dans les 5 jours. Fournir l'attestation du médecin traitant (début et durée prévisible du mi-temps), une attestation sur l'honneur d'exercice à mi-temps et, s'il y a lieu, les justificatifs du régime obligatoire.\nRéserve : l'article sur le mi-temps prévoit une déduction des prestations du régime obligatoire « si tel était le cas », même pour une IJ forfaitaire. Son effet sur un contrat forfaitaire n'est pas clair.",
+  "sources": [
+   "Sérénité revenus 9 (Mi-temps thérapeutique, maternité, paternité, enfant hospitalisé, cancer, aidants) – Art. 19 bis, p. 25-26",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.1, p. 24",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 19 2/, p. 23",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 20 § 2, p. 29",
+   "Sérénité revenus 8 (Indemnités journalières en arrêt de travail) – Art. 21, p. 29",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 f), p. 40"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "L'effet de l'imputation sur le crédit IJCD (limite à environ 30 jours) est déduit du texte, sans exemple. La déduction du régime obligatoire en mode forfaitaire n'est pas claire."
+ },
+ {
+  "id": 34,
+  "reponse": "Prestation garde d'enfant hospitalisé : elle y a droit. Elle est titulaire d'une IJCD, son fils a moins de 18 ans, l'hospitalisation dure au moins 15 jours continus et elle a cessé son activité. La méningite doit avoir commencé après le délai de 3 mois suivant la prise d'effet, ce qui est le cas avec un an d'adhésion.\nMontant : 30 € par jour, plafonnés à l'IJ souscrite si elle est inférieure (ici 40 €, donc 30 €). Versée du 4e au 25e jour d'hospitalisation = 22 jours × 30 € = 660 €. Le maximum est le 90e jour pour une même affection.\nElle ne réduit pas le crédit de son IJCD. Paiement mensuel à terme échu, sur bulletin de séjour et attestation sur l'honneur de cessation d'activité (ou justificatifs d'une garde payée).\nDeux enfants hospitalisés en même temps (au moins 15 jours) : une seule prestation est versée, pas deux.",
+  "sources": [
+   "Sérénité revenus 9 (Mi-temps thérapeutique, maternité, paternité, enfant hospitalisé, cancer, aidants) – Art. 19 quater, p. 26-27",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 b/, p. 7",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 h), p. 40"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "La notice ne dit pas si le premier versement attend les 15 jours d'hospitalisation (point classé ambigu, sans effet sur le montant ici)."
+ },
+ {
+  "id": 35,
+  "reponse": "Il peut avoir droit à l'IJ pour traitements oncologiques ambulatoires : il est libéral titulaire d'une IJCD et n'a pas d'arrêt de travail prescrit. Les traitements doivent être prescrits, discontinus, réguliers, durer au plus une journée et se faire sur plusieurs mois dans un centre hospitalier ou agréé : c'est le cas d'une chimio hebdomadaire sur 6 mois. Le cancer doit avoir commencé après la carence de 3 mois.\nBase : 100 % des IJ souscrites, SANS l'IJFP ni l'IJR, donc 150 € par jour. Les 100 € de frais professionnels ne comptent pas.\nVersement par demi-journée de traitement, dans la limite de 15 jours par protocole (protocole de 2 ans au plus). Environ 26 demi-journées sur 6 mois : si une demi-journée vaut une demi-IJ, cela fait 26 × 75 € = 1 950 € (13 jours consommés). Si chaque demi-journée comptait pour un jour, le plafond de 15 jours limiterait à 15 × 150 € = 2 250 €.\nLa notice ne tranche pas cette règle de calcul (point classé ambigu) : à confirmer par la gestion avant d'annoncer un chiffre.\nPas de cumul avec des IJ d'arrêt, pas d'effet sur le crédit IJCD. Paiement mensuel à terme échu sur certificat spécifique, protocole de l'oncologue et attestation du centre.",
+  "sources": [
+   "Sérénité revenus 9 (Mi-temps thérapeutique, maternité, paternité, enfant hospitalisé, cancer, aidants) – Art. 19 quinquies, p. 27",
+   "Sérénité revenus 9 (Mi-temps thérapeutique, maternité, paternité, enfant hospitalisé, cancer, aidants) – Art. 21, p. 29",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 b/, p. 7",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 i), p. 40"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Point classé ambigu : valeur d'une demi-journée (moitié de l'IJ ?) et façon de compter les demi-journées dans les 15 jours."
+ },
+ {
+  "id": 36,
+  "reponse": "Mère dépendante : elle a droit à l'IJ « aide aux aidants ». Elle est libérale titulaire d'une IJCD, la personne est sa mère (ascendante directe au 1er degré), et la dépendance vient d'un AVC survenu après la prise d'effet de l'adhésion. La dépendance doit être permanente (actes de la vie courante) et stabilisée médicalement.\nMontant : 100 % des IJ souscrites, SANS l'IJR, donc 120 € par jour. Durée : au plus 3 jours consécutifs à partir de sa cessation totale d'activité. Elle s'arrête 5 jours mais ne touchera que 3 × 120 € = 360 €.\nLa prestation n'est versée qu'une seule fois par parent. Elle ne se cumule pas avec des IJ d'arrêt et ne réduit pas le crédit IJCD.\nPièces : certificat du médecin traitant de sa mère (sous pli confidentiel au médecin-conseil), livret de famille, attestation sur l'honneur de cessation d'activité avec les dates.\nGrand-mère : RIEN. La garantie ne vise que le père et la mère de l'adhérent.",
+  "sources": [
+   "Sérénité revenus 9 (Mi-temps thérapeutique, maternité, paternité, enfant hospitalisé, cancer, aidants) – Art. 19 septies, p. 28-29",
+   "Sérénité revenus 3 (Délais de carence) – Art. 19 septies, p. 28",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 k), p. 40"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 37,
+  "reponse": "Taux d'invalidité (formule 3, barème croisé) : ligne « incapacité professionnelle 60 », colonne « fonctionnelle 40 », soit 45,79 %. C'est entre 33 % et 66 %, et le seuil de 33 % est atteint.\nChirurgienne-dentiste (profession médicale) : calcul en T/66, soit 45,79/66 = 69,4 % de la rente de base. 36 000 € × 45,79/66 ≈ 24 976 € par an (environ 2 081 € par mois).\nKiné (profession non médicale), même situation en formule 3 : rente au taux effectif, soit 45,79 % × 36 000 € ≈ 16 484 € par an (environ 1 374 € par mois).\nMode forfaitaire : aucune déduction des autres prestations. Le taux est fixé par le médecin-conseil de l'assureur, indépendamment de la Sécurité sociale. Il peut être révisé si l'état de santé évolue.\nPaiement mensuel à terme échu, à partir de l'entrée en jouissance (consolidation reconnue, ou 37e mois selon le cas). Revalorisation possible, non garantie.",
+  "sources": [
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23-1 § 1, p. 30-31 (tableau croisé)",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23-1 § 2, p. 31",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 2, p. 5",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23, p. 30",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 25, p. 34",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 29 § 2, p. 36"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 38,
+  "reponse": "Son taux : impossible à donner à l'avance. Il est fixé par expertise du médecin-conseil de l'assureur, indépendamment de la Sécurité sociale. En formules 4, 5 et 6, il se calcule sur l'incapacité professionnelle seule (0 à 100 %, selon sa façon d'exercer, les conditions normales du métier et ses possibilités restantes), ou sur le barème croisé fonctionnel/professionnel s'il est plus favorable.\nFormule 4 (kiné = profession non médicale) : rien sous 33 %. De 33 % à moins de 66 % : rente au taux effectif (ex. 40 % donne 40 % de la rente). À 66 % ou plus : rente entière s'il cesse totalement et définitivement toute activité libérale et/ou salariée, sinon 2/3.\nFormule 5 (réservée aux paramédicaux, donc possible pour lui) : rien sous 33 %. De 33 % à moins de 66 % : T/66 (ex. 40 % donne 60,6 %). À 66 % ou plus : rente entière s'il cesse totalement son exercice. Sinon 100 % de la rente de base, moins ses revenus de la période de référence en indemnitaire (déduction plafonnée à 1/3), sans déduction en forfaitaire.\nFormule 6 : seuil abaissé à 15 %. De 15 % à moins de 66 % : T/66 (ex. 20 % donne 30,3 %). À 66 % ou plus : mêmes règles que la formule 5.\nS'agissant d'un accident, pas de carence. Il faut attendre la consolidation, déclarer dans les délais (6 mois, puis demande de rente au plus tard 2 ans après la consolidation). Vérifier sur le certificat la formule et le mode souscrits.\nPoint ambigu : la « période de référence » des revenus déduits n'est pas définie.",
+  "sources": [
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23, p. 30",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23-2 § 1 et § 2, p. 32-33",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23-3 § 1 et § 2, p. 33",
+   "Sérénité revenus 10 (Invalidité, rente) – Art. 23-4 § 1 et § 2, p. 33-34",
+   "Sérénité revenus 3 (Délais de carence) – Art. 3 § 4 a/, p. 7",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 36 et 37, p. 41"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Le taux réel dépend d'une expertise : aucun barème de l'épaule pour la rente dans les fiches. La « période de référence » n'est pas définie."
+ },
+ {
+  "id": 39,
+  "reponse": "Option 2 (barème spécial praticiens à activité chirurgicale importante) : phalange terminale de l'index = 80 % à droite et 70 % à gauche. Comme il est gaucher, les taux des membres supérieurs sont inversés : sa main droite prend le taux « gauche », soit 70 %. Capital = 70 % × 300 000 € = 210 000 €.\nOption 1 (barème fonctionnel standard) : la phalange terminale n'est pas listée. Seule la perte de l'index entier l'est (16 % à droite, 14 % à gauche), soit 14 % pour lui en tant que gaucher. Une perte partielle donne une réduction proportionnelle de ce taux, fixée par l'assureur. Le résultat serait très probablement sous le seuil de 10 %, en dessous duquel rien n'est versé.\nLe ski de loisir hors compétition n'est pas exclu. Le capital est calculé après consolidation. Il faut déclarer l'accident dans les 30 jours et demander le capital au plus tard 2 ans après la consolidation, avec un certificat du taux définitif.\nLe paiement solde définitivement cet accident.",
+  "sources": [
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Annexe, p. 44 (phalanges terminales)",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 33 § 2, p. 38",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 33 § 1, p. 38",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 33 § 3, p. 39",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 32 § 3, p. 38",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 39 et 40, p. 42",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 34, p. 39"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Barème standard : aucun taux pour la phalange terminale ; la réduction proportionnelle n'est pas chiffrée."
+ },
+ {
+  "id": 40,
+  "reponse": "Payé ? Probablement OUI, sous conditions. Le capital (150 000 €) est versé si l'incapacité atteint au moins 66 %, est non révisable et l'empêche définitivement d'exercer « sa profession OU sa spécialité ». L'invalidité est appréciée par rapport à un confrère du même âge, de la même profession et de la même spécialité. Pouvoir faire de la consultation n'empêche donc pas le versement si la chirurgie lui est définitivement impossible et que le taux professionnel atteint 66 %.\nAutres conditions : la maladie doit avoir commencé après la carence de 3 mois, et il ne doit pas être radié ou interdit d'exercer (hors raison médicale). C'est l'assureur qui décide, sur pièces et expertise s'il y a lieu.\nDélai : demande de règlement dans les 3 mois suivant la constatation médicale de l'incapacité devenue définitive. Joindre le certificat du médecin traitant (pas lui-même) au médecin-conseil, attestant au moins 66 % non révisable et l'impossibilité d'exercer, et un RIB en France. Ce délai est obligatoire (forclusion).\nCapital invalidité accident ensuite : NON. On ne peut pas le souscrire après avoir touché la perte de profession. De plus, l'adhésion suppose de ne pas être en incapacité de travail temporaire ou définitive. Le versement met aussi fin à la garantie perte de profession.\nPoint ambigu : la notice ne dit pas qui décide du caractère « non révisable » ni ce qu'entraîne concrètement un retard sur les 3 mois.",
+  "sources": [
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 30 § 1, p. 37",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 30 § 2, p. 37",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 31, p. 37",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 38, p. 42",
+   "Sérénité revenus 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 11 § 1, p. 15",
+   "Sérénité revenus 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 2 § 2, p. 5",
+   "Sérénité revenus 11 (Capitaux invalidité, perte de profession et accident) – Art. 3 § 4 b/, p. 7"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Qui fixe le caractère « non révisable » : non précisé. Effet concret d'un dépassement du délai de 3 mois : non précisé (forclusion générale seulement)."
+ }
+]

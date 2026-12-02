@@ -1,0 +1,235 @@
+[
+ {
+  "id": 1,
+  "reponse": "En mode indemnitaire : oui, l'assureur verse la différence, mais il déduit l'IJ que la caisse aurait dû verser, même si elle n'a rien payé. Si la caisse n'indemnise pas pour une raison administrative qui ne remet pas en cause l'affiliation, par exemple une déclaration tardive, l'IJ AGMF est calculée « sous déduction de l'indemnité journalière qu'aurait dû percevoir l'assuré » dans des conditions normales. Donc 100 € - 50 € = 50 €/jour, après la franchise du certificat. S'y ajoute le plafond du principe indemnitaire : jamais plus que ses revenus nets d'activité.\nEn mode forfaitaire : 100 €/jour, quel que soit ce que versent la caisse et les autres contrats (toujours après franchise et dans la limite du crédit d'indemnisation).\nChanger de mode : possible une seule fois dans la vie du contrat, et seulement s'il n'y a aucun sinistre en cours. Ce n'est donc pas possible pour cet arrêt. Le changement vaut pour toutes les garanties prises sur ce mode. Il suit les mêmes conditions qu'une adhésion nouvelle : limite d'âge (moins de 55 ans pour un kiné, profession non médicale), acceptation médicale et nouveaux délais de carence. Il faut fournir la dernière 2035 (annexes A et B). Une rechute est ensuite indemnisée selon le mode de l'arrêt initial.",
+  "sources": [
+   "Fiche 10 (Invalidité, rente) – Art. 29 § 1 1/, p. 36 (déduction de l'IJ que le régime obligatoire aurait dû verser ; principe indemnitaire)",
+   "Fiche 10 (Invalidité, rente) – Art. 29 § 2, p. 36 (forfaitaire)",
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 2, p. 3 (définitions indemnitaire / forfaitaire)",
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 9 § 1, p. 14 (changement de mode : une fois, sans sinistre en cours, carences, 2035)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 2 § 2, p. 5 (limite d'âge moins de 55 ans pour les non-médicaux)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 6/, p. 25 (rechute indemnisée selon le mode initial)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 2,
+  "reponse": "Non, pas d'IJCD seules. Les garanties indemnités journalières (IJCD, IJ relai, IJ frais professionnels, IJ de remplacement) doivent obligatoirement être accompagnées de deux garanties :\n1) une rente invalidité ou un capital « invalidité - perte de profession » ;\n2) un capital décès, une rente en cas de décès ou une rente éducation (garanties de la notice « Protection décès »).\nSi elle est en activité et à jour de ses cotisations maladie et vieillesse obligatoires, l'IJCD (comme la rente invalidité) doit être prise en Madelin.\nPlafond : le cumul IJCD + IJ relai ne peut pas dépasser ses revenus (BNC s'il s'agit d'une libérale en nom propre au BNC). Infirmière = profession non médicale : la franchise 7 jours ne lui est pas ouverte. L'IJCD démarre au 4e (franchise 3 jours, fermée à la souscription), 15e ou 31e jour et dure jusqu'au 90e jour.\nMontant minimum : la notice parle de « seuils minima de souscription obligatoire » mais n'en donne aucun chiffre. Je ne peux pas l'indiquer : voir le bulletin d'adhésion ou le document commercial.",
+  "sources": [
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 2, p. 3 (garanties à souscrire ensemble, seuils minima)",
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 2, p. 4 (accompagnement obligatoire invalidité + décès ; Madelin obligatoire pour l'IJCD)",
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 3, p. 4 (plafond BNC)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.1, p. 24 (franchises IJCD, 7 jours réservée aux professions médicales)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Le montant chiffré des « seuils minima de souscription obligatoire » (et donc le minimum d'IJCD) n'est pas dans les fiches."
+ },
+ {
+  "id": 3,
+  "reponse": "Pour un médecin en activité et à jour de ses cotisations maladie et vieillesse obligatoires (URSSAF/CARMF) :\n- Madelin OBLIGATOIRE : IJ courte durée (IJCD), IJ relai et rente invalidité.\n- Madelin AU CHOIX, en cochant la case du bulletin : IJ de remplacement (IJR, réservée aux professions médicales libérales) et couverture des frais professionnels (IJFP).\n- Madelin IMPOSSIBLE : capital invalidité accident et capital invalidité perte de profession.\nLes cotisations Madelin sont déductibles au titre de l'article 154 bis du CGI, dans les plafonds de cet article. C'est à l'adhérent de vérifier qu'elles sont effectivement déductibles dans sa situation.\nIl doit justifier chaque année qu'il est à jour de ses cotisations maladie et vieillesse.\nPoints non tranchés : la notice ne dit pas si le choix Madelin facultatif se fait garantie par garantie (IJR d'un côté, IJFP de l'autre). Les garanties décès relèvent d'une autre notice, non couverte par ces fiches.",
+  "sources": [
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 2, p. 4 (Madelin facultatif / obligatoire / exclu ; art. 154 bis CGI)",
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 1, p. 3 (IJR pour les professions médicales libérales)",
+   "Fiche 4 (Déclarations, refus, fausse déclaration) – Art. 4 § 2, p. 11 (justificatifs annuels d'être à jour)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Les fiches ne disent pas si le Madelin facultatif se choisit garantie par garantie (IJR / IJFP) ; rien sur les garanties décès en Madelin (autre notice)."
+ },
+ {
+  "id": 4,
+  "reponse": "Elle est infirmière libérale en nom propre au BNC : la référence est sa dernière 2035, ou un prévisionnel ou une attestation de son expert-comptable.\n- IJ revenu : le cumul IJ relai + IJCD (ou la rente d'invalidité professionnelle) ne peut pas dépasser le BNC, soit 45 000 €/an.\n- IJ frais professionnels : au plus le total des « dépenses professionnelles », sans les « achats » ni les « frais financiers » : 30 000 - 4 000 - 1 000 = 25 000 €/an au maximum.\n- Remboursements de prêt (6 000 €/an) et rétrocessions d'honoraires : ce ne sont jamais des frais professionnels assurables. S'ils sont compris dans les 30 000 €, il faut encore les retirer. Les fiches ne disent pas comment ils apparaissent dans la 2035 : à vérifier sur la liasse.\n- En mode indemnitaire, une seconde limite s'applique : l'IJ frais professionnels ne peut pas dépasser 1/365e des frais professionnels déclarés au fisc. Sur 25 000 €, cela fait environ 68,49 €/jour.\n- Pas d'IJ de remplacement pour elle : réservée aux professions médicales.\nLes fiches ne donnent pas la conversion du plafond BNC annuel en IJ journalière : l'équivalent 45 000/365 ≈ 123 €/jour n'est qu'un repère, à faire valider par la gestion.",
+  "sources": [
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 1 § 3, p. 4 (plafonds BNC : revenu et frais hors achats / frais financiers ; prêts et rétrocessions exclus)",
+   "Fiche 10 (Invalidité, rente) – Art. 29 § 1 2/, p. 36 (IJFP au plus 1/365e des frais déclarés ; prêts non assurables)",
+   "Fiche 1 (Objet, garanties, souscription, montants) – Art. 2 § 2, p. 5 et Art. 1 § 1, p. 3 (IJR réservée aux professions médicales)"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Conversion du plafond annuel en montant journalier pour l'IJ revenu ; place des remboursements de prêt et des rétrocessions dans la 2035 (déjà inclus ou non dans les 30 000 €)."
+ },
+ {
+  "id": 5,
+  "reponse": "Conditions communes à vérifier pour toutes : affiliation à un régime obligatoire français, exercice libéral normal et régulier, pas en incapacité de travail au moment d'adhérer.\n- Chirurgienne-dentiste de 58 ans : OUI. Elle exerce une profession médicale au sens de la notice, avec une limite à moins de 60 ans à l'adhésion. Il faut qu'elle réside en métropole, dans un DOM, à Saint-Martin ou à Saint-Barthélemy.\n- Infirmière de 56 ans : NON. C'est une profession non médicale au sens de la notice, avec une limite à moins de 55 ans à l'adhésion.\n- Kiné installé à Nouméa : NON, quel que soit son âge. Les personnes qui résident en Nouvelle-Calédonie (comme en Polynésie française ou à l'étranger) ne peuvent pas souscrire.",
+  "sources": [
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 2 § 2, p. 5 (conditions d'âge, professions médicales, résidence, affiliation)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 6,
+  "reponse": "Couverture : la surprime est une condition particulière. L'adhésion prend donc effet à la date où il accepte ces conditions, soit le 5 avril, et non le 10 ou le 12 mars. C'est toutefois sous réserve qu'il paie la première cotisation (ou la fraction convenue). En aucun cas l'effet ne peut précéder la signature du bulletin. À partir du 5 avril : accident couvert tout de suite ; maladie couverte seulement si elle commence après 3 mois de carence (12 mois pour les troubles psychopathologiques).\nS'il ne paie pas l'appel émis le 6 avril dans les 30 jours de son émission (donc au plus tard autour du 6 mai), ou si son chèque est rejeté : l'acceptation devient caduque et l'assurance est de nul effet.\nRéserve médicale au lieu de la surprime : c'est une acceptation qui exclut les suites d'affections précises antérieures à l'adhésion, ou qui limite ou exclut une garantie. En papier, il doit renvoyer au médecin-conseil un exemplaire signé « bon pour accord », sous pli confidentiel, dans un délai impératif de 15 jours à compter de l'envoi de la lettre. En sélection en ligne, il doit signer numériquement dans les 30 jours de la notification. S'il refuse ou ne répond pas à temps, il n'y a pas d'adhésion et la cotisation est intégralement remboursée. Pour la date d'effet, la notice cite « surprime, exclusion... » parmi les conditions particulières : on peut penser que l'effet est aussi à la date d'acceptation, mais l'article 6 distingue conditions particulières et réserves. À confirmer.",
+  "sources": [
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 2, p. 6 (effet à l'acceptation des conditions particulières ; 30 jours pour payer ; jamais avant la signature)",
+   "Fiche 4 (Déclarations, refus, fausse déclaration) – Art. 6, p. 12 (réserves : 15 jours papier, 30 jours en ligne, à défaut pas d'adhésion)",
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 a/ et b/, p. 7-8 (carences)"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "La date d'effet exacte en cas d'acceptation avec réserves (art. 6) n'est pas écrite noir sur blanc : elle est seulement déduite de « surprime, exclusion... » de l'art. 3 § 2."
+ },
+ {
+  "id": 7,
+  "reponse": "Elle a adhéré par téléphone sans voir de conseiller : c'est une vente à distance, avec droit de renonciation. Elle a 30 jours calendaires révolus à compter du 5 mars, jour où elle a été informée de la prise d'effet. Le délai court donc jusqu'au 4 avril à 24 h. Sa lettre recommandée reçue le 20 mars est dans les temps.\nElle avait demandé l'exécution immédiate. L'adhésion prend donc fin rétroactivement à la date de réception du recommandé, le 20 mars.\nCotisations : AGMF garde la part correspondant à la période du début de l'adhésion au 20 mars. Elle rembourse la part postérieure au 20 mars au plus tard dans les 30 jours de la réception de la renonciation, par le même moyen de paiement que la première cotisation.\nLes 300 € d'IJ : elle doit les restituer dans les 30 jours suivant la renonciation. Au-delà, les sommes non rendues portent intérêt au taux légal de plein droit. Le fait que l'entorse soit un accident couvert dès la date d'effet n'y change rien.\nDans sa lettre (modèle en fin de notice), le paragraphe sur le remboursement et la restitution est à remplir justement parce qu'il s'agit d'une adhésion à distance avec exécution immédiate.",
+  "sources": [
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 3.1 et 3.1.1, p. 6-7 (vente à distance, 30 jours, exécution immédiate)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 3.1.2, p. 7 (fin rétroactive, cotisation conservée et remboursée, restitution des prestations)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Annexe, p. 43 (modèle de lettre)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 8,
+  "reponse": "Non. Le burn-out fait partie des troubles psychopathologiques, qui ont une carence de 12 mois incompressible à compter de la date d'effet. Elle court donc jusqu'au 1er janvier 2027. Son arrêt du 1er septembre 2026 tombe à 8 mois : la pathologie commence pendant la carence et n'est pas prise en charge.\nRechute en 2027 : pas de prise en charge non plus. Une pathologie qui commence pendant le délai de carence n'est jamais couverte, ni ses arrêts ou invalidités, y compris en cas de rechute après la carence.\nPour information : même avec un ancien contrat équivalent, cette carence de 12 mois ne peut pas être supprimée. Pour un trouble psychopathologique couvert plus tard, la franchise de 7 ou 14 jours passe à 30 jours pour un kiné (profession non médicale).\nSeule réserve : la notice ne définit pas le « point de départ de la maladie ». Ici, l'arrêt lui-même est dans la période de carence, donc la conclusion ne change pas.",
+  "sources": [
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 b/, p. 8 (12 mois incompressibles ; définition des troubles psychopathologiques ; exclusion de la rechute)",
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 d/, p. 8 (carence psy jamais supprimable)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 6/, p. 25 (rechute d'une pathologie née pendant la carence)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 3/, p. 23 (franchise de 30 jours pour les troubles psy des non-médicaux)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 9,
+  "reponse": "Non, en principe. Pour être dispensé des carences, il faut avoir eu une garantie équivalente ou supérieure ET produire un certificat de radiation volontaire dont la date se situe dans les 30 jours avant la demande d'adhésion. Entre le 15 février et le 1er avril, il y a 45 jours : la condition n'est pas remplie.\nIl aura donc les carences normales : accident couvert dès la date d'effet, maladie après 3 mois (sauf autre mention au certificat). Le délai lié à la grossesse, à la maternité et à la paternité s'applique aussi.\nDans tous les cas, la carence de 12 mois pour les troubles psychopathologiques n'aurait jamais pu être supprimée.\nLa notice ne définit pas la « garantie équivalente ou supérieure ». Si le dossier était dans les délais, il faudrait faire valider l'équivalence par la gestion. Si la suppression est accordée, elle est inscrite sur le certificat d'adhésion.",
+  "sources": [
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 d/, p. 8 (radiation volontaire dans les 30 jours ; carence psy exclue de la dispense)",
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 a/ b/ c/, p. 7-8 (carences applicables)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 10,
+  "reponse": "- Fracture du poignet du 20 mars (chute de vélo) : COUVERTE. Un accident est garanti dès la date d'effet, sans carence, sous réserve des exclusions : le vélo n'est pas cité, sauf course ou défi hors compétition normale. Il est aussi sous réserve qu'elle prouve l'accident et son lien avec l'arrêt. Avec une franchise de 30 jours ou moins, l'IJ est due dès le 2e jour d'arrêt pour un accident (sauf l'IJ relai, dont les franchises sont de 90 jours ou plus).\n- Appendicite opérée le 10 avril : NON COUVERTE. C'est une maladie dont le point de départ se situe pendant les 3 mois de carence (du 1er mars au 1er juin). Ni ses arrêts ni ses suites ne sont pris en charge.\n- Complication de l'opération : NON COUVERTE. La notice précise que l'incapacité due à un traitement chirurgical n'est pas un accident. Elle se rattache à l'appendicite, née pendant la carence.\nÀ faire confirmer : si l'appendicite est survenue pendant l'arrêt pour le poignet, la règle « nouvelle maladie pendant un arrêt = assimilée à une rechute, prolongation possible » pourrait être invoquée. Mais la carence la vise expressément. De plus, le « point de départ de la maladie » n'est pas défini. À faire trancher par la gestion.",
+  "sources": [
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 a/, p. 7 (accident dès la date d'effet ; traitement chirurgical non accidentel ; preuve)",
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 b/, p. 7-8 (carence de 3 mois, pathologies nées pendant la carence)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 5/, p. 25 (accident : IJ dès le 2e jour pour une franchise de 30 jours ou moins)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 7/, p. 25 (nouvelle maladie pendant un arrêt)",
+   "Fiche 7 (Risques exclus et territorialité) – Art. 16 § 1 13/, p. 19 (courses, défis)"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Le « point de départ de la maladie » n'est pas défini ; l'articulation entre une nouvelle maladie pendant un arrêt couvert (art. 19 7/) et la carence n'est pas traitée."
+ },
+ {
+  "id": 11,
+  "reponse": "Délai d'attente : l'adhésion a pris effet le 1er février 2026, au moins 4 mois avant la conception présumée du 20 juin 2026 (4 mois tombent le 1er juin). La condition est remplie. C'est la notice 2026 qui s'applique : adhésion postérieure au 1er janvier 2025.\n1) Grossesse pathologique (octobre) : elle est traitée comme une maladie et ouvre droit aux IJ « grossesse pathologique » au titre de son IJCD. Les règles sont celles de son certificat : franchise (réduite si elle est hospitalisée), versement jusqu'au 90e jour, et déduction de ce que verse sa caisse si elle est en indemnitaire. Ces IJ s'arrêtent pendant le congé légal de maternité.\n2) Allocation maternité : sage-femme = profession médicale, grossesse multiple, donc 2 800 € (au lieu de 2 000 €). Elle est versée à partir de l'arrêt total d'activité pour la grossesse, au plus tôt au début du congé légal de maternité, y compris après une prise en charge en grossesse pathologique. Elle ne se cumule pas avec des IJ sur la même période. Elle ne réduit pas le crédit de son IJCD. Si elle a plusieurs contrats AGMF, le plafond global est de 2 800 € par grossesse.\nPièces : demande précisant une grossesse gémellaire, justificatif médical (date présumée du début de grossesse et date prévue d'accouchement), attestation sur l'honneur de cessation totale, dates du congé maternité.",
+  "sources": [
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 c/, p. 8 (4 mois avant la conception)",
+   "Fiche 7 (Risques exclus et territorialité) – Art. 16 § 1 15/, p. 20 (grossesse pathologique = maladie ; arrêt des IJ pendant le congé maternité)",
+   "Fiche 9 (Mi-temps thérapeutique, maternité, paternité...) – Art. 19 ter, p. 26 (allocation maternité 2 800 € en grossesse multiple, profession médicale ; versement ; non-cumul ; plafond global)",
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 g), p. 40 (justificatifs)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.1 et 4/, p. 24-25 (IJCD, réduction de franchise en cas d'hospitalisation)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 12,
+  "reponse": "Oui, en principe : une allocation paternité de 750 €. Il est kiné (profession non médicale) et il s'agit d'une naissance multiple ; le montant pour une naissance simple serait de 500 €.\nConditions remplies d'après les faits :\n- titulaire de l'IJCD ;\n- délai d'attente acquis (adhésion au moins 4 mois avant la conception, ce qui est probable avec 2 ans d'ancienneté) ;\n- il touche l'IJ du régime obligatoire pour le congé de paternité et d'accueil de l'enfant ;\n- il a cessé toute activité.\nNe pas être le père biologique n'empêche rien : la notice couvre aussi le partenaire de PACS de la mère, à condition qu'il fournisse les pièces données au régime obligatoire pour obtenir ce congé.\nVersée à partir de l'arrêt total d'activité pour ce congé. Elle ne se cumule pas avec des IJ d'arrêt de travail sur la même période et ne réduit pas le crédit de son IJCD. Si plusieurs contrats AGMF, le plafond global est de 750 €.\nPièces : demande (grossesse gémellaire), justificatif médical de la date présumée de début de grossesse, acte de naissance ou livret de famille, attestation de cessation totale, justificatifs de l'IJ paternité de la caisse, plus ses pièces de PACS.\nÀ vérifier : si l'adhésion était en cours au 1er janvier 2025 et la conception antérieure au 1er avril 2025, c'est la notice 2024 qui s'applique. C'est peu probable pour une naissance actuelle.",
+  "sources": [
+   "Fiche 9 (Mi-temps thérapeutique, maternité, paternité...) – Art. 19 sexies, p. 27-28 (conditions, bénéficiaire non-père pacsé, 750 € naissance multiple non-médical, non-cumul, plafond)",
+   "Fiche 3 (Délais de carence) – Art. 3 § 4 c/, p. 8 (délai d'attente)",
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 j), p. 40 (justificatifs)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 13,
+  "reponse": "L'attestation du médecin traitant (date de cessation totale et durée probable) doit parvenir dans les 15 jours suivant l'arrêt. Au-delà, il est considéré comme ayant cessé son activité le jour où AGMF reçoit ce document. Arrêt le 1er mars, envoi le 1er avril : l'arrêt est réputé commencer à la date de réception (le 1er avril au plus tôt).\nComme la franchise se compte à partir du point de départ de l'arrêt, sa franchise de 14 jours court depuis cette date. Avec une réception le 1er avril, l'IJCD serait versée à partir du 15 avril environ, sauf réduction pour hospitalisation (dès le 3e jour après au moins une nuitée, dès le 8e jour si l'arrêt a débuté par une hospitalisation ambulatoire). Les jours de mars ne seraient pas indemnisés. Ce mécanisme est déduit des textes et classé ambigu dans la fiche : à faire confirmer par la gestion.\nCertificat signé par lui-même : NON. L'attestation, le certificat médical (cause, nature de la maladie, traitement) et les prolongations mensuelles doivent être établis par le médecin traitant, « qui ne peut être l'assuré lui-même ». Cela vaut aussi pour un professionnel de santé.\nÀ vérifier par ailleurs : carence maladie de 3 mois respectée, et envoi chaque mois des prolongations et de l'attestation sur l'honneur de non-exercice.",
+  "sources": [
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 d), p. 40 (15 jours ; à défaut, cessation au jour de réception ; médecin traitant ≠ assuré)",
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 35 e), p. 40 et Art. 28 1/, p. 35 (certificat, prolongations mensuelles)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 3/, p. 23 (franchise comptée depuis le point de départ de l'arrêt)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 4/, p. 24 (réduction de franchise 14 jours en cas d'hospitalisation)"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "L'effet exact d'une attestation tardive sur la franchise n'est pas écrit en toutes lettres (classé ambigu dans la fiche 12) ; il manque aussi la date exacte de réception par AGMF."
+ },
+ {
+  "id": 14,
+  "reponse": "Principe : la garantie arrêt de travail (ITT) cesse le dernier jour du mois de liquidation de sa retraite (activité principale), au plus tard à l'âge fixé par l'article L.351-8 1° du Code de la Sécurité sociale. Cet âge n'est pas chiffré dans la notice.\nIl peut garder ses IJ jusqu'à la veille de ses 70 ans par prorogation : prolongation d'activité (réservée aux professions médicales et libérales) ou cumul emploi-retraite, si la liquidation et la poursuite d'activité se suivent sans interruption. Conditions :\n- justifier qu'il continue d'exercer ;\n- être à jour de son régime obligatoire ;\n- obtenir l'accord préalable de l'assureur (examen de santé aux frais de l'assureur, documents demandés) ;\n- faire la demande AVANT l'âge terme.\nLe montant garanti reste la totalité du dernier montant souscrit.\nLimites pour les arrêts qui commencent après la prorogation : IJCD jusqu'au 90e jour ; IJ relai jusqu'au 365e jour ; IJ frais professionnels jusqu'au 180e jour (si le terme choisi était le 180e ou le 365e) ou jusqu'au 365e (s'il était le 730e ou le 1095e) ; IJ de remplacement jusqu'au 180e jour.\nRente invalidité : point ambigu. Le tableau du § 5 ne rattache la prorogation qu'à l'ITT, alors que le texte du § 5.2 dit « les garanties ». Sans prorogation, l'invalidité partielle (ou d'au moins 66 % avec activité résiduelle) cesse à la liquidation de la retraite, au plus tard à l'âge L.351-8 1°. L'invalidité totale sans activité cesse à la liquidation pour inaptitude, au plus tard à l'âge D.351-1-14, avec une prorogation exceptionnelle de 4 mois au plus sur récépissé de demande de retraite. À faire confirmer par la gestion.",
+  "sources": [
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5, p. 8 (tableau des termes, prorogation exceptionnelle de 4 mois)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5.1, 5.2 et 5.3, p. 9 (âges légaux, prorogation jusqu'au 70e anniversaire, cumul emploi-retraite)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 3.3, p. 24 (durées maximales après prorogation)",
+   "Fiche 10 (Invalidité, rente) – Art. 26, p. 35 (fin de la rente au terme de l'art. 3 § 5)"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "L'âge chiffré des articles L.351-8 1° et D.351-1-14 du CSS ; on ne sait pas si la rente invalidité est prorogeable (point classé ambigu)."
+ },
+ {
+  "id": 15,
+  "reponse": "Je ne peux pas donner d'âge exact à partir des fiches. La notice fixe la fin de la garantie arrêt de travail au dernier jour du mois où elle liquide sa retraite (activité principale), y compris pour inaptitude. Elle fixe une borne maximale : l'âge prévu à l'article L.351-8 1° du Code de la Sécurité sociale (pour un assuré qui exerce encore). Cet âge n'est pas écrit dans la notice, et il dépend de textes extérieurs que je n'ai pas le droit d'utiliser ici.\nConcrètement : ses IJ s'arrêteront le dernier jour du mois de la liquidation de sa retraite, et au plus tard le dernier jour du mois où elle atteint l'âge L.351-8 1° applicable à sa génération (1968).\nPour aller au-delà, il faut demander une prorogation avant cet âge (jusqu'à la veille des 70 ans, avec l'accord de l'assureur). La notice la réserve aux « professions médicales et libérales » et au cumul emploi-retraite ; pour une infirmière libérale, la fiche la classe en point ambigu.",
+  "sources": [
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5, p. 8 (terme ITT)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5.1, p. 9 (âge L.351-8 1°)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5.2, p. 9 (prorogation)"
+  ],
+  "confiance": "basse",
+  "manque_dans_les_fiches": "L'âge chiffré de l'article L.351-8 1° du CSS pour la génération 1968 n'est pas dans les fiches ; l'accès des paramédicaux à la prorogation (« professions médicales et libérales ») est classé ambigu."
+ },
+ {
+  "id": 16,
+  "reponse": "Pause d'activité ou interdiction temporaire d'exercer (décision de justice ou de l'Ordre, hors raison médicale) : les garanties ET les cotisations sont suspendues de plein droit au dernier jour du mois où elle cesse d'exercer, ou en cas d'interdiction.\nElle doit le déclarer par lettre recommandée avec AR dans le mois (cessation d'activité ou interdiction). Faute de déclaration, si cela cause un préjudice à l'assureur, celui-ci peut opposer la déchéance des garanties.\nLa suspension prend fin le 1er jour du mois qui suit la réception, par AGMF, de sa déclaration expresse de reprise d'activité ou de fin d'interdiction.\nSi elle ne reprend pas après au moins un an, ou en cas de radiation définitive, l'assureur peut résilier par recommandé. Une radiation définitive met de toute façon fin aux garanties.\nMaladie pendant cette période : AUCUNE prise en charge. Cela vaut pour un sinistre survenu pendant la suspension, ou dont les premiers signes sont apparus pendant celle-ci, quelles qu'en soient les suites, même après la reprise. De plus, une assurée sous interdiction d'exercer au jour du sinistre n'a droit ni aux IJ ni à la rente.\nLes fiches ne disent pas si une nouvelle carence s'applique à la reprise.",
+  "sources": [
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 6, p. 9 (suspension, reprise, résiliation après un an, sinistre pendant la suspension)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5, p. 8 (radiation définitive)",
+   "Fiche 4 (Déclarations, refus, fausse déclaration) – Art. 4 § 2, p. 11 (déclaration dans le mois, déchéance)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 1/, p. 23 (pas d'IJ si interdiction d'exercer au jour du sinistre)",
+   "Fiche 10 (Invalidité, rente) – Art. 23, p. 30 (pas de rente non plus)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Rien sur une éventuelle nouvelle carence à la reprise après la suspension."
+ },
+ {
+  "id": 17,
+  "reponse": "Ce qu'il risque : l'avis de la CPAM ne lie pas AGMF. Le médecin-conseil apprécie l'incapacité ou l'invalidité indépendamment du régime obligatoire et du médecin prescripteur. L'assuré ne peut pas refuser l'examen demandé par l'assureur, sous peine de non-application de la garantie. Refuser l'examen, refuser de transmettre des documents ou faire obstacle entraîne la suspension ou la perte des droits, même si la CPAM paie. Les prestations touchées à tort doivent être remboursées.\nSes droits pendant l'examen : se faire assister par le médecin de son choix, à ses frais, et opposer les conclusions de son médecin traitant.\nRégler le désaccord médical (état d'incapacité ou d'invalidité, ou sa date) : le différend peut être soumis à un médecin arbitre. Celui-ci est choisi d'un commun accord par le médecin-conseil et le médecin traitant (qui ne peut pas être l'assuré lui-même) et tranche « en dernier ressort ». À défaut d'accord, le président du tribunal du lieu de résidence de l'assuré le désigne, à la demande de la partie la plus diligente. L'assureur paie les honoraires de ce tiers expert. Mais si l'expert confirme la décision de l'assureur, honoraires et frais de nomination sont à la charge de l'assuré.\nAutres voies :\n- réclamation au Service Réclamation (TSA 74433 - 77213 Avon Cedex ou reclamation@gpm.fr) ;\n- Médiation de l'Assurance, 2 mois après une première réclamation écrite (avis non contraignant, dans les 3 mois).\nÀ confirmer : la notice cite le « Tribunal de Grande Instance » (juridiction à vérifier aujourd'hui) et ne dit pas si un recours en justice reste possible après l'avis du médecin arbitre.",
+  "sources": [
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 17 § 1, p. 22 (examen obligatoire, assistance, sanctions du refus)",
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 18, p. 22 (médecin arbitre, désignation judiciaire, honoraires)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 19 1/, p. 23 (appréciation indépendante du régime obligatoire)",
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 28 3/, p. 36 (refus du contrôle : prestations refusées ou suspendues)",
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 11 § 3, p. 16 (réclamation, médiation)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Juridiction compétente aujourd'hui (la notice dit TGI) et possibilité d'un recours judiciaire après l'arbitrage : non tranchées."
+ },
+ {
+  "id": 18,
+  "reponse": "Omission de bonne foi (mauvaise foi non établie) découverte après le sinistre : les garanties ne sont pas annulées, mais la prestation est réduite en proportion de la cotisation payée par rapport à celle qui aurait été due. 1 200 / 1 500 = 80 %, donc l'IJ passe de 150 € à 120 €/jour. Le reste de la règle du certificat (franchise, durée) s'applique.\nPour mémoire, si l'omission avait été découverte avant tout sinistre : maintien contre une hausse de cotisation acceptée. À défaut, fin des garanties 10 jours après une lettre recommandée, avec remboursement de la cotisation non courue.\nMensonge volontaire (fausse déclaration ou silence intentionnel qui change le risque ou en réduit l'appréciation) : les garanties sont nulles, même si l'antécédent caché n'a joué aucun rôle dans le sinistre. Aucune prestation, aucun remboursement de cotisation, perte de tout droit aux garanties. Si des prestations ont déjà été versées, l'assureur en réclame le remboursement.\nLe délai de prescription de l'action de l'assureur ne court que du jour où il a eu connaissance de la fausse déclaration.",
+  "sources": [
+   "Fiche 4 (Déclarations, refus, fausse déclaration) – Art. 10, p. 14-15 (nullité pour fausse déclaration intentionnelle, recouvrement ; réduction proportionnelle de bonne foi)",
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 11 § 2, p. 15 (point de départ de la prescription)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": ""
+ },
+ {
+  "id": 19,
+  "reponse": "Résiliation annuelle : l'adhérent doit dénoncer son adhésion avant le 31 octobre, pour une fin au 31 décembre suivant. Au 15 novembre 2026, la date de 2026 est passée. Il ne peut plus sortir au 31 décembre 2026 : sa demande, envoyée avant le 31 octobre 2027, prendra effet au 31 décembre 2027. Le contrat se reconduit tacitement d'ici là et les cotisations restent dues.\nComment faire : au choix, lettre au siège d'AGMF Prévoyance, mail à gestion.des.contrats@gpm.fr ou autre support durable, déclaration au siège, acte d'huissier, ou par le même moyen à distance que celui de la souscription. AGMF lui confirme la réception par écrit.\nException : si l'assureur modifie le contrat, l'adhérent peut dénoncer dans les 30 jours suivant l'information, par lettre recommandée avec AR. La résiliation intervient alors le 1er jour du mois suivant. S'il cherche surtout à payer moins après une baisse de revenus, il peut réduire ses IJ ou sa rente à tout moment, avec effet à la date de la demande.\nRechute après la résiliation : NON indemnisée. Une rechute survenue après une résiliation volontaire, même liée à un arrêt de 2026, est un nouveau fait générateur sans droit à prestation. En revanche, un arrêt encore en cours de paiement au jour de la résiliation devrait continuer jusqu'à son terme sur le montant atteint. C'est la lecture probable, classée ambiguë pour une dénonciation volontaire : à faire confirmer.",
+  "sources": [
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 8 § 1 et § 2, p. 12-13 (reconduction, dénonciation avant le 31/10, modes, rechute = nouveau fait générateur)",
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 7 § 2, p. 12 (dénonciation après modification du contrat)",
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 9 § 1, p. 14 (baisse de garanties en cas de baisse de revenus)",
+   "Fiche 2 (Adhésion, date d'effet, renonciation, fin des garanties) – Art. 3 § 5, p. 8 (fin des garanties sur dénonciation)",
+   "Fiche 8 (Indemnités journalières en arrêt de travail) – Art. 22, p. 30 (IJ en cours en cas de résiliation)"
+  ],
+  "confiance": "haute",
+  "manque_dans_les_fiches": "Sort d'un arrêt en cours de paiement au jour d'une dénonciation volontaire (classé ambigu)."
+ },
+ {
+  "id": 20,
+  "reponse": "Prescription : les actions nées du contrat se prescrivent par 2 ans à compter de l'événement qui y donne naissance, et par 5 ans pour l'incapacité de travail.\n- Refus d'IJ datant de 3 ans : il relève de l'incapacité de travail, donc de la prescription de 5 ans. Il est a priori encore dans les temps.\n- Refus du capital perte de profession datant de 2 ans et demi : ce capital relève de l'invalidité, avec une prescription de 2 ans selon la lecture probable de la fiche (seule l'incapacité de travail est portée à 5 ans). Il est a priori prescrit, sauf interruption ou report du point de départ. Interrompent la prescription : une reconnaissance de son droit par l'assureur, une demande en justice (même en référé), un acte d'exécution forcée, la désignation d'un expert après le sinistre, ou une lettre recommandée avec AR qu'il aurait envoyée à AGMF au sujet du règlement de la prestation. Le point de départ est aussi repoussé s'il prouve avoir ignoré le sinistre.\nRecours :\n1) réclamation écrite au Service Réclamation (TSA 74433 - 77213 Avon Cedex) ou à reclamation@gpm.fr ;\n2) Médiation de l'Assurance (TSA 50110 - 75441 Paris cedex 09), 2 mois après la première réclamation écrite, avec réponse ou sans. Avis dans les 3 mois, qui ne lie pas les parties ;\n3) les tribunaux ;\n4) si le désaccord est médical (taux, état d'invalidité ou d'incapacité), le médecin arbitre.\nPoints à vérifier : le point de départ exact (« l'événement » : la décision de refus ou le sinistre lui-même ?) et la confirmation que l'invalidité reste à 2 ans.",
+  "sources": [
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 11 § 2, p. 15 (prescription 2 ans / 5 ans, report du point de départ, causes d'interruption)",
+   "Fiche 5 (Vie du contrat, résiliation, prescription) – Art. 11 § 3, p. 16 (réclamation, médiation)",
+   "Fiche 12 (Contrôle médical, litiges, déclaration de sinistre) – Art. 18, p. 22 (médecin arbitre)"
+  ],
+  "confiance": "moyenne",
+  "manque_dans_les_fiches": "Le point de départ exact de la prescription (date du refus ou du sinistre) ; la notice ne dit pas expressément que l'invalidité et le capital perte de profession restent à 2 ans ; on ne sait pas s'il y a eu des actes interruptifs."
+ }
+]
