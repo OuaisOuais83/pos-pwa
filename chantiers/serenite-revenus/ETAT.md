@@ -55,3 +55,5 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - notation_1 : 19 JUSTE, 1 INCOMPLETE (Q15, erreur de l'assistant), 0 FAUSSE, 0 défaut de fiche. À clarifier quand même : formulation prorogation fiche 2 (paramédicaux libéraux vs non libéraux), mal lue en Q15.
 - notation_2 : 17 JUSTE, 1 INCOMPLETE (Q23, fiche 7 : ambiguïté § 3-9 injustifiée), 2 FAUSSE (Q35, Q39 : montants inventés par l'assistant). Corrigé : spec_C (§ 3-9 hors circulation), spec_A (prorogation paramédicaux libéraux), règle MONTANTS ajoutée aux INSTRUCTIONS des 2 connecteurs. check 12/12 (581).
 - Retest Q15/23/35/39 (reponses_3, notation_3) : 2 JUSTE, 2 INCOMPLETE (b, oublis assistant), 0 FAUSSE, 0 défaut de fiche. Étape 6 faite → étape 7 import.
+- 22:40 Étape 7 faite : 12 fiches + index importés dans « CRM GPM/Métier/Produits GPM/Fiches CG/Sérénité revenus/ », verifier en prod 12/12 conformes, 0 avertissement, maturite Validé (verrou OK). Synthèse « Sérénité revenus.md » : bandeau « non validée, fiches CG font foi » + point alcool corrigé (reste À tester).
+- Étape 8 : tâche planifiée supprimée, imports/ vidé. CHANTIER TERMINÉ.
