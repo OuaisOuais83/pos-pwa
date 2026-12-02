@@ -35,5 +35,18 @@
       "destination": "/api/partage-mcp?k=:k"
     }
   ],
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "crons": [
+    {
+      "path": "/api/mcp?reveil=1",
+      "schedule": "*/4 * * * *"
+    },
+    {
+      "path": "/api/partage-mcp?reveil=1",
+      "schedule": "*/4 * * * *"
+    }
+  ],
+  "regions": [
+    "cdg1"
+  ]
 }

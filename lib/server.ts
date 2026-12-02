@@ -3,7 +3,7 @@ import { promises as fs, existsSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { exclusive, sync, resolveInVault, toRel, walk, readText, writeText, VAULT_DIR } from "./vault.js";
+import { exclusive, sync, syncSiAncien, resolveInVault, toRel, walk, readText, writeText, VAULT_DIR } from "./vault.js";
 import { parseProps, setProps, appendToSection, renameLinks, stripAccents } from "./markdown.js";
 import { isPdf, pdfPages, readPdf } from "./pdf.js";
 import { pdfToMarkdown, verifierFiche, estValidee, motifsNonProuvee } from "./fiches.js";
@@ -58,13 +58,14 @@ async function declasserSiNonProuvee(abs: string): Promise<string | null> {
   return `ATTENTION : ${toRel(abs)} est marquée « Validé » sans preuve complète (${motifs.length} motif(s), dont : ${motifs[0].slice(0, 160)}). Statut laissé tel quel : à vérifier avec \`verifier\`.`;
 }
 
-/** Lance une opération sur un coffre à jour ; option : resynchroniser après écriture. */
-function withVault<T>(fn: () => Promise<T>, pushAfter = false) {
+/** Fraîcheur acceptée pour une lecture : au-delà, synchro avant de lire. */
+const FRAICHEUR_LECTURE_MS = 45_000;
+
+/** Lance une lecture sur un coffre synchronisé il y a moins de 45 s. */
+function withVault<T>(fn: () => Promise<T>) {
   return exclusive(async () => {
-    await sync();
-    const r = await fn();
-    if (pushAfter) await sync();
-    return r;
+    await syncSiAncien(FRAICHEUR_LECTURE_MS);
+    return fn();
   });
 }
 

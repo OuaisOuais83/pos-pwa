@@ -13,6 +13,7 @@ export const VAULT_DIR = path.join(BASE, "vault");
 const CONFIG_HOME = path.join(BASE, "config");
 
 let initialised = false;
+let derniereSynchro = 0;
 let queue: Promise<unknown> = Promise.resolve();
 
 /** Exécute les opérations sur le coffre l'une après l'autre (pas de synchro concurrente). */
@@ -81,8 +82,21 @@ export async function sync(): Promise<void> {
     await runSync(240_000);
     await writeConfig("bidirectional");
     initialised = true;
+    derniereSynchro = Date.now();
+    return;
   }
   await runSync();
+  derniereSynchro = Date.now();
+}
+
+/**
+ * Pour les lectures : ne resynchronise que si la dernière synchro réussie a
+ * plus de `maxAgeMs`. Une réponse de Claude enchaîne plusieurs outils ; sans
+ * cela chaque outil relançait une synchro complète de plusieurs secondes.
+ */
+export async function syncSiAncien(maxAgeMs: number): Promise<void> {
+  if (initialised && Date.now() - derniereSynchro < maxAgeMs) return;
+  await sync();
 }
 
 /**
