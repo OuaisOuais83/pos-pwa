@@ -38,3 +38,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 ## Journal
 - 2026-12-02 22:10 : étape 0 et 1 faites. 4 rédacteurs lancés (spec_A..D), 1 agent banque de tests (sr/tests.json, sans voir les fiches). Tâche planifiée horaire de reprise créée (trig_015d1BHX2wQcKBZzRLJ5ZXu8).
 - Sauvegarde durable : copier sr/*.py, sr/*.sh, sr/*.md, sr/tests.json dans le repo, dossier chantiers/serenite-revenus/, commit + push à chaque étape (le scratchpad peut disparaître si le conteneur est recyclé). Le PDF se retélécharge via la page de partage (/p/<clé Géraldine>/a/pdf?f=Métier/Produits GPM/Documents/<nom>), cg.txt via sr/pages.mts.
+- B terminé : spec_B 3/3 (103 citations). check.sh corrigé (chemin absolu).
