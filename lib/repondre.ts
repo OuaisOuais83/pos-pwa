@@ -84,6 +84,37 @@ function sectionsDe(d: Doc): S[] {
   return sections;
 }
 
+/**
+ * Section trop longue : passages de ±700 caractères autour de chaque terme
+ * trouvé (fusionnés s'ils se chevauchent), au lieu de couper la fin.
+ * `norm` a la même longueur que `texte` (accents retirés caractère par caractère) à quelques écarts près.
+ */
+function extraits(texte: string, norm: string, ts: string[]): string {
+  const fenetres: [number, number][] = [];
+  for (const t of ts) {
+    let i = norm.indexOf(t);
+    let n = 0;
+    while (i >= 0 && n < 6) {
+      fenetres.push([Math.max(0, i - 700), Math.min(texte.length, i + t.length + 700)]);
+      i = norm.indexOf(t, i + t.length);
+      n++;
+    }
+  }
+  fenetres.sort((a, b) => a[0] - b[0]);
+  const fus: [number, number][] = [];
+  for (const f of fenetres) {
+    const der = fus[fus.length - 1];
+    if (der && f[0] <= der[1]) der[1] = Math.max(der[1], f[1]);
+    else fus.push([...f]);
+  }
+  let out = "";
+  for (const [a, b] of fus) {
+    if (out.length > 5_000) break;
+    out += (a > 0 ? "[…] " : "") + texte.slice(a, b) + (b < texte.length ? " […]" : "") + "\n";
+  }
+  return out.trim();
+}
+
 export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000): { termes: string[]; sections: Section[]; autres: string[] } {
   const ts = termes(question);
   if (!ts.length) return { termes: ts, sections: [], autres: [] };
@@ -106,6 +137,8 @@ export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000
     // Couvrir plusieurs termes compte plus que répéter le même.
     score *= 0.5 + trouves / ts.length;
     if (s.maturite === "Validé") score *= 1.15;
+    // Les fiches et synthèses (courtes, déjà sourcées) passent avant les pages brutes des CG.
+    if (s.page === undefined) score *= 1.3;
     s.score = Math.round(score * 100) / 100;
   }
   const tri = toutes.filter((s) => s.score > 0).sort((a, b) => b.score - a.score);
@@ -113,7 +146,7 @@ export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000
   let total = 0;
   for (const s of tri) {
     if (sections.length >= max) break;
-    const texte = s.texte.length > 3_000 ? s.texte.slice(0, 3_000) + "\n[…section coupée : lire la note pour la suite]" : s.texte;
+    const texte = s.texte.length > 5_000 ? extraits(s.texte, s.norm, ts) : s.texte;
     if (total + texte.length > plafond && sections.length) break;
     total += texte.length;
     sections.push({ chemin: s.chemin, titre: s.titre, page: s.page, maturite: s.maturite, score: s.score, texte });
