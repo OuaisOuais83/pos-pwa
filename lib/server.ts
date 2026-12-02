@@ -3,7 +3,7 @@ import { promises as fs, existsSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { exclusive, sync, syncSiAncien, resolveInVault, toRel, walk, readText, writeText, VAULT_DIR } from "./vault.js";
+import { exclusive, sync, pret, ageSynchro, rafraichirEnFond, resolveInVault, toRel, walk, readText, writeText, VAULT_DIR } from "./vault.js";
 import { parseProps, setProps, appendToSection, renameLinks, stripAccents } from "./markdown.js";
 import { isPdf, pdfPages, readPdf } from "./pdf.js";
 import { pdfToMarkdown, verifierFiche, estValidee, motifsNonProuvee } from "./fiches.js";
@@ -58,15 +58,19 @@ async function declasserSiNonProuvee(abs: string): Promise<string | null> {
   return `ATTENTION : ${toRel(abs)} est marquée « Validé » sans preuve complète (${motifs.length} motif(s), dont : ${motifs[0].slice(0, 160)}). Statut laissé tel quel : à vérifier avec \`verifier\`.`;
 }
 
-/** Fraîcheur acceptée pour une lecture : au-delà, synchro avant de lire. */
-const FRAICHEUR_LECTURE_MS = 45_000;
+/** Au-delà de cet âge, une lecture déclenche une synchro en arrière-plan. */
+const FRAICHEUR_LECTURE_MS = 30_000;
+/** Au-delà de cet âge, une écriture attend une synchro avant d'écrire. */
+const FRAICHEUR_ECRITURE_MS = 3 * 60_000;
 
-/** Lance une lecture sur un coffre synchronisé il y a moins de 45 s. */
-function withVault<T>(fn: () => Promise<T>) {
-  return exclusive(async () => {
-    await syncSiAncien(FRAICHEUR_LECTURE_MS);
-    return fn();
-  });
+/**
+ * Lit tout de suite la copie locale (jamais d'attente de synchro, sauf au tout
+ * premier chargement d'une instance) et la rafraîchit en arrière-plan.
+ */
+async function withVault<T>(fn: () => Promise<T>) {
+  await pret();
+  rafraichirEnFond(FRAICHEUR_LECTURE_MS);
+  return fn();
 }
 
 const Operation = z.object({
@@ -451,15 +455,16 @@ export function buildServer(): McpServer {
     {
       title: "Modifier le coffre",
       description:
-        "Applique une liste d'opérations (créer, écrire, remplacer du texte, mettre à jour des propriétés, ajouter une ligne dans une section, renommer avec mise à jour des liens, supprimer), puis synchronise une seule fois vers les appareils de Stive. Grouper toutes les écritures d'une dictée dans un seul appel. Les opérations s'appliquent dans l'ordre ; en cas d'erreur, celles déjà faites sont quand même synchronisées et l'erreur est signalée.",
+        "Applique une liste d'opérations (créer, écrire, remplacer du texte, mettre à jour des propriétés, ajouter une ligne dans une section, renommer avec mise à jour des liens, supprimer), puis les envoie vers les appareils de Stive en arrière-plan (moins d'une minute). Grouper toutes les écritures d'une dictée dans un seul appel. Les opérations s'appliquent dans l'ordre ; en cas d'erreur, celles déjà faites sont quand même envoyées et l'erreur est signalée.",
       inputSchema: { operations: z.array(Operation).min(1).max(50) },
       annotations: { readOnlyHint: false, destructiveHint: true },
     },
     async ({ operations }) => {
       const done: string[] = [];
       try {
+        await pret();
         await exclusive(async () => {
-          await sync();
+          if (ageSynchro() >= FRAICHEUR_ECRITURE_MS) await sync();
           try {
             for (const o of operations) done.push(await applyOp(o));
           } finally {
@@ -472,12 +477,14 @@ export function buildServer(): McpServer {
               const msg = abs ? await declasserSiNonProuvee(abs).catch(() => null) : null;
               if (msg) done.push(msg);
             }
-            await sync();
           }
         });
-        return text(`Synchronisé avec Obsidian.\n${done.map((l) => `- ${l}`).join("\n")}`);
+        return text(`Écrit. Envoi vers Obsidian en cours (moins d'une minute).\n${done.map((l) => `- ${l}`).join("\n")}`);
       } catch (e) {
-        return fail(`${e instanceof Error ? e.message : e}\nDéjà appliqué et synchronisé :\n${done.map((l) => `- ${l}`).join("\n") || "(rien)"}`);
+        return fail(`${e instanceof Error ? e.message : e}\nDéjà appliqué (envoi vers Obsidian en cours) :\n${done.map((l) => `- ${l}`).join("\n") || "(rien)"}`);
+      } finally {
+        // Envoi vers Obsidian après la réponse (~25 s) : la requête n'attend pas.
+        rafraichirEnFond(0);
       }
     },
   );

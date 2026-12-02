@@ -76,7 +76,7 @@ function serveur(): McpServer {
 export default async function handler(req: IncomingMessage & { body?: unknown; query?: Record<string, string | string[]> }, res: ServerResponse) {
   // Réveil par la tâche planifiée Vercel : garde la copie partagée chaude. Aucune donnée renvoyée.
   if (req.query?.reveil === "1" && req.method === "GET") {
-    await aJour().catch(() => undefined);
+    await aJour(true).catch(() => undefined);
     res.statusCode = 204;
     res.end();
     return;

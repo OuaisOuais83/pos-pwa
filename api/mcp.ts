@@ -4,17 +4,7 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { timingSafeEqual } from "node:crypto";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { buildServer } from "../lib/server.js";
-import { exclusive, syncSiAncien, walk, VAULT_DIR } from "../lib/vault.js";
-import { promises as fs } from "node:fs";
-
-async function statsCoffre(): Promise<string> {
-  let md = 0, pdf = 0, mdKo = 0, pdfKo = 0;
-  for (const f of await walk(VAULT_DIR)) {
-    const k = (await fs.stat(f)).size / 1024;
-    if (f.endsWith(".pdf")) { pdf++; pdfKo += k; } else { md++; mdKo += k; }
-  }
-  return `md=${md} (${Math.round(mdKo)} Ko) pdf=${pdf} (${Math.round(pdfKo)} Ko)`;
-}
+import { syncSiAncien } from "../lib/vault.js";
 
 export const config = { maxDuration: 300 };
 
@@ -30,10 +20,7 @@ export default async function handler(req: IncomingMessage & { body?: unknown; q
   // Réveil par la tâche planifiée Vercel (vercel.json, crons) : garde une instance
   // chaude avec le coffre déjà téléchargé. Ne renvoie aucune donnée.
   if (req.query?.reveil === "1" && req.method === "GET") {
-    const t0 = Date.now();
-    await exclusive(() => syncSiAncien(60_000)).catch(() => undefined);
-    res.setHeader("X-Duree-Ms", String(Date.now() - t0));
-    res.setHeader("X-Stats", await statsCoffre().catch(() => "?"));
+    await syncSiAncien(60_000).catch(() => undefined);
     res.statusCode = 204;
     res.end();
     return;

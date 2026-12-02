@@ -16,6 +16,8 @@ import { splitFrontmatter, parseProps, stripAccents } from "./markdown.js";
 
 const require = createRequire(import.meta.url);
 
+import { waitUntil } from "@vercel/functions";
+import { sauver, restaurer, empreinte } from "./instantane.js";
 const BASE = process.env.PARTAGE_TMP_DIR || "/tmp/obsidian-partage";
 const VAULT = path.join(BASE, "vault");
 const CONFIG_HOME = path.join(BASE, "config");
@@ -87,25 +89,63 @@ function lancerSynchro(timeout: number): Promise<void> {
   });
 }
 
-/** Met la copie de partage à jour si elle a plus de quelques minutes. */
-export function aJour(): Promise<void> {
-  return seul(async () => {
-    if (process.env.PARTAGE_LOCAL === "1") return; // essais hors ligne sur une copie locale
-    if (pret && Date.now() - derniereSynchro < FRAICHEUR_MS) return;
-    if (!pret) {
+function dossierEtat(): string {
+  const cfg = JSON.parse(Buffer.from(process.env.OB_SYNC_CONFIG ?? "", "base64").toString("utf8")) as Record<string, unknown>;
+  const root = process.platform === "linux" ? path.join(CONFIG_HOME, "obsidian-headless") : path.join(BASE, ".obsidian-headless");
+  return path.join(root, "sync", String(cfg.vaultId));
+}
+
+let empreinteEnvoyee = "";
+async function sauverSiChange(): Promise<void> {
+  const e = await empreinte(VAULT);
+  if (e === empreinteEnvoyee) return;
+  await sauver("partage", BASE, [VAULT, dossierEtat()]);
+  empreinteEnvoyee = e;
+}
+
+async function synchroniser(): Promise<void> {
+  try {
+    await lancerSynchro(120_000);
+    derniereSynchro = Date.now();
+    await sauverSiChange().catch(() => undefined);
+  } catch {
+    // La copie déjà présente reste lisible si la mise à jour échoue.
+  }
+}
+
+let enFond: Promise<void> | null = null;
+
+/**
+ * Garantit une copie de partage sur l'instance (copie Blob si elle existe, sinon
+ * téléchargement complet), puis la rafraîchit en arrière-plan si elle a plus
+ * de quelques minutes : la requête n'attend jamais une synchro (~25 s).
+ */
+export async function aJour(attendre = false): Promise<void> {
+  if (process.env.PARTAGE_LOCAL === "1") return; // essais hors ligne sur une copie locale
+  if (!pret) {
+    await seul(async () => {
+      if (pret) return;
       await fs.mkdir(VAULT, { recursive: true });
       await ecrireConfig();
-      await lancerSynchro(240_000);
-      pret = true;
-    } else {
-      try {
-        await lancerSynchro(60_000);
-      } catch {
-        // La copie déjà téléchargée reste lisible si la mise à jour échoue.
+      if (await restaurer("partage", BASE).catch(() => false)) {
+        empreinteEnvoyee = await empreinte(VAULT);
+        derniereSynchro = 0;
+      } else {
+        await lancerSynchro(240_000);
+        derniereSynchro = Date.now();
+        await sauverSiChange().catch(() => undefined);
       }
-    }
-    derniereSynchro = Date.now();
-  });
+      pret = true;
+    });
+  }
+  if (Date.now() - derniereSynchro < FRAICHEUR_MS) return;
+  if (!enFond) {
+    enFond = seul(synchroniser).finally(() => {
+      enFond = null;
+    });
+    if (!attendre) waitUntil(enFond);
+  }
+  if (attendre) await enFond;
 }
 
 const nfc = (s: string) => s.normalize("NFC");
