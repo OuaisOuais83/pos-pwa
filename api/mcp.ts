@@ -3,7 +3,7 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
 import { timingSafeEqual } from "node:crypto";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
-import { buildServer } from "../lib/server.js";
+import { buildServer, preparerRecherche } from "../lib/server.js";
 import { syncSiAncien } from "../lib/vault.js";
 
 export const config = { maxDuration: 300 };
@@ -21,6 +21,7 @@ export default async function handler(req: IncomingMessage & { body?: unknown; q
   // chaude avec le coffre déjà téléchargé. Ne renvoie aucune donnée.
   if (req.query?.reveil === "1" && req.method === "GET") {
     await syncSiAncien(60_000).catch(() => undefined);
+    await preparerRecherche().catch(() => undefined);
     res.statusCode = 204;
     res.end();
     return;

@@ -8,6 +8,7 @@ import { parseProps, setProps, appendToSection, renameLinks, stripAccents } from
 import { isPdf, pdfPages, readPdf } from "./pdf.js";
 import { pdfToMarkdown, verifierFiche, estValidee, motifsNonProuvee } from "./fiches.js";
 import { etatCrm, todayParis, CRM_ROOT } from "./crm.js";
+import { classer } from "./repondre.js";
 
 const INSTRUCTIONS = `Connecteur du coffre Obsidian « Vie » de Stive (synchronisé par Obsidian Sync : ce que tu écris arrive sur son iPhone, son iPad et son Mac).
 Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe ».
@@ -19,7 +20,8 @@ Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe �
 - RÈGLE ABSOLUE : une note n'est « Validé » que si \`verifier\` la donne conforme sans aucun avertissement (chaque affirmation et chaque chiffre appuyés par une citation exacte du PDF source). Sinon « À tester » ou « Brouillon ». \`modifier\` signale toute note validée sans preuve, et \`etat_crm\` liste celles qui le seraient redevenues (\`fiches_validees_sans_preuve\`). Ne jamais répondre sur un point contractuel depuis une note non validée sans le dire et sans citer le PDF.
 - Fiches sourcées : chaque affirmation s'appuie sur une citation \`> [!quote] [[….pdf#page=N|Art. X, p. N]]\` suivie du texte exact ; après écriture, lancer \`verifier\` et corriger jusqu'à « conforme ».
 - Jamais de données de santé d'un contact dans le coffre.
-- Dates au format AAAA-MM-JJ, fuseau Europe/Paris.`;
+- Dates au format AAAA-MM-JJ, fuseau Europe/Paris.
+- RAPIDITÉ : chaque appel d'outil rallonge la réponse. Question produit, garanties, CG, caisses, fiscalité, argumentaire → \`repondre\` d'abord : il renvoie directement les passages utiles (fiches sourcées, textes intégraux avec page) et suffit le plus souvent. Question sur des personnes → \`dossier_contact\` (fiche + derniers échanges en un appel). Qui rappeler / quoi faire aujourd'hui → \`etat_crm\` seul (il inclut le dernier échange des contacts à relancer). N'enchaîne \`chercher\`/\`lire\` que si ces outils ne suffisent pas. Réponses courtes par défaut.`;
 
 const text = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
 const json = (v: unknown) => text(JSON.stringify(v, null, 1));
@@ -45,6 +47,24 @@ async function valideesATort(dirAbs: string): Promise<{ fiche: string; motifs: s
     if (motifs.length) out.push({ fiche: toRel(p), motifs: motifs.map((m) => m.slice(0, 200)) });
   }
   return out;
+}
+
+/** Échanges d'un contact (fichiers de « CRM GPM/Échanges » dont le nom contient le sien), du plus récent au plus ancien. */
+async function echangesDe(nom: string): Promise<string[]> {
+  const q = stripAccents(nom);
+  const dir = await resolveInVault(`${CRM_ROOT}/Échanges`);
+  return (await walk(dir))
+    .filter((p) => p.endsWith(".md") && stripAccents(path.basename(p)).includes(q))
+    .sort()
+    .reverse();
+}
+
+/** Corps du dernier échange d'un contact, sans propriétés, limité à 900 caractères. */
+async function dernierEchange(nom: string): Promise<{ note: string; texte: string } | null> {
+  const [p] = await echangesDe(nom).catch(() => []);
+  if (!p) return null;
+  const corps = (await readText(p)).replace(/^---\n[\s\S]*?\n---\n/, "").trim();
+  return { note: toRel(p), texte: corps.length > 900 ? corps.slice(0, 900) + "…" : corps };
 }
 
 /** Garde-fou : signale toute note touchée qui est marquée validée sans preuve complète (sans changer son statut). */
@@ -187,6 +207,15 @@ async function applyOp(o: Op): Promise<string> {
   }
 }
 
+/** Prépare le découpage des notes pour `repondre` (appelé par le réveil planifié). */
+export async function preparerRecherche(): Promise<void> {
+  const docs = [];
+  for (const p of await walk(await resolveInVault("CRM GPM"))) {
+    if (p.endsWith(".md")) docs.push({ chemin: toRel(p), texte: await readText(p) });
+  }
+  classer(docs, "preparation");
+}
+
 export function buildServer(): McpServer {
   const server = new McpServer({ name: "coffre-obsidian", version: "1.0.0" }, { instructions: INSTRUCTIONS });
 
@@ -255,7 +284,10 @@ export function buildServer(): McpServer {
           await withVault(async () => {
             const etat = await etatCrm(jours);
             const aTort = await valideesATort(await resolveInVault(CRM_ROOT)).catch(() => []);
-            return { ...etat, fiches_validees_sans_preuve: aTort };
+            const aRelancer = await Promise.all(
+              (etat.a_relancer as { nom: string }[]).map(async (c) => ({ ...c, dernier_echange: await dernierEchange(c.nom) })),
+            );
+            return { ...etat, a_relancer: aRelancer, fiches_validees_sans_preuve: aTort.map((f) => f.fiche) };
           }),
         );
       } catch (e) {
@@ -444,6 +476,84 @@ export function buildServer(): McpServer {
           return res;
         });
         return json(out);
+      } catch (e) {
+        return fail(e);
+      }
+    },
+  );
+
+  server.registerTool(
+    "repondre",
+    {
+      title: "Répondre à une question (en un appel)",
+      description:
+        "À utiliser EN PREMIER pour toute question sur les produits, garanties, conditions générales, caisses, fiscalité, profils ou argumentaires. " +
+        "Prend la question telle quelle (langage naturel, plusieurs mots-clés possibles) et renvoie directement les sections les plus pertinentes des notes : " +
+        "fiches sourcées (avec leurs citations et leur maturité), synthèses, et textes intégraux des CG (une section = une page, numéro de page fourni). " +
+        "Suffit le plus souvent : pas besoin d'enchaîner chercher puis lire.",
+      inputSchema: {
+        question: z.string().min(3).describe("La question, ex : « Sérénité revenus délai de carence maladie suppression »"),
+        dossier: z.string().default("CRM GPM/Métier").describe("Dossier où chercher ; « CRM GPM » pour inclure le Playbook"),
+        max_sections: z.number().int().min(1).max(15).default(6),
+      },
+      annotations: { readOnlyHint: true },
+    },
+    async ({ question, dossier, max_sections }) => {
+      try {
+        const out = await withVault(async () => {
+          const docs = [];
+          for (const p of await walk(await resolveInVault(dossier))) {
+            if (p.endsWith(".md")) docs.push({ chemin: toRel(p), texte: await readText(p) });
+          }
+          return classer(docs, question, max_sections);
+        });
+        if (!out.sections.length) return text(`Rien trouvé pour « ${question} » (termes : ${out.termes.join(", ") || "aucun"}). Essayer \`chercher\` avec un mot précis.`);
+        const blocs = out.sections.map(
+          (s) =>
+            `### ${s.chemin} › ${s.titre}${s.page ? ` (PDF p. ${s.page})` : ""}${s.maturite ? ` [${s.maturite}]` : ""}\n${s.texte}`,
+        );
+        if (out.autres.length) blocs.push(`Autres notes pertinentes : ${out.autres.join(" ; ")}`);
+        return text(blocs.join("\n\n"));
+      } catch (e) {
+        return fail(e);
+      }
+    },
+  );
+
+  server.registerTool(
+    "dossier_contact",
+    {
+      title: "Dossier complet d'un ou plusieurs contacts",
+      description:
+        "Renvoie en un appel, pour chaque nom (recherche partielle, sans accents), la fiche Contact complète et ses 3 derniers échanges. " +
+        "À utiliser pour toute question sur une personne au lieu d'enchaîner chercher puis lire.",
+      inputSchema: { noms: z.array(z.string().min(2)).min(1).max(10) },
+      annotations: { readOnlyHint: true },
+    },
+    async ({ noms }) => {
+      try {
+        const out = await withVault(async () => {
+          const contacts = (await walk(await resolveInVault(`${CRM_ROOT}/Contacts`))).filter((p) => p.endsWith(".md"));
+          const parties: string[] = [];
+          for (const nom of noms) {
+            const q = stripAccents(nom);
+            const trouves = contacts.filter((p) => stripAccents(path.basename(p, ".md")).includes(q));
+            if (!trouves.length) {
+              parties.push(`## ${nom}\nAucune fiche Contact trouvée.`);
+              continue;
+            }
+            for (const c of trouves.slice(0, 3)) {
+              const vrai = path.basename(c, ".md");
+              parties.push(`## ${toRel(c)}\n${await readText(c)}`);
+              for (const e of (await echangesDe(vrai)).slice(0, 3)) {
+                const t = await readText(e);
+                parties.push(`### Échange : ${toRel(e)}\n${t.length > 3000 ? t.slice(0, 3000) + "…" : t}`);
+              }
+            }
+          }
+          return parties.join("\n\n");
+        });
+        return text(out);
       } catch (e) {
         return fail(e);
       }

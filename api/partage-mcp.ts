@@ -9,6 +9,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { aJour, lister, lireBrut, chercher, cheminPdf } from "../lib/partage.js";
 import { readPdf } from "../lib/pdf.js";
+import { classer } from "../lib/repondre.js";
 
 export const config = { maxDuration: 300 };
 
@@ -26,7 +27,7 @@ function cleValide(given: string | undefined): boolean {
 const INSTRUCTIONS = `Bibliothèque GPM en lecture seule : produits (conditions générales, fiches sourcées, synthèses), caisses, profils clients, fiscalité, carte des moments de vie et Playbook commercial. Aucune donnée client.
 - Chemins tels que donnés par \`lister\`, ex : « Métier/Produits GPM/Fiches CG/Accidents de la Vie/Accidents de la Vie 3 Exclusions.md », « Métier/Caisses/CARMF.md », « Playbook/Pitch/Pitch GPM 2 minutes.md ».
 - Les synthèses, caisses, profils et le Playbook ne sont pas des fiches sourcées : pour un point contractuel, s’appuyer sur les fiches CG ou le PDF.
-- Pour une question contractuelle : \`chercher\`, puis \`lire\` la fiche, et citer l'article et la page donnés par la fiche.
+- RAPIDITÉ : pour toute question, appeler d'abord \`repondre\` avec la question : il renvoie directement les passages utiles (fiches avec citations et statut, textes intégraux avec page) et suffit le plus souvent. N'enchaîner \`chercher\`/\`lire\` que si nécessaire. Réponses courtes par défaut, en citant l'article et la page.
 - Statut des fiches (propriété maturite) : « Validé » = citations contrôlées mot pour mot et testées sur des cas réels ; « À tester » ou « Brouillon » = le dire, et vérifier dans le PDF ou le texte intégral avant de répondre.
 - Les sections « Points ambigus » et « Ce que les CG ne disent pas » doivent être signalées, jamais tranchées.
 - En cas de doute, le texte des conditions générales fait foi : le lire avec \`lire\` (PDF, paramètre \`pages\`) ou dans « Métier/Produits GPM/Textes intégraux ».`;
@@ -34,8 +35,38 @@ const INSTRUCTIONS = `Bibliothèque GPM en lecture seule : produits (conditions 
 const txt = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
 const err = (s: string) => ({ ...txt(s), isError: true });
 
+/** Textes des notes partagées, gardés 2 minutes (la copie ne change qu'à la synchro). */
+let cache: { t: number; docs: { chemin: string; texte: string }[] } | null = null;
+async function documents() {
+  if (cache && Date.now() - cache.t < 10 * 60_000) return cache.docs;
+  const docs = [];
+  for (const e of await lister()) {
+    if (!e.chemin.endsWith(".md")) continue;
+    const t = await lireBrut(e.chemin);
+    if (t) docs.push({ chemin: e.chemin, texte: t });
+  }
+  cache = { t: Date.now(), docs };
+  return docs;
+}
+
 function serveur(): McpServer {
   const s = new McpServer({ name: "bibliotheque-gpm", version: "1.0.0" }, { instructions: INSTRUCTIONS });
+  s.tool(
+    "repondre",
+    "À utiliser EN PREMIER pour toute question : prend la question en langage naturel et renvoie directement les sections les plus pertinentes (fiches CG avec citations et statut, synthèses, caisses, Playbook, textes intégraux des CG avec numéro de page). Suffit le plus souvent.",
+    { question: z.string().min(3), max_sections: z.number().int().min(1).max(15).default(6) },
+    async ({ question, max_sections }) => {
+      await aJour();
+      const docs = await documents();
+      const out = classer(docs, question, max_sections);
+      if (!out.sections.length) return txt(`Rien trouvé pour « ${question} ». Essayer \`chercher\` avec un mot précis.`);
+      const blocs = out.sections.map(
+        (x) => `### ${x.chemin} › ${x.titre}${x.page ? ` (PDF p. ${x.page})` : ""}${x.maturite ? ` [${x.maturite}]` : ""}\n${x.texte}`,
+      );
+      if (out.autres.length) blocs.push(`Autres documents pertinents : ${out.autres.join(" ; ")}`);
+      return txt(blocs.join("\n\n"));
+    },
+  );
   s.tool("lister", "Liste les documents disponibles : fiches CG (avec leur statut), synthèses par produit, PDF et textes intégraux des conditions générales, caisses, profils, fiscalité, Playbook.", {}, async () => {
     await aJour();
     const docs = await lister();
@@ -77,6 +108,8 @@ export default async function handler(req: IncomingMessage & { body?: unknown; q
   // Réveil par la tâche planifiée Vercel : garde la copie partagée chaude. Aucune donnée renvoyée.
   if (req.query?.reveil === "1" && req.method === "GET") {
     await aJour(true).catch(() => undefined);
+    cache = null;
+    await documents().catch(() => undefined); // prépare la recherche de `repondre`
     res.statusCode = 204;
     res.end();
     return;
