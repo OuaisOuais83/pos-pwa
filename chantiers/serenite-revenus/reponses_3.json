@@ -1,0 +1,56 @@
+[
+ {
+  "id": 15,
+  "reponse": "Les CG ne permettent pas de donner un âge exact : elles renvoient à un article du Code de la Sécurité sociale sans en écrire l'âge chiffré. Ce que dit la notice :\n- Pour l'incapacité temporaire totale (IJ), sauf indication contraire au certificat d'adhésion, les garanties cessent « au dernier jour du mois de liquidation ou d'attribution des droits à la retraite (acquise au titre de l'activité principale), y compris pour inaptitude au travail et au plus tard à l'âge fixé en application de l'article L.351-8 1° du Code de la Sécurité Sociale » (Art. 3 § 5, p. 8 ; Art. 3 § 5.1.1, p. 9, pour les assurés exerçant une activité professionnelle).\n- Le service des IJ prend fin, en tout état de cause, « à la date constituant le terme des garanties, visée à l'article 3 § 5 », et aussi « au terme indiqué sur le certificat d'adhésion » (Art. 21, p. 29).\nDonc, sans prorogation, les IJ s'arrêtent au premier de ces termes : le dernier jour du mois où elle liquide sa retraite, ou au plus tard l'âge légal de l'article L.351-8 1°. La fiche indique que « l'âge chiffré des articles L.351-8 1° et D.351-1-14 du Code de la Sécurité sociale n'est pas écrit dans la notice » (section « Ce que les CG ne disent pas ») : l'âge exact pour une personne née en 1968 n'est pas donné par les CG. Il faut le faire confirmer par la gestion GPM, et vérifier le terme inscrit au certificat d'adhésion.\nPour information, si elle continue d'exercer, une prorogation jusqu'à la veille du 70e anniversaire est possible, sur demande faite avant l'âge terme et avec l'accord préalable de l'assureur (Art. 3 § 5.2, p. 9). La fiche précise qu'un paramédical libéral (infirmier) est visé par cette prolongation d'activité (section « Points ambigus » de la fiche adhésion et fin des garanties).",
+  "sources": [
+   "Art. 3 § 5, p. 8",
+   "Art. 3 § 5.1, p. 9",
+   "Art. 3 § 5.2, p. 9",
+   "Art. 21, p. 29"
+  ],
+  "confiance": "élevée sur la règle ; l'âge chiffré n'est pas dans les CG",
+  "manque_dans_les_fiches": "L'âge chiffré de l'article L.351-8 1° du Code de la Sécurité sociale (et donc l'âge exact pour une personne née en 1968) n'est pas écrit dans la notice. Terme exact à lire sur le certificat d'adhésion. La date de liquidation de sa retraite n'est pas connue."
+ },
+ {
+  "id": 23,
+  "reponse": "1) Chute dans l'escalier à domicile avec alcoolémie au-dessus du seuil (pas un accident de la circulation) :\n- IJ et rente invalidité : l'exclusion liée à l'alcool du § 1-20/ ne vise que « les « incapacités de travail » et les « invalidités » résultant d'un accident de la circulation, dû à […] l'ivresse de l'assuré » (Art. 16 § 1 20/, p. 20). Une chute à domicile n'entre pas dans cette exclusion.\n- Capital perte de profession : l'exclusion vise aussi seulement « des accidents de la circulation résultant […] de l'ivresse de l'assuré » (Art. 16 § 2 8/, p. 20). La chute à domicile n'est pas exclue à ce titre.\n- Capital invalidité accident : sont exclus « les accidents résultant : […] de l'ivresse de l'assuré présentant un taux d'alcoolémie égal ou supérieur aux taux réglementaires en vigueur au jour du sinistre » (Art. 16 § 3 9/, p. 21), sans limitation aux accidents de la circulation. La fiche note que cette exclusion vaut y compris hors circulation (par exemple une chute à domicile en état d'ivresse). Seul le lien de causalité (accident « résultant » de l'ivresse) reste à établir au cas par cas. Si ce lien est retenu, aucune prestation n'est due au titre de ce capital (Art. 16 § 5, p. 21).\nLes autres garanties restent soumises à leurs propres conditions (taux d'incapacité, consolidation, impossibilité d'exercer pour la perte de profession, etc.) et aux autres exclusions éventuelles du certificat d'adhésion (Art. 19 1/, p. 22).\n\n2) Même chute dans un accident de voiture :\nLes quatre garanties sont exclues si l'accident de la circulation est dû à l'ivresse : IJ et rente invalidité (Art. 16 § 1 20/, p. 20), capital perte de profession (Art. 16 § 2 8/, p. 20), capital invalidité accident (Art. 16 § 3 9/, p. 21). Sinistre exclu : aucune prestation et aucun remboursement de cotisation (Art. 16 § 5, p. 21).\n\nPoint ambigu signalé par la fiche (à ne pas trancher) : le § 1-20/ renvoie à l'article R.234-1 du Code de la route, les § 2-8/ et § 3-9/ à l'article R.243-1. Probable coquille, mais la notice ne le dit pas : faire confirmer par la gestion.",
+  "sources": [
+   "Art. 16 § 1 20/, p. 20",
+   "Art. 16 § 2 8/, p. 20",
+   "Art. 16 § 3 9/, p. 21",
+   "Art. 16 § 5, p. 21",
+   "Art. 19 1/, p. 22"
+  ],
+  "confiance": "élevée",
+  "manque_dans_les_fiches": "Les CG ne disent pas comment le lien de causalité entre l'ivresse et l'accident est apprécié (cas par cas). Elles ne fixent pas le taux d'alcoolémie (renvoi au Code de la route, avec la discordance R.234-1 / R.243-1). Il faut lire le certificat d'adhésion pour d'éventuelles exclusions personnalisées."
+ },
+ {
+  "id": 35,
+  "reponse": "Oui, il peut avoir droit à la prestation journalière pour traitements oncologiques ambulatoires, sous conditions. En revanche, les CG ne permettent pas de chiffrer le total.\nConditions :\n- Être un professionnel libéral ou indépendant titulaire d'une IJ courte durée ou relai. La prestation couvre les périodes prises sur le temps de travail, sans arrêt de travail prescrit, consacrées à des traitements médicaux lourds anti-cancéreux (Art. 19 quinquies, p. 27).\n- Les traitements doivent être « prescrits médicalement, discontinus, réguliers, nécessiter une absence d'au plus une journée, et être effectués sur plusieurs mois dans un centre hospitalier ou dans un centre agréé » (Art. 19 quinquies, p. 27).\n- Délai de carence : le point de départ de la maladie doit se situer à l'issue d'une période de 3 mois suivant la prise d'effet de l'adhésion, sauf stipulation contraire au certificat (Art. 3 § 4 b/, p. 7).\n- Justificatifs : certificat médical spécifique, protocole de soins et/ou schéma thérapeutique de l'oncologue, attestation de présence et de soins du centre (Art. 35 i), p. 40).\nMontant :\n- Base : 100 % des IJ souscrites en cas d'incapacité temporaire, « à l'exclusion de l'« indemnité journalière frais professionnels » et de l'« indemnité journalière de remplacement » » (Art. 19 quinquies, p. 27). L'IJFP de 100 €/jour n'entre donc pas en compte. La base est l'IJCD de 150 €/jour.\n- La prestation est « versée par demi-journée de traitement, dans la limite de 15 jours par protocole », lequel ne peut excéder 2 ans (Art. 19 quinquies, p. 27). Le service prend fin quand ce plafond par protocole est atteint (Art. 21, p. 29).\n- Point ambigu signalé par la fiche (à ne pas trancher) : la notice ne dit pas si une demi-journée est payée à la moitié de l'IJ, ni comment les demi-journées se décomptent dans les 15 jours. Le montant par demi-journée et le total pour ces 6 mois ne peuvent donc pas être calculés à partir des CG : à faire confirmer par la gestion GPM.\nAutres règles : la prestation ne se cumule pas avec des IJ d'arrêt de travail et n'a pas d'incidence sur la durée d'indemnisation contractuelle de l'IJ. Elle est versée chaque mois, à terme échu, sur justificatifs (Art. 19 quinquies, p. 27).",
+  "sources": [
+   "Art. 19 quinquies, p. 27",
+   "Art. 3 § 4 b/, p. 7",
+   "Art. 21, p. 29",
+   "Art. 35 i), p. 40"
+  ],
+  "confiance": "élevée sur le droit et la base (IJCD seule) ; montant total non calculable",
+  "manque_dans_les_fiches": "La valeur d'une demi-journée (moitié de l'IJ ou non) et la façon de décompter les demi-journées dans le plafond de 15 jours ne sont pas fixées par les CG : renvoi à la gestion GPM. À vérifier : exercice libéral ou indépendant, date de début de la maladie par rapport à la date d'effet, protocole (nouveau ou prolongation)."
+ },
+ {
+  "id": 39,
+  "reponse": "1) Option 2, barème spécial praticiens à activité chirurgicale importante :\n- L'annexe fixe pour la perte de la phalange terminale de l'index : 80 % à droite, 70 % à gauche (Annexe, p. 44, barème de l'option 2 ; Art. 33 § 2, p. 38).\n- « Si l'assuré est gaucher, les indemnités prévues pour les membres supérieurs seront interverties » (Art. 33 § 2, p. 38). Pour ce chirurgien gaucher, la perte de l'index droit est donc indemnisée au taux prévu pour le côté gauche : 70 %.\n- En incapacité permanente partielle, le capital versé est « une fraction du capital de référence, correspondant au taux d'incapacité permanente », évalué après consolidation, avec un minimum de 10 % (Art. 32 § 3, p. 38).\n- Calcul : 300 000 € × 70 % = 210 000 €. Cela suppose que les 300 000 € indiqués soient bien le capital de référence inscrit au certificat d'adhésion (Art. 32 § 3, p. 37 : le montant figure au certificat). C'est sous réserve de la consolidation, de la décision de l'assureur au vu des pièces et de l'expertise éventuelle (Art. 34, p. 39), et de l'absence d'infirmité antérieure du doigt (Art. 33 § 3 et § 4, p. 39). La fiche ne mentionne pas le ski parmi les exclusions du capital accident et dit de ne pas extrapoler.\n\n2) Option 1, barème fonctionnel standard :\n- Le barème fonctionnel ne fixe un taux que pour la perte de l'index entier (16 % main droite, 14 % main gauche, intervertis pour un gaucher) (Art. 33 § 1, p. 38). Il ne prévoit aucun taux pour la seule phalange terminale.\n- Pour une perte partielle, « les taux fixés ci-dessus subiront une réduction proportionnelle conformément à la dépréciation qui en résultera » (Art. 33 § 3, p. 39). Les cas non prévus sont appréciés selon leur gravité, par analogie avec les taux du barème (Art. 33 § 5, p. 39). Aucune indemnisation n'est possible sous un taux de 10 % (Art. 32 § 3, p. 38).\n- Les CG ne fixent pas le taux de cette lésion : aucun montant ne peut être annoncé. Le taux et l'éventuelle indemnisation sont à faire déterminer par la gestion GPM (médecin-conseil / expertise).",
+  "sources": [
+   "Art. 32 § 3, p. 37",
+   "Art. 32 § 3, p. 38",
+   "Art. 33 § 1, p. 38",
+   "Art. 33 § 2, p. 38",
+   "Art. 33 § 3, p. 39",
+   "Art. 33 § 4, p. 39",
+   "Art. 33 § 5, p. 39",
+   "Art. 34, p. 39",
+   "Annexe, p. 44"
+  ],
+  "confiance": "élevée pour l'option 2 (sous réserve du capital de référence au certificat) ; option 1 non chiffrable",
+  "manque_dans_les_fiches": "Option 1 : le taux de la perte de la phalange terminale de l'index n'est pas prévu au barème fonctionnel. Le mode de réduction proportionnelle n'est pas chiffré : renvoi à la gestion GPM. La liste des spécialités considérées comme « activité chirurgicale importante » n'est pas donnée. Le capital de référence exact est à lire au certificat d'adhésion. Point ambigu signalé par la fiche : l'Art. 33 § 2 renvoie à une « annexe 2 », alors que la notice ne contient qu'une page « ANNEXE » (p. 44)."
+ }
+]

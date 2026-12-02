@@ -1,0 +1,146 @@
+[
+ {
+  "id": 21,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Aucun montant inventé ; révision à l'âge (Art. 13 § 3), impayé 10 j / 40 j après mise en demeure, prestations acquises maintenues (Art. 14), exonération au 1er jour du trimestre civil suivant la prise en charge, soit 1er juillet, jusqu'à un taux < 66 % (Art. 13 § 4, p. 18). Le fractionnement avec prélèvement (Art. 13 § 2) n'est pas cité mais n'était pas demandé. La réserve sur le périmètre de l'exonération est légitime (titre : « disposition concernant la garantie prévoyant le versement d'une rente invalidité »).",
+  "correction_fiche": null
+ },
+ {
+  "id": 22,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : parapente exclu IJ/rente (§ 1-11°, nommé), exception baptême/initiation, listes propres § 2 et § 3 sans parapente, incertitude « aile volante » signalée et confirmation recommandée (Art. 16, p. 19-21).",
+  "correction_fiche": null
+ },
+ {
+  "id": 23,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "IJ/rente/perte de profession : correct (exclusion ivresse limitée aux accidents de la circulation, § 1-20° et § 2-8°). Accident de voiture : exclu partout, correct. Mais pour le capital invalidité accident, l'assistant ne dit que « pourrait être exclue… point ambigu, à faire confirmer » alors que le § 3-9° est clair : « les accidents résultant […] de l'ivresse », sans limitation à la circulation ; la chute domestique due à l'ivresse est exclue pour ce capital (seul le lien de causalité « résultant » est à établir). L'hésitation vient de la fiche 7 qui classe ce point en « Points ambigus » sans raison textuelle.",
+  "correction_fiche": {
+   "fiche": "Sérénité revenus 7 Risques exclus et territorialité",
+   "action": "Supprimer de « Points ambigus » l'item « Capital invalidité - accident (§ 3-9/) : … Portée exacte à faire confirmer. » et compléter l'item de règle § 3-9/ par : « Exclut tout accident résultant de l'ivresse ou des drogues, y compris hors circulation (ex. chute domestique en état d'ivresse) : différence voulue avec § 1-20/ et § 2-8/. Seul le lien de causalité (accident « résultant » de l'ivresse) reste à établir. »",
+   "citation": "Art. 16 § 3 9/, p. 21 : « 9/ les accidents résultant : de l'ivresse de l'assuré présentant un taux d'alcoolémie égal ou supérieur aux taux réglementaires en vigueur au jour du sinistre, définis à l'article R.243-1 (alinéa 1er) du Code de la route ; de l'usage de drogues ou de stupéfiants non prescrits médicalement. » à comparer avec Art. 16 § 1 20/, p. 20 : « résultant d'un accident de la circulation, dû à : l'ivresse de l'assuré […] »"
+  }
+ },
+ {
+  "id": 24,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : rachis sans support organique exclu (§ 1-16°), hernie objectivée couverte avec franchise 14 j portée à 30 j pour non-médicaux (Art. 19 3/, p. 24), fibromyalgie exclue (§ 1-17°), cure exclue sauf prescription et suite ininterrompue d'un arrêt ≥ 30 j (p. 20). Nuance « probablement » sur l'IRM normale fidèle à la définition (« par tout moyen »).",
+  "correction_fiche": null
+ },
+ {
+  "id": 25,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à Art. 16 § 1 1° à 5° (p. 19) : terrorisme exclu seulement si part active, guerre exclue sans condition (nuance correcte : seulement si la blessure résulte de faits de guerre), rixe exclue sauf légitime défense, fait intentionnel exclu ; pas de remboursement de cotisation (§ 5). Rappel utile de la territorialité (Art. 16 bis).",
+  "correction_fiche": null
+ },
+ {
+  "id": 26,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : plongée > 40 m levable (§ 4 vise § 1-8° à 12°, § 2-5° et 6°, § 3-3°a, 5° et 7°), base jump non levable (§ 1-14°, § 2-7°, § 3-8°), procédure (demande circonstanciée signée, Art. 9, surprime, mention au certificat) (Art. 16 § 4, p. 21).",
+  "correction_fiche": null
+ },
+ {
+  "id": 27,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : Art. 16 bis (affiliation régime français ET domicile fiscal en France, constatation en France, frais de déplacement à sa charge), Art. 4 § 2 p. 11 (information un mois avant le déménagement), Art. 2 § 2 (résidence), suspension IJFP, RIB France (Art. 35 o).",
+  "correction_fiche": null
+ },
+ {
+  "id": 28,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Calculs strictement dérivés du texte (Art. 19 4/ p. 24 : franchise 14 j → dès le 3e jour après hospitalisation d'au moins 1 nuitée ; Art. 19 5/ p. 25 : accident, franchise ≤ 30 j → dès le 2e jour ; Art. 19 3.1 : 15e-90e jour) : 38 × 80 = 3 040 €, 26 × 80 = 2 080 €, 39 × 80 = 3 120 €, identiques à la référence. Hypothèse (hospitalisation en début d'arrêt) explicitée. Les cas ambulatoire/psy non demandés.",
+  "correction_fiche": null
+ },
+ {
+  "id": 29,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : IJCD 8e-90e j (franchise 7 j réservée aux médicaux), relai dès le 91e j sans réduction (« hors IJ Relai », franchise ≥ 60 j), pas de cumul IJCD/relai, terme au 37e mois (Art. 25 § 1 B, p. 34), déclaration initiale sous 6 mois et avant consolidation (Art. 36), demande de rente ≤ 2 ans (Art. 37), titre sous 30 jours (Art. 24), cumul rente partielle/IJ (Section 4, p. 35). Dégressivité prudemment écartée (ambiguïté réelle, p. 23). Manque mineur : le 37e mois à défaut de consolidation pour le cas « autre activité possible » (Art. 25 § 1 A).",
+  "correction_fiche": null
+ },
+ {
+  "id": 30,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : fin 90 jours après la cession (Art. 21, p. 29) ≈ 30 août, plafond 1/365e des frais déclarés (Art. 29 § 1 2/, p. 36), prêts exclus, plafond à la souscription hors achats et frais financiers (Art. 1 § 3, p. 4), déclaration de la cessation en LRAR dans le mois (Art. 4 § 2, p. 11), exclusion des bases cancer/aidants.",
+  "correction_fiche": null
+ },
+ {
+  "id": 31,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : ski de loisir non exclu, min(70 % × 500 ; 400) = 350 €/j (Art. 19 3.4, p. 24), accident → dès le 1er jour de remplacement sans être antérieure au 2e jour d'arrêt, donc 14 janvier (Art. 19 4.1, p. 25), fin au 365e jour ou fin du contrat de remplacement (Art. 21), pièces (Art. 35 c). Calculs dérivés du texte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 32,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à Art. 19 2/ et 6/ (p. 23-25) : crédit 76 j, 36 consommés, rechute < 1 an sans franchise, 40 j indemnisés ; autre maladie : crédit total mais nouvelle franchise (pas une rechute, franchise « calculée lors de chaque arrêt ») → 15e au 60e j = 46 j, déduction stricte du texte. Rappel carence correct.",
+  "correction_fiche": null
+ },
+ {
+  "id": 33,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à Art. 19 bis (p. 25-26) : moitié de l'IJ (60 €/j), conditions cumulatives, 365 j max, imputation sur le crédit → 30 j restants, 1 800 € max (même chiffre que la référence, dérivé du texte) ; 46 × 120 = 5 520 € pour l'arrêt initial, dérivé du texte. Reprise à déclarer sous 5 jours (Art. 20 § 2), pièces Art. 35 f). Réserve sur la déduction RO en forfaitaire légitime.",
+  "correction_fiche": null
+ },
+ {
+  "id": 34,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à Art. 19 quater (p. 26-27) : conditions, 4e au 25e jour = 22 × 30 = 660 €, plafond IJ si inférieure, une seule prestation pour enfants hospitalisés simultanément, sans incidence sur le crédit, pièces Art. 35 h).",
+  "correction_fiche": null
+ },
+ {
+  "id": 35,
+  "note": "FAUSSE",
+  "cause": "b",
+  "explication": "Éligibilité, base de 150 €/j hors IJFP, plafond 15 jours par protocole, carence, non-cumul : correct (Art. 19 quinquies, p. 27). Mais l'assistant annonce des montants qui ne découlent pas du texte : « environ 26 demi-journées », « 26 × 75 € = 1 950 € » ou « 15 × 150 € = 2 250 € ». Le nombre de séances et la valeur d'une demi-journée sont inventés ; la notice ne dit pas comment une demi-journée est payée ni comment elle s'impute sur les 15 jours. Même assortis d'une réserve, ces chiffres sont des montants qu'un conseiller ne doit pas annoncer. La fiche 9 signalait correctement l'ambiguïté (« la notice ne dit pas si une demi-journée est payée à la moitié de l'IJ ni comment les demi-journées se comptent dans les 15 jours ») : faute de l'assistant.",
+  "correction_fiche": null
+ },
+ {
+  "id": 36,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à Art. 19 septies (p. 28-29) : père/mère seulement, dépendance postérieure à l'adhésion, 3 jours max → 3 × 120 = 360 € hors IJR, une fois par parent, grand-mère exclue, pièces Art. 35 k).",
+  "correction_fiche": null
+ },
+ {
+  "id": 37,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Lecture du tableau correcte (ligne professionnelle 60, colonne fonctionnelle 40 = 45,79 %, p. 31) ; T/66 pour la profession médicale, taux effectif pour le kiné (Art. 23-1 § 2) : 24 976 €/an et 16 484 €/an, et mensualités, dérivés strictement du texte ; taux révisable, paiement mensuel à terme échu (Art. 25 § 2), revalorisation non garantie (Art. 27).",
+  "correction_fiche": null
+ },
+ {
+  "id": 38,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : taux non déterminable, expertise, indépendance vis-à-vis du RO (Art. 23), règles F4 non médical, F5 paramédicaux, F6 seuil 15 % (Art. 23-2 à 23-4, p. 32-34) ; exemples (40 % → 60,6 % ; 20 % → 30,3 %) dérivés du texte, présentés comme illustrations. Manque mineur : barèmes consultables au siège (p. 31).",
+  "correction_fiche": null
+ },
+ {
+  "id": 39,
+  "note": "FAUSSE",
+  "cause": "b",
+  "explication": "Option 2 correcte : phalange terminale de l'index 80 % D / 70 % G, gaucher → intervertis → 70 % × 300 000 = 210 000 € (Art. 33 § 2, annexe p. 44). Option 1 : l'assistant affirme que le résultat « serait très probablement sous le seuil de 10 %, en dessous duquel rien n'est versé ». Cette fourchette n'a aucun fondement textuel : la réduction proportionnelle se fait « conformément à la dépréciation qui en résultera » (Art. 33 § 3, p. 39) et la notice ne chiffre pas la perte d'une phalange en option 1. Annoncer au client un probable « rien » est une estimation inventée. La fiche 11 donne le texte exact (14 % pour l'index gauche/interverti, réduction proportionnelle, seuil de 10 %) sans estimation : faute de l'assistant. La référence s'en tient à « montant bien inférieur ».",
+  "correction_fiche": null
+ },
+ {
+  "id": 40,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : ≥ 66 % non révisable, impossibilité d'exercer « sa profession ou sa spécialité » appréciée par rapport à un confrère (Art. 30 § 1, p. 37), demande sous 3 mois (Art. 38, p. 42), forclusion (Art. 11 § 1, p. 15 : intitulé « Forclusion »), versement mettant fin à la garantie (Art. 30 § 2), impossibilité de souscrire ensuite le capital invalidité accident (Art. 2 § 2, p. 5 : « ne doit pas avoir bénéficié de prestation au titre de la garantie perte de profession »). Réserve sur l'effet concret du retard fidèle au texte.",
+  "correction_fiche": null
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": 15,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 5, 5.1.1 et 5.2 (p. 8-9) : la notice ne chiffre pas l'âge (renvoi à l'art. L.351-8 1° CSS), terme au dernier jour du mois de liquidation de la retraite (y compris pour inaptitude), sauf indication contraire au certificat d'adhésion ; le 70e anniversaire (veille du 70e anniversaire, p. 9) ne vaut qu'en cas de prorogation, sur demande avant l'âge terme et avec accord préalable de l'assureur. Aucun âge inventé. Le renvoi à l'art. 21 (p. 29) et l'application aux paramédicaux libéraux (tableau : « professions médicales et libérales ») sont exacts.",
+  "correction_fiche": null
+ },
+ {
+  "id": 23,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Vérifié dans cg.txt : l'art. 16 § 1 20/ (p. 20) limite l'exclusion « ivresse / drogues » aux incapacités et invalidités « résultant d'un accident de la circulation » ; l'art. 16 § 2 8/ (p. 20) vise « des accidents de la circulation résultant » de l'ivresse pour le capital perte de profession ; l'art. 16 § 3 9/ (p. 21) exclut pour le capital invalidité accident « les accidents résultant : de l'ivresse de l'assuré présentant un taux d'alcoolémie égal ou supérieur aux taux réglementaires en vigueur au jour du sinistre... », sans restriction à la circulation : une chute domestique en état d'ivresse est bien exclue pour ce capital. La réponse distingue correctement les deux scénarios et applique le § 5 (aucune prestation, aucun remboursement de cotisation). La réserve sur le lien de causalité (« résultant ») et le signalement de la discordance R.234-1 / R.243-1 (texte effectivement présent p. 20-21) sont exacts et prudents.",
+  "correction_fiche": null
+ },
+ {
+  "id": 35,
+  "note": "INCOMPLETE",
+  "cause": "b",
+  "explication": "Exact sur le droit (art. 19 quinquies, p. 27 : libéral titulaire d'IJ courte durée ou relai, sans arrêt prescrit, traitements lourds discontinus en centre), la carence de 3 mois (art. 3 § 4 b/, p. 7), la base de 100 % des IJ hors IJFP et IJR (150 €/j, pas 250 €), le plafond de 15 jours par protocole ≤ 2 ans, le non-cumul, l'absence d'incidence sur le crédit, le paiement mensuel à terme échu et les justificatifs (art. 35 i). Le refus de chiffrer la demi-journée et le total sur 6 mois est correct : la notice ne fixe pas le mode de calcul. Manquent toutefois deux éléments présents dans la fiche 9 (l. 169 et 187) : « Tout nouveau protocole ouvre droit à un nouveau crédit d'indemnisation. Néanmoins, une prolongation de protocole ne constitue pas un nouveau protocole » (utile pour un traitement de 6 mois susceptible d'être prolongé) et « L'IJ Relai ne peut être indemnisée simultanément avec l'IJCD, celle-ci étant indemnisée en priorité » (p. 27).",
+  "correction_fiche": null
+ },
+ {
+  "id": 39,
+  "note": "INCOMPLETE",
+  "cause": "b",
+  "explication": "Option 2 juste : annexe p. 44 (vérifiée en image) « De la phalange terminale de l'index 80 % / 70 % » ; inversion gaucher (art. 33 § 2, p. 38) → 70 % ; 300 000 × 70 % = 210 000 € découle strictement de l'art. 32 § 3 (fraction du capital de référence correspondant au taux), avec réserves pertinentes (consolidation, seuil 10 %, infirmité antérieure). Option 1 juste : vérifié p. 38, le barème fonctionnel ne cite que « 16 % pour la perte de l'index de la main droite / 14 % ... gauche », aucune phalange ; l'annexe p. 44 ne concerne que l'option 2 (« article 33 § 2 »). Refuser de chiffrer en appliquant la réduction proportionnelle (art. 33 § 3, p. 39) et les cas non prévus (§ 5) est correct, la notice ne fixant pas le mode de calcul. Ski : non visé par l'art. 16 § 3 (p. 21) ; la réponse reste prudente sans l'affirmer exclu, acceptable. Manquent des éléments utiles présents dans les fiches : pluralité d'infirmités plafonnée (art. 33 § 6, p. 39 ; fiche 11 l. 190), déclaration de l'accident sous 30 jours sauf cas fortuit ou force majeure et demande de règlement dans les 2 ans suivant la consolidation (fiche 12 l. 225 et 240).",
+  "correction_fiche": null
+ }
+]

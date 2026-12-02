@@ -171,7 +171,7 @@ ambigu=[
 "Deux régimes de renonciation coexistent (vente à distance, puis « renonciation à l’adhésion ») : le second ne dit pas explicitement à quelles adhésions il s'applique (adhésions en face à face ?). Effets différents : en vente à distance l'assureur garde la cotisation de la période couverte, dans le second régime il restitue « l’intégralité des sommes versées ».",
 "Dans le second régime, rien n'est dit sur la restitution des prestations déjà touchées avant la renonciation.",
 "Prorogation : le tableau du § 5 ne rattache la prolongation d'activité et le cumul emploi-retraite qu'à l'ITT, alors que le texte du § 5.2 dit « Les garanties cessent… et sont prorogées » sans limiter à l'ITT. On ne sait pas si la rente invalidité et les capitaux sont prorogeables.",
-"Le tableau réserve la prolongation d'activité aux « professions médicales et libérales » : la situation des paramédicaux non libéraux n'est pas tranchée.",
+"Le tableau réserve la prolongation d'activité aux « professions médicales et libérales ». Un paramédical libéral (infirmier, kinésithérapeute libéral…) est donc visé : la prorogation lui est ouverte aux conditions du § 5.2. Seul le cas, marginal, d'un paramédical non libéral n'est pas tranché.",
 "L'assuré doit exercer une activité libérale « médicale et paramédicale » ; le capital perte de profession vise aussi les « professions libérales » : on ne sait pas si un libéral non santé peut adhérer.",
 "Le point de départ du délai de renonciation est le jour où l'adhérent « est informé que l’adhésion a pris effet » : le mode de preuve de cette information n'est pas précisé.",
 ],

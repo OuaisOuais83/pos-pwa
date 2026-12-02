@@ -29,6 +29,7 @@ const INSTRUCTIONS = `Bibliothèque GPM en lecture seule : produits (conditions 
 - Les synthèses, caisses, profils et le Playbook ne sont pas des fiches sourcées : pour un point contractuel, s’appuyer sur les fiches CG ou le PDF.
 - RAPIDITÉ : pour toute question, appeler d'abord \`repondre\` avec la question : il renvoie directement les passages utiles (fiches avec citations et statut, textes intégraux avec page) et suffit le plus souvent. N'enchaîner \`chercher\`/\`lire\` que si nécessaire. Réponses courtes par défaut, en citant l'article et la page.
 - Statut des fiches (propriété maturite) : « Validé » = citations contrôlées mot pour mot et testées sur des cas réels ; « À tester » ou « Brouillon » = le dire, et vérifier dans le PDF ou le texte intégral avant de répondre.
+- MONTANTS : n'annoncer aucun chiffre (montant, nombre de jours ou de séances, taux, fourchette, « probablement sous le seuil ») qui ne découle pas strictement du texte. Un calcul n'est permis que si chaque élément (base, durée, franchise, taux) est cité. Quand les CG ne fixent pas un mode de calcul (ex. valeur d'une demi-journée, taux d'une lésion non chiffrée au barème), le dire et renvoyer à la gestion GPM, sans estimation, même assortie d'une réserve.
 - Les sections « Points ambigus » et « Ce que les CG ne disent pas » doivent être signalées, jamais tranchées.
 - En cas de doute, le texte des conditions générales fait foi : le lire avec \`lire\` (PDF, paramètre \`pages\`) ou dans « Métier/Produits GPM/Textes intégraux ».`;
 
