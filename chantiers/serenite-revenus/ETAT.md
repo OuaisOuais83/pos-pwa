@@ -52,3 +52,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - D corrigé (fiches 10-12, 155). Étape 6a OK. Tests lancés sur sr/test_fiches (copie figée).
 - 21:22 tests lancés (reponses_1/2.json), puis notation (CONSIGNES_NOTATION.md).
 - 21:26 réponses 1 et 2 écrites ; notation 1 et 2 en cours.
+- notation_1 : 19 JUSTE, 1 INCOMPLETE (Q15, erreur de l'assistant), 0 FAUSSE, 0 défaut de fiche. À clarifier quand même : formulation prorogation fiche 2 (paramédicaux libéraux vs non libéraux), mal lue en Q15.

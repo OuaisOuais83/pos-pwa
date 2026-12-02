@@ -1,0 +1,142 @@
+[
+ {
+  "id": 1,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 29 § 1 1/ et § 2 (p. 36) et à l'art. 9 § 1 (p. 14) : 100 - 50 = 50 €/j en indemnitaire avec plafond du revenu net, 100 €/j en forfaitaire. Changement de mode une seule fois, sans sinistre en cours, mêmes conditions qu'une adhésion nouvelle, carences comprises, avec la 2035. Les ajouts (franchise, rechute selon le mode initial, art. 19 6/) sont exacts.",
+  "correction_fiche": null
+ },
+ {
+  "id": 2,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 1 § 2 (p. 3-4) : pas d'IJ seules, il faut une garantie de chaque groupe (rente invalidité ou capital perte de profession, ET garantie décès). La réponse n'invente aucun seuil minimum et renvoie au bulletin. Les ajouts (Madelin obligatoire, plafond BNC, franchises) sont exacts au regard des art. 1 § 2-3 et 19 3.1.",
+  "correction_fiche": null
+ },
+ {
+  "id": 3,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 1 § 2 (p. 4) : Madelin obligatoire pour IJCD, IJ relai et rente ; facultatif pour IJR et IJFP ; impossible pour les deux capitaux ; art. 154 bis CGI avec appréciation par l'adhérent. Le justificatif annuel (art. 4 § 2, p. 11) est exact.",
+  "correction_fiche": null
+ },
+ {
+  "id": 4,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 1 § 3 (p. 4) et à l'art. 29 § 1 2/ (p. 36) : IJFP ≤ 25 000 €/an, prêts et rétrocessions exclus, 1/365e ≈ 68,49 €/j, cumul IJCD + relai ≤ BNC 45 000 €. Seul manque mineur : la déclaration des variations de revenus sous 3 mois (art. 4 § 2), qui ne change pas la réponse.",
+  "correction_fiche": null
+ },
+ {
+  "id": 5,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 2 § 2 (p. 5) : la dentiste peut adhérer (profession médicale, moins de 60 ans) ; l'infirmière ne le peut pas (non médicale, limite à moins de 55 ans) ; le kiné non plus (Nouvelle-Calédonie exclue).",
+  "correction_fiche": null
+ },
+ {
+  "id": 6,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 2 (p. 6) : effet au 5 avril, caducité si l'appel n'est pas payé sous 30 jours, jamais d'effet avant la signature. Conforme aussi à l'art. 6 (p. 12) : 15 jours en papier, 30 jours en dématérialisé, sinon pas d'adhésion et remboursement. La réserve sur la date d'effet en cas de réserves est légitime : l'art. 3 § 2 cite « exclusion » parmi les conditions particulières, alors que l'art. 6 distingue les deux. Le caractère sans recours d'un refus (art. 5) n'est pas mentionné, mais la question ne le demandait pas.",
+  "correction_fiche": null
+ },
+ {
+  "id": 7,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 3.1 (p. 6-7) : vente à distance, 30 jours calendaires révolus à compter de l'information, fin rétroactive au 20 mars, remboursement de la part postérieure sous 30 jours, restitution des 300 € sous 30 jours puis intérêts au taux légal, modèle de lettre.",
+  "correction_fiche": null
+ },
+ {
+  "id": 8,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 4 b/ et d/ (p. 8) et à l'art. 19 6/ (p. 25) : 12 mois incompressibles, burn-out inclus, pas de prise en charge ni de la rechute, carence non supprimable, franchise de 30 jours pour les non-médicaux. La dégressivité 100/75/50 % (art. 19 3/, p. 23) n'est pas citée, mais elle sort de la question posée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 9,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 4 d/ (p. 8) : radiation à environ 45 jours, au-delà des 30 jours, donc pas de dispense. Carence psy jamais supprimable. Mention de la dispense au certificat d'adhésion.",
+  "correction_fiche": null
+ },
+ {
+  "id": 10,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 4 a/ et b/ (p. 7-8) : fracture couverte (IJ dès le 2e jour, art. 19 5/) ; appendicite née pendant la carence non couverte ; la complication chirurgicale n'est pas un accident. La réserve sur l'art. 19 7/ (nouvelle maladie survenue pendant un arrêt) est un vrai point d'articulation, correctement signalé comme à confirmer.",
+  "correction_fiche": null
+ },
+ {
+  "id": 11,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 4 c/ (p. 8), à l'art. 16 § 1 15/ (p. 20) et à l'art. 19 ter (p. 26) : délai d'attente rempli, IJ grossesse pathologique suspendues pendant le congé légal, 2 800 € (profession médicale, grossesse multiple), versement au plus tôt au début du congé, non-cumul, sans incidence sur le crédit, plafond global. Pièces conformes à l'art. 35 g).",
+  "correction_fiche": null
+ },
+ {
+  "id": 12,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 19 sexies (p. 27-28) et à l'art. 35 j) (p. 40) : 750 € (non médical, grossesse multiple), droit ouvert au partenaire de PACS non père avec les pièces fournies au régime obligatoire, IJ paternité du régime obligatoire et cessation totale, non-cumul, plafond global.",
+  "correction_fiche": null
+ },
+ {
+  "id": 13,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 35 d) et e) (p. 40) : attestation sous 15 jours, faute de quoi la cessation est réputée intervenir à la réception ; franchise comptée depuis le point de départ de l'arrêt (art. 19 3/, p. 23) ; certificat non établi par l'assuré lui-même. La conclusion est la même que la référence (indemnisation vers le 15 avril), avec une réserve prudente.",
+  "correction_fiche": null
+ },
+ {
+  "id": 14,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 5, 5.2 et 5.3 (p. 8-9) et à l'art. 19 3.3 (p. 24). Sur l'invalidité, la réponse est plus exacte que la référence. D'après l'image de la p. 8, l'invalidité partielle, le capital accident et l'invalidité d'au moins 66 % avec activité résiduelle partagent la case de l'ITT (liquidation, au plus tard à l'âge L.351-8 1°). Seules l'invalidité totale sans activité et la perte de profession relèvent de la retraite pour inaptitude, âge D.351-1-14, avec la prorogation exceptionnelle de 4 mois. La référence globalise à tort. L'ambiguïté sur la prorogation de la rente est réelle : la dérogation ne figure qu'en face de l'ITT, alors que le § 5.2 dit « les garanties ».",
+  "correction_fiche": null
+ },
+ {
+  "id": 15,
+  "note": "INCOMPLETE",
+  "cause": "b",
+  "explication": "Le principal est exact : la notice ne chiffre pas l'âge et renvoie à l'art. L.351-8 1° ; la borne de 70 ans ne vaut qu'avec une prorogation. Trois défauts toutefois. (1) Il manque la réserve « Sauf indication contraire figurant au certificat d'adhésion » (art. 3 § 5, p. 8), qui renvoie au certificat pour le terme exact. Elle figure pourtant dans la fiche 2. (2) La réponse ajoute « au plus tard le dernier jour du mois où elle atteint l'âge », ce que la notice ne dit pas : elle dit « au plus tard à l'âge fixé ». (3) La réponse affirme que la fiche classe la prorogation comme ambiguë pour une infirmière libérale. Or la fiche ne vise que les paramédicaux non libéraux, et une infirmière libérale relève des « professions médicales et libérales ». C'est une mauvaise lecture d'une fiche correcte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 16,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 3 § 6 (p. 9), à l'art. 4 § 2 (p. 11) et aux art. 19 1/ et 23 (p. 23 et 30) : suspension de plein droit des garanties et des cotisations, reprise le 1er du mois suivant la déclaration, aucun sinistre né pendant la suspension n'est couvert, résiliation possible après 1 an, déclaration en LRAR dans le mois, déchéance en cas de préjudice.",
+  "correction_fiche": null
+ },
+ {
+  "id": 17,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme aux art. 17 et 18 (p. 22) et à l'art. 19 1/ (p. 23) : appréciation indépendante de la CPAM, sanction du refus (suspension ou perte des droits, remboursement de l'indu), assistance par un médecin, médecin arbitre ou désignation par le président du TGI, honoraires à la charge de l'assuré si l'expert confirme la décision. Détails non repris : convocation sous 30 jours, examen en France ; ils sont secondaires pour la question posée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 18,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 10 (p. 14-15) : bonne foi et constat après sinistre, réduction à 80 %, soit 120 €/j ; constat avant sinistre, surprime ou fin 10 jours après LR avec restitution ; mauvaise foi, nullité même sans lien avec le sinistre, aucune cotisation remboursée, recouvrement.",
+  "correction_fiche": null
+ },
+ {
+  "id": 19,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 8 § 1-2 (p. 12-13) et à l'art. 7 § 2 (p. 12) : demande du 15/11/2026, effet au 31/12/2027 ; modes de dénonciation ; exception en cas de modification du contrat ; rechute après la dénonciation = nouveau fait générateur. Le sort d'un arrêt en cours est signalé avec prudence (art. 22, p. 30).",
+  "correction_fiche": null
+ },
+ {
+  "id": 20,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'art. 11 § 2-3 (p. 15-16) : 5 ans pour l'incapacité de travail (IJ à 3 ans, encore ouvertes) ; 2 ans pour les autres actions (capital à 2,5 ans, a priori prescrit sauf interruption ou report) ; causes d'interruption, réclamation, médiation 2 mois après la réclamation, avec ou sans réponse, et avis non contraignant.",
+  "correction_fiche": null
+ }
+]
