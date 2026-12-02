@@ -49,3 +49,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - A corrigé (11/11, 135 citations, 3/3).
 - B corrigé (fiches 4-6, 115 citations, 3/3, 0 refus).
 - C corrigé (fiches 7-9, 176 citations, 3/3).
+- D corrigé (fiches 10-12, 155). Étape 6a OK. Tests lancés sur sr/test_fiches (copie figée).
