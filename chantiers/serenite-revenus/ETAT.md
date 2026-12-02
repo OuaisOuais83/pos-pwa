@@ -47,3 +47,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - relecture_1 : 1 bloquant (fiche 4 étranger) + 12 mineurs → envoyés à A (1-3) et B (4).
 - 21:20 relecture_2 (1 bloquant Évin + 15 mineurs) → B (5,6), C (7,8). relecture_3 (3 bloquants : tête 100 %, oncologie carence, forclusion + 18 mineurs) → C (9), D (10-12). Étape 4 faite, corrections en cours.
 - A corrigé (11/11, 135 citations, 3/3).
+- B corrigé (fiches 4-6, 115 citations, 3/3, 0 refus).
