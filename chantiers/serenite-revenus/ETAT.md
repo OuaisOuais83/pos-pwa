@@ -43,3 +43,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - C terminé : spec_C 3/3 (163 citations).
 - D terminé : spec_D 3/3 (148). Étape 2-3 OK : ensemble w_all.
 - 21:16 : étape 4 lancée, 3 relecteurs (relecture_1..3.md). Ensuite : renvoyer chaque rapport au rédacteur (A: 1-3, B: 4-6, C: 7-9, D: 10-12) pour corriger, puis check.sh w_all, puis tests.
+- tests.json prêt (40 questions, réponses de référence). Tests lancés APRÈS les corrections de relecture.
