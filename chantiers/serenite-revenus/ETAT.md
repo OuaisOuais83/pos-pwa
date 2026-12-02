@@ -13,8 +13,8 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 ## Étapes
 - [x] 0. 5 notes prévoyance/santé passées « À tester » ; verrou Validé dans modifier (déployé)
 - [x] 1. Carte des articles (voir plus bas)
-- [ ] 2. Rédaction 12 fiches (4 agents rédacteurs)
-- [ ] 3. check.sh 12/12 sans avertissement
+- [x] 2. Rédaction 12 fiches (4 agents rédacteurs)
+- [x] 3. check.sh 12/12 sans avertissement
 - [ ] 4. Relecture de sens indépendante
 - [ ] 5. Tests d'usage (~40 questions)
 - [ ] 6. Corrections + retest
@@ -41,3 +41,4 @@ Déploiement : bundle dans repo imports/, vercel deploy, modifier ops importer (
 - B terminé : spec_B 3/3 (103 citations). check.sh corrigé (chemin absolu).
 - A terminé : spec_A 3/3 (122 citations). Tableau p. 8 lu sur image (point ambigu L.351-8).
 - C terminé : spec_C 3/3 (163 citations).
+- D terminé : spec_D 3/3 (148). Étape 2-3 OK : ensemble w_all.
