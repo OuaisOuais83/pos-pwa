@@ -29,3 +29,8 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 11 Règlement Prévention (p. 38-41)
 
 ## Journal
+- A terminé : spec_A 2/2 (89 citations). Slug 2 renommé (pas de carence générale dans la notice : seule condition = 1 mois avant conception).
+- D terminé : spec_D 3/3 (92 citations). Relecture : vérifier coupures […] des puces et l'exemple T/66 de la fiche 9.
+- C terminé : spec_C 3/3 (143 citations). Relecture : coupures […] entre puces fiches 6-7, renvoi art. 29 § 3 inexistant.
+- B terminé : spec_B 3/3 (163). Étape 1-2 OK (w_all).
+- Étape 3 lancée : relecteurs 1 (fiches 1-4), 2 (5-8), 3 (9-11). Ensuite corrections : A 1-2, B 3-5, C 6-8, D 9-11.
