@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "question": "Un PH de 61 ans veut adhérer au CPH avec la rente éducation, puisque cette option est ouverte jusqu'à 65 ans. C'est possible ? Et son confrère de 62 ans, déjà adhérent depuis 10 ans, peut-il ajouter la rente éducation ou le capital perte de profession, ou augmenter son capital décès ?"
+ },
+ {
+  "id": 2,
+  "question": "Un jeune PH me dit : « Je ne veux que les indemnités journalières, le décès je m'en fiche. » Possible ? Et la protection juridique vie privée incluse, elle couvre quoi exactement ?"
+ },
+ {
+  "id": 3,
+  "question": "Une interne de 2e année veut adhérer. Doit-elle remplir un questionnaire médical et déclarer ses revenus ? Sur quoi sont calculées ses garanties ? Et que se passe-t-il quand elle deviendra PH ?"
+ },
+ {
+  "id": 4,
+  "question": "Un PH me donne seulement son revenu net : 80 000 €. Il a des gardes, des vacations dans un autre hôpital, un peu d'activité libérale à l'hôpital et des jours placés sur son CET. Il est aussi bi-appartenant. Quelle base retenir ? Et s'il oublie de déclarer son augmentation l'an prochain ?"
+ },
+ {
+  "id": 5,
+  "question": "Mon client PH a une base annuelle nette cotisée de 72 000 € et un taux de couverture ITT de 80 % au certificat. Combien touchera-t-il par jour d'arrêt ? Son hôpital lui maintient son plein traitement les premiers mois : cela change quelque chose ?"
+ },
+ {
+  "id": 6,
+  "question": "Un PH a choisi la franchise 30 jours. Que touche-t-il dans ces trois cas : (a) grippe compliquée, arrêt de 45 jours sans hospitalisation ; (b) appendicite avec 4 jours d'hospitalisation, arrêt de 20 jours ; (c) arthroscopie en ambulatoire, arrêt de 25 jours ? Et s'il s'était cassé la jambe au ski ?"
+ },
+ {
+  "id": 7,
+  "question": "Franchise 14 jours. Un PH a une lombosciatique sur hernie discale : arrêt de 10 jours en mars, reprise, puis nouvel arrêt de 12 jours en juillet pour la même hernie. A-t-il droit à quelque chose ? Et s'il avait été indemnisé en juillet puis rechutait en décembre ?"
+ },
+ {
+  "id": 8,
+  "question": "Un PH de 66 ans va continuer à travailler au-delà de son âge de départ. Un autre de 68 ans a liquidé sa retraite et reprend en cumul emploi-retraite. Jusqu'à quand sont-ils couverts et combien de temps peuvent-ils toucher des IJ ? Et un PH de 50 ans en congé de maladie ordinaire, c'est combien de temps au maximum ?"
+ },
+ {
+  "id": 9,
+  "question": "Un PH reprend en mi-temps thérapeutique après 4 mois d'arrêt. Qu'est-ce que le CPH lui verse exactement ? Combien par jour pour ses gardes perdues, et y a-t-il une franchise ?"
+ },
+ {
+  "id": 10,
+  "question": "Un docteur junior en mi-temps thérapeutique : comment est calculée son indemnisation, et combien de temps ?"
+ },
+ {
+  "id": 11,
+  "question": "Une PH anesthésiste adhère le 1er février ; sa grossesse a été conçue mi-février. Elle perd ses gardes dès la dispense. Que verse le CPH, à partir de quand et jusqu'à combien ? Et si elle avait adhéré début mars ?"
+ },
+ {
+  "id": 12,
+  "question": "Ma cliente PH attend des jumeaux. Elle faisait 18 000 € nets de gardes l'an dernier. Combien touchera-t-elle par jour d'IJ maternité ? Et si elle adopte plus tard un enfant ?"
+ },
+ {
+  "id": 13,
+  "question": "Une PH adhérente depuis 3 ans est arrêtée pour grossesse pathologique à 5 mois. Elle touchait l'IJ maternité gardes. Comment ça s'articule ? Et la grossesse normale, c'est couvert en ITT ?"
+ },
+ {
+  "id": 14,
+  "question": "Un PH me demande : « Si j'adhère au 1er mars et que je tombe malade en avril, je suis couvert ? Quel est le délai de carence ? »"
+ },
+ {
+  "id": 15,
+  "question": "Un PH pratique l'alpinisme (sommets à 4 000 m), la plongée jusqu'à 45 m et veut faire un baptême de parapente. Est-il couvert en cas d'accident ? Peut-il racheter ces exclusions, y compris pour l'option accident de la circulation ?"
+ },
+ {
+  "id": 16,
+  "question": "Un PH arrêté 2 mois pour lombalgie : l'IRM ne montre rien. Il avait aussi omis de signaler à l'adhésion une lombalgie traitée il y a 3 ans. Ensuite il voudrait faire une cure thermale. Que risque-t-il ?"
+ },
+ {
+  "id": 17,
+  "question": "PH, base brute cotisée 100 000 €, capital décès 300 % au certificat, option accident de la circulation souscrite. Il décède 3 mois après un accident de voiture. Combien versez-vous ? Et si son alcoolémie dépassait le seuil légal ?"
+ },
+ {
+  "id": 18,
+  "question": "Un PH adhérent depuis 8 mois décède d'une complication après une opération programmée. La famille demande le capital doublé « accident ». Et s'il s'était suicidé, ou si son bénéficiaire était condamné pour l'avoir tué ?"
+ }
+]

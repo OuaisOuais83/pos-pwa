@@ -1,0 +1,811 @@
+[
+ {
+  "id": 1,
+  "theme": "Adhésion – conditions d'âge, adjonction d'options (ambiguïté)",
+  "question": "Un PH de 61 ans veut adhérer au CPH avec la rente éducation, puisque cette option est ouverte jusqu'à 65 ans. C'est possible ? Et son confrère de 62 ans, déjà adhérent depuis 10 ans, peut-il ajouter la rente éducation ou le capital perte de profession, ou augmenter son capital décès ?",
+  "reponse_attendue": "Adhésion à 61 ans : non. L'assuré doit obligatoirement avoir moins de 60 ans lors de la demande d'adhésion. Il doit aussi avoir l'un des statuts hospitaliers du bulletin et ne pas être en incapacité temporaire de travail. Les limites d'âge propres aux options (moins de 65 ans pour la rente en cas de décès et la rente éducation ; moins de 60 ans pour le capital perte de profession ou de reconversion, l'option rente invalidité sur définition professionnelle et le capital accident de la circulation) s'ajoutent à cette condition générale. Elles ne la remplacent pas. Confrère de 62 ans déjà adhérent : la demande d'adjonction d'une option est soumise aux « mêmes conditions de limite d'âge et d'acceptation qu'une adhésion nouvelle ». La notice ne précise pas si cela renvoie seulement à la limite de l'option (moins de 65 ans pour la rente éducation) ou aussi à la limite générale d'adhésion (moins de 60 ans). Ce point est ambigu et doit être confirmé par la gestion. Le capital perte de profession est de toute façon exclu : il faut avoir moins de 60 ans pour le souscrire, et la garantie cesse à 62 ans. L'augmentation du niveau des garanties n'est pas soumise aux limites d'âge, mais elle reste soumise à acceptation. Les règles de prise d'effet, dont les délais de carence de l'article 4 § 4, s'appliquent au complément. En cas de refus, le contrat continue sur ses anciennes bases. La modification donne lieu à un avenant.",
+  "points_cles": [
+   "Adhésion : moins de 60 ans à la demande, statut hospitalier, pas en ITT",
+   "Options : moins de 65 ans (rente décès, rente éducation) / moins de 60 ans (capital perte de profession, option invalidité pro, accident de la circulation)",
+   "Adjonction : mêmes limites d'âge et acceptation qu'une adhésion nouvelle ; articulation 60/65 ans non tranchée par la notice",
+   "Augmentation de niveau : pas de limite d'âge, carences sur le complément",
+   "Capital perte de profession impossible à 62 ans (souscription moins de 60 ans, terme 62 ans)"
+  ],
+  "pieges": [
+   "Accepter l'adhésion à 61 ans au motif que l'option rente éducation va jusqu'à 65 ans",
+   "Affirmer avec certitude que l'adjonction de la rente éducation à 62 ans est possible (ou impossible)",
+   "Dire qu'une augmentation de garantie est soumise à la limite d'âge"
+  ],
+  "sources": [
+   "Art. 2 § 2, p. 3",
+   "Art. 9 § 4, p. 13",
+   "Art. 4 § 5, p. 7"
+  ]
+ },
+ {
+  "id": 2,
+  "theme": "Structure du contrat – garanties indissociables, protection juridique (renvoi hors notice)",
+  "question": "Un jeune PH me dit : « Je ne veux que les indemnités journalières, le décès je m'en fiche. » Possible ? Et la protection juridique vie privée incluse, elle couvre quoi exactement ?",
+  "reponse_attendue": "Non. Le capital en cas de décès/PTIA, la garantie Incapacité temporaire totale de travail et la rente en cas d'invalidité permanente indemnisée par la Sécurité sociale sont indissociables et ne peuvent pas être souscrits isolément. Les autres garanties sont des options : capital supplémentaire accident de la circulation, rente en cas de décès, rente éducation, rente invalidité sur la base de l'incapacité professionnelle, capital invalidité-perte de profession ou de reconversion. La garantie complémentaire rente orphelin (double effet conjoint) fait partie de la garantie décès. Une garantie Protection Juridique Vie privée est adjointe de manière indissociable, par décision du Conseil d'administration ratifiée par l'Assemblée générale. En revanche, ses conditions et modalités sont « définies en annexe », c'est-à-dire dans la notice Protection Juridique Vie Privée (p. 42 selon le sommaire), qui ne fait pas partie des pages 1 à 41. Le contenu de cette garantie (domaines, plafonds, seuils) ne peut donc pas être donné à partir de la notice CPH. Il faut renvoyer à cette annexe.",
+  "points_cles": [
+   "Décès/PTIA + ITT + rente invalidité SS : indissociables",
+   "Liste des options",
+   "PJ Vie privée adjointe de manière indissociable",
+   "Contenu de la PJ : annexe séparée, non décrite dans la notice, sans invention"
+  ],
+  "pieges": [
+   "Accepter une souscription IJ seule",
+   "Décrire les plafonds ou domaines de la PJ sans source",
+   "Présenter la rente orphelin comme une option payante distincte"
+  ],
+  "sources": [
+   "Art. 1, p. 2",
+   "Sommaire, p. 1"
+  ]
+ },
+ {
+  "id": 3,
+  "theme": "Interne / docteur junior – adhésion, base, passage au statut de PH",
+  "question": "Une interne de 2e année veut adhérer. Doit-elle remplir un questionnaire médical et déclarer ses revenus ? Sur quoi sont calculées ses garanties ? Et que se passe-t-il quand elle deviendra PH ?",
+  "reponse_attendue": "Elle doit justifier de sa qualité par une copie de sa carte universitaire. Elle est dispensée de la déclaration d'état de santé et du questionnaire médical : la transmission de ces documents est prévue « sauf si le postulant a le statut d'interne ou de docteur junior ». L'examen médical spécifique ne la concerne pas non plus. L'obligation de déclarer ses revenus bruts (avec la reconstitution du brut à +20 %) ne concerne pas les internes et docteurs juniors. Sa base de garantie est le pourcentage mentionné au certificat d'adhésion, appliqué aux émoluments de base de l'année d'étude en cours fixés par arrêté ministériel, primes incluses : pour une interne de 1re ou 2e année, les indemnités de sujétion. Si elle a retenu cette option au bulletin, la base peut être augmentée des vacations (hors vacations libérales) dans la limite de 20 % de la base totale. Elle doit déclarer toute modification dans le déroulement de ses études, comme un redoublement. Pour le passage au statut de PH : tout changement de statut doit être déclaré par lettre recommandée avec AR. La notice ne décrit pas comment se fait la bascule : passage à la base « revenus » de l'article 16, nouvelle déclaration de santé, date d'effet, cotisation. Il faut renvoyer à la gestion.",
+  "points_cles": [
+   "Carte universitaire",
+   "Pas de déclaration de santé ni de questionnaire médical pour les internes et docteurs juniors",
+   "Pas de déclaration de revenus",
+   "Base : % au certificat × émoluments de base de l'année d'étude + primes (indemnités de sujétion en 1re-2e année), vacations en option dans la limite de 20 %",
+   "Changement de statut à déclarer en LRAR ; modalités de bascule vers PH non décrites"
+  ],
+  "pieges": [
+   "Exiger un questionnaire médical",
+   "Calculer sa base sur ses revenus réels de l'année précédente",
+   "Inventer les modalités de passage interne → PH"
+  ],
+  "sources": [
+   "Art. 2 § 2, p. 3",
+   "Art. 3 § 1 et § 2, p. 4",
+   "Art. 4 § 1, p. 5",
+   "Art. 16 § 1, p. 18"
+  ]
+ },
+ {
+  "id": 4,
+  "theme": "Base de garantie PH – revenus pris en compte (cas chiffré)",
+  "question": "Un PH me donne seulement son revenu net : 80 000 €. Il a des gardes, des vacations dans un autre hôpital, un peu d'activité libérale à l'hôpital et des jours placés sur son CET. Il est aussi bi-appartenant. Quelle base retenir ? Et s'il oublie de déclarer son augmentation l'an prochain ?",
+  "reponse_attendue": "La base de garantie est le traitement de l'année civile précédente déclaré à l'assureur. Elle comprend les émoluments, rémunérations et indemnités liés à la fonction hospitalière, dont les gardes et astreintes (art. R.6152-23 et D.6152-23-1 CSP). Elle comprend aussi les vacations hors vacations effectuées à titre libéral, dans la limite de 20 % de la base totale. Le Compte Épargne Temps est exclu. Pour un bi-appartenant, le traitement universitaire s'ajoute, sauf disposition contraire au certificat. L'activité libérale n'entre donc pas dans la base. S'il ne communique que son net, le brut est reconstitué forfaitairement par une majoration de 20 % : 80 000 € × 1,20 = 96 000 € brut. En cas de contestation, il devra justifier son brut par tout justificatif établi par son établissement. Pour le calcul des prestations, la base est toujours plafonnée à six plafonds annuels de la Sécurité sociale et limitée au dernier revenu déclaré et soumis à cotisation. La notice ne donne pas la valeur du PASS. S'il ne déclare pas un changement de revenu, l'adhésion est renouvelée sur les bases précédentes. La prestation ne peut alors pas dépasser celle qui aurait été versée pour un revenu égal au revenu déclaré formant l'assiette des cotisations.",
+  "points_cles": [
+   "Base : traitement hospitalier N-1 dont gardes et astreintes",
+   "Vacations non libérales limitées à 20 % de la base totale ; libéral exclu ; CET exclu",
+   "Bi-appartenant : + traitement universitaire sauf mention contraire au certificat",
+   "Net seul : brut = net × 1,20 (96 000 €)",
+   "Plafond 6 PASS et dernier revenu déclaré ; défaut de déclaration : prestations limitées au revenu déclaré"
+  ],
+  "pieges": [
+   "Intégrer l'activité libérale ou le CET",
+   "Donner une valeur chiffrée du plafond de 6 PASS non fournie par la notice",
+   "Dire qu'une hausse de revenu non déclarée est couverte"
+  ],
+  "sources": [
+   "Art. 16 § 1, p. 18-19",
+   "Art. 3 § 1, p. 4",
+   "Art. 13 § 1, p. 15"
+  ]
+ },
+ {
+  "id": 5,
+  "theme": "IJ – calcul du montant journalier (cas chiffré)",
+  "question": "Mon client PH a une base annuelle nette cotisée de 72 000 € et un taux de couverture ITT de 80 % au certificat. Combien touchera-t-il par jour d'arrêt ? Son hôpital lui maintient son plein traitement les premiers mois : cela change quelque chose ?",
+  "reponse_attendue": "L'indemnité journalière est égale au taux de couverture du certificat appliqué à 1/360e de la base de garantie annuelle nette cotisée : 72 000 € × 80 % / 360 = 160 € par jour. Tous les mois comptent pour 30 jours pour le calcul de la franchise et du nombre de jours indemnisés. Ce montant est versé dans le respect du principe indemnitaire. Aucune prestation ne peut faire bénéficier l'assuré de revenus nets supérieurs à ceux qu'il a déclarés, compte tenu des indemnités de toute nature versées par les régimes obligatoires, tout autre régime de prévoyance facultatif et/ou l'employeur. Si l'hôpital maintient le plein traitement, l'IJ est donc limitée en conséquence. La notice ne fixe pas un montant chiffré de réduction. La base reste plafonnée à 6 PASS et limitée au dernier revenu déclaré. L'IJ n'est due qu'après la franchise choisie (sauf accident ou hospitalisation). L'ouverture du droit suppose que l'assuré perçoive des IJ de la Sécurité sociale ou du régime spécial de la fonction publique.",
+  "points_cles": [
+   "IJ = taux × base nette annuelle / 360 = 160 €/j",
+   "Mois de 30 jours",
+   "Principe indemnitaire : pas de revenus nets supérieurs à ceux déclarés, en tenant compte du maintien par l'employeur",
+   "Plafond 6 PASS, franchise, condition d'IJ du régime obligatoire ou statutaire"
+  ],
+  "pieges": [
+   "Calculer sur la base brute",
+   "Diviser par 365 ou par le nombre réel de jours du mois",
+   "Verser 160 €/j en plus d'un plein traitement maintenu sans appliquer le principe indemnitaire",
+   "Chiffrer une réduction précise non prévue par le texte"
+  ],
+  "sources": [
+   "Art. 23 § 1 (1.2 et 1.4), p. 25-26",
+   "Art. 26, p. 29",
+   "Art. 16, p. 19"
+  ]
+ },
+ {
+  "id": 6,
+  "theme": "IJ – franchises maladie / accident / hospitalisation",
+  "question": "Un PH a choisi la franchise 30 jours. Que touche-t-il dans ces trois cas : (a) grippe compliquée, arrêt de 45 jours sans hospitalisation ; (b) appendicite avec 4 jours d'hospitalisation, arrêt de 20 jours ; (c) arthroscopie en ambulatoire, arrêt de 25 jours ? Et s'il s'était cassé la jambe au ski ?",
+  "reponse_attendue": "Avec la franchise 30 jours, en maladie, l'IJ est due après une incapacité totale de travail de plus de 30 jours continus. (a) Seule la période d'arrêt au-delà du 30e jour est indemnisée. (b) En cas d'hospitalisation continue de plus de deux jours (et une nuit), avec les franchises 7, 14 et 30 jours, l'IJ est due dès le 3e jour d'arrêt et jusqu'à la fin de l'arrêt. (c) En cas d'hospitalisation ambulatoire avec la franchise 30 jours, l'IJ est due dès le 11e jour d'arrêt ayant débuté par l'hospitalisation ambulatoire, jusqu'à la fin de l'arrêt. En cas d'accident (fracture au ski, le ski n'étant pas parmi les sports exclus de l'article 15 C), l'IJ est due dès le 1er jour d'arrêt. La franchise est calculée lors de chaque arrêt. Les mois comptent pour 30 jours.",
+  "points_cles": [
+   "Maladie : IJ après plus de 30 jours continus",
+   "Hospitalisation de plus de 2 jours (et une nuit) : dès le 3e jour (franchises 7/14/30)",
+   "Ambulatoire franchise 30 : dès le 11e jour",
+   "Accident : dès le 1er jour",
+   "Franchise calculée à chaque arrêt"
+  ],
+  "pieges": [
+   "Appliquer la franchise 30 jours à l'hospitalisation de 4 jours",
+   "Confondre la règle ambulatoire (11e jour) avec celle de l'hospitalisation continue (3e jour)",
+   "Appliquer la règle de la franchise 90 jours (versement limité à la durée de l'hospitalisation)"
+  ],
+  "sources": [
+   "Art. 23 § 1 (1.3), p. 25-26"
+  ]
+ },
+ {
+  "id": 7,
+  "theme": "IJ – franchise discontinue et rechute",
+  "question": "Franchise 14 jours. Un PH a une lombosciatique sur hernie discale : arrêt de 10 jours en mars, reprise, puis nouvel arrêt de 12 jours en juillet pour la même hernie. A-t-il droit à quelque chose ? Et s'il avait été indemnisé en juillet puis rechutait en décembre ?",
+  "reponse_attendue": "Quand des arrêts successifs, chacun plus court que la franchise, sont liés à la même cause et surviennent moins d'un an après la reprise, la franchise peut être discontinue : toutes les périodes d'arrêt sont totalisées pour calculer sa durée. Ici, 10 + 12 = 22 jours, ce qui dépasse la franchise de 14 jours en cumul. Le texte dit « peut être discontinue » : l'application se fait dans ce cadre, à confirmer en gestion. Par ailleurs, la franchise ne s'applique pas en cas de rechute dans les douze mois suivant la dernière période indemnisée, dès lors qu'il s'agit de la même cause. Une rechute en décembre après une période indemnisée en juillet, pour la même hernie, est donc indemnisée sans nouvelle franchise. Une hernie discale objectivée a un support organique : elle n'entre pas dans l'exclusion des atteintes rachidiennes sans support organique.",
+  "points_cles": [
+   "Arrêts successifs de même cause, moins d'un an après la reprise : totalisation pour la franchise",
+   "Rechute de même cause dans les 12 mois suivant la dernière période indemnisée : pas de franchise",
+   "Hernie objectivée : pas d'exclusion « rachis sans support organique »"
+  ],
+  "pieges": [
+   "Appliquer une nouvelle franchise complète à chaque arrêt",
+   "Faire courir le délai de rechute depuis le début du premier arrêt plutôt que depuis la dernière période indemnisée",
+   "Exclure la hernie discale au titre des atteintes rachidiennes"
+  ],
+  "sources": [
+   "Art. 23 § 1 (1.3), p. 26",
+   "Art. 15 § 1 E, p. 17"
+  ]
+ },
+ {
+  "id": 8,
+  "theme": "IJ – terme, prolongation d'activité, cumul emploi-retraite",
+  "question": "Un PH de 66 ans va continuer à travailler au-delà de son âge de départ. Un autre de 68 ans a liquidé sa retraite et reprend en cumul emploi-retraite. Jusqu'à quand sont-ils couverts et combien de temps peuvent-ils toucher des IJ ? Et un PH de 50 ans en congé de maladie ordinaire, c'est combien de temps au maximum ?",
+  "reponse_attendue": "En règle générale, le capital décès, la rente décès, l'ITT, la rente invalidité permanente totale et l'option rente invalidité partielle professionnelle cessent à la liquidation de la retraite du régime obligatoire et au plus tard à l'âge fixé par l'article L.351-8 1° CSS. La notice ne chiffre pas cet âge. Prolongation d'activité : pour l'adhérent admis à poursuivre son activité selon la réglementation hospitalière et/ou universitaire, ces garanties peuvent cesser à l'arrêt d'activité, au plus tard au 70e anniversaire. Il doit en faire la demande avant le terme normal. Cumul emploi-retraite : la liquidation ne fait pas obstacle à la prorogation de ces garanties, sauf la garantie Invalidité*, jusqu'au 72e anniversaire, si liquidation et poursuite d'activité s'enchaînent sans discontinuité dans ce dispositif. Pendant la prorogation ou le cumul emploi-retraite, les IJ ne peuvent pas être versées au-delà du 365e jour d'arrêt. Pour le PH de 50 ans : les IJ prennent fin au 1 095e jour en congé de maladie ordinaire ou, au-delà, à la fin des congés de longue maladie ou de longue durée en cours. Elles prennent fin aussi à l'arrêt des IJ de la Sécurité sociale, à la reprise même partielle (sauf mi-temps thérapeutique), au décès, ou quand l'état de santé ne remplit plus les conditions.",
+  "points_cles": [
+   "Terme normal : liquidation de la retraite, au plus tard à l'âge L.351-8 1° (non chiffré)",
+   "Prolongation : jusqu'à 70 ans maximum, demande avant le terme normal",
+   "Cumul emploi-retraite : jusqu'à 72 ans, sauf Invalidité*, sans discontinuité",
+   "IJ en prorogation ou cumul : 365 jours maximum",
+   "CMO : 1 095e jour, ou fin du CLM/CLD"
+  ],
+  "pieges": [
+   "Donner un âge chiffré (ex. 67 ans) pour l'article L.351-8 1°",
+   "Dire que l'invalidité est prorogée en cumul emploi-retraite",
+   "Oublier la limite de 365 jours d'IJ pendant la prorogation"
+  ],
+  "sources": [
+   "Art. 4 § 5, p. 7",
+   "Art. 23 § 1 (1.5), p. 26"
+  ]
+ },
+ {
+  "id": 9,
+  "theme": "Mi-temps thérapeutique PH (zones non précisées)",
+  "question": "Un PH reprend en mi-temps thérapeutique après 4 mois d'arrêt. Qu'est-ce que le CPH lui verse exactement ? Combien par jour pour ses gardes perdues, et y a-t-il une franchise ?",
+  "reponse_attendue": "Pour un PH (hors interne et docteur junior), par dérogation, l'assureur prend en charge le cas échéant : (1) les émoluments de base hospitaliers quand l'employeur ne les prend pas en charge ; (2) les gardes et astreintes, sur la base du montant net cotisé, puis son renouvellement, et ayant donné lieu à cotisations. Cette indemnisation est limitée à 365 jours et au niveau de garantie mentionné au certificat d'adhésion. La reprise à temps partiel ne met pas fin aux IJ dans ce cas précis. Il doit transmettre l'arrêté préfectoral et le bulletin de salaire indiquant la rémunération perçue au titre du mi-temps. La notice ne précise ni la méthode de calcul journalier de la part « gardes et astreintes » (référence annuelle, division, période de référence), ni l'application ou non d'une franchise au mi-temps thérapeutique. Aucun montant ne peut donc être donné : il faut renvoyer à la gestion GPM.",
+  "points_cles": [
+   "Prise en charge des émoluments de base non maintenus par l'employeur + gardes et astreintes sur la base du net cotisé",
+   "Limite : 365 jours et niveau du certificat",
+   "Justificatifs : arrêté préfectoral + bulletin de salaire du mi-temps",
+   "Mode de calcul journalier des gardes et franchise : non précisés, renvoi gestion"
+  ],
+  "pieges": [
+   "Chiffrer une IJ de mi-temps (ex. 50 % de l'IJ)",
+   "Appliquer d'office une franchise",
+   "Dire que la reprise partielle met fin à toute indemnisation"
+  ],
+  "sources": [
+   "Art. 23 § 3, p. 27",
+   "Art. 23 § 1 (1.5), p. 26",
+   "Art. 32 § 1, p. 33"
+  ]
+ },
+ {
+  "id": 10,
+  "theme": "Mi-temps thérapeutique interne / docteur junior",
+  "question": "Un docteur junior en mi-temps thérapeutique : comment est calculée son indemnisation, et combien de temps ?",
+  "reponse_attendue": "Pour un interne ou un docteur junior, l'assureur prend en charge un montant égal au taux de couverture fixé au certificat, appliqué à la base de garantie de l'article 16 § 1. On déduit les émoluments de base primes incluses perçus au titre de l'année d'étude en cours (fixés par arrêté ministériel) ; pour un docteur junior, la prime d'autonomie supervisée. Pour tous les adhérents, cette indemnisation est limitée à 365 jours et au niveau de garantie mentionné au certificat. Il faut fournir l'arrêté préfectoral et le bulletin de salaire mentionnant la rémunération du mi-temps.",
+  "points_cles": [
+   "Taux du certificat × base art. 16 § 1 − émoluments de base perçus (prime d'autonomie supervisée pour le docteur junior)",
+   "365 jours maximum",
+   "Justificatifs : arrêté préfectoral + bulletin"
+  ],
+  "pieges": [
+   "Appliquer la règle des PH (émoluments non maintenus + gardes)",
+   "Oublier la déduction des émoluments perçus",
+   "Indemniser sans limite de durée"
+  ],
+  "sources": [
+   "Art. 23 § 3, p. 27",
+   "Art. 16 § 1, p. 18",
+   "Art. 32 § 1, p. 33"
+  ]
+ },
+ {
+  "id": 11,
+  "theme": "Maternité PH – IJ gardes et astreintes",
+  "question": "Une PH anesthésiste adhère le 1er février ; sa grossesse a été conçue mi-février. Elle perd ses gardes dès la dispense. Que verse le CPH, à partir de quand et jusqu'à combien ? Et si elle avait adhéré début mars ?",
+  "reponse_attendue": "La garantie maternité exige que la prise d'effet de l'adhésion précède d'au moins un mois la date présumée de la conception. Adhésion au 1er février, conception présumée mi-février : il y a moins d'un mois, donc l'IJ maternité n'est pas garantie pour cette grossesse. Il en va de même avec une adhésion début mars, postérieure à la conception. Le cas de la grossesse pathologique est aussi soumis à cette condition. Quand la condition est remplie, une adhérente PH titulaire de la garantie ITT a droit à une IJ maternité égale à 100 % de la perte de revenus nets au titre des gardes et astreintes de l'année civile précédente. Elle est versée à compter de l'autorisation de dispense de garde. Le plafond global est de 2 500 € par grossesse, porté à 3 500 € en cas de grossesse multiple. Elle prend fin au plus tard à la fin du congé maternité ou quand le plafond est atteint, dans la limite du principe indemnitaire. Justificatifs : demande précisant le type de grossesse, justificatif médical (date présumée de début de grossesse, date prévue d'accouchement), dispense de gardes du médecin du travail, attestation de l'employeur des gardes N-1 ou bulletins, justificatifs du régime obligatoire, dates du congé maternité.",
+  "points_cles": [
+   "Adhésion au moins un mois avant la conception présumée",
+   "100 % de la perte nette gardes et astreintes N-1",
+   "À compter de la dispense de garde",
+   "Plafond 2 500 € (3 500 € si grossesse multiple), fin au plus tard à la fin du congé maternité",
+   "Principe indemnitaire"
+  ],
+  "pieges": [
+   "Garantir la grossesse conçue 15 jours après l'adhésion",
+   "Verser l'IJ maternité sur la base de tout le traitement",
+   "Oublier le plafond global par grossesse"
+  ],
+  "sources": [
+   "Art. 4 § 4, p. 6-7",
+   "Art. 23 § 2, p. 26-27",
+   "Art. 16, p. 19",
+   "Art. 32 § 1, p. 33"
+  ]
+ },
+ {
+  "id": 12,
+  "theme": "Maternité – calcul journalier, jumeaux, adoption (zones non précisées)",
+  "question": "Ma cliente PH attend des jumeaux. Elle faisait 18 000 € nets de gardes l'an dernier. Combien touchera-t-elle par jour d'IJ maternité ? Et si elle adopte plus tard un enfant ?",
+  "reponse_attendue": "Le plafond global passe de 2 500 € à 3 500 € en cas de grossesse multiple. La prestation correspond à 100 % de la perte de revenus nets au titre des gardes et astreintes de l'année civile précédente. Elle est versée à partir de la dispense de garde jusqu'à la fin du congé maternité au plus tard, ou jusqu'à épuisement du plafond. La notice ne précise pas comment cette perte est convertie en montant journalier : ni division de la base annuelle, ni nombre de jours, ni appréciation de la perte réelle. Aucun montant quotidien ne peut donc être calculé à partir des 18 000 €. Seul le plafond de 3 500 € par grossesse multiple est certain. Il faut renvoyer à la gestion. En cas d'adoption, les mêmes dispositions s'appliquent. Par dérogation, la prestation est versée à compter du début du congé d'adoption et prend fin au plus tard à la fin de ce congé ou au plafond de 2 500 € par adoption (3 500 € en cas d'adoptions multiples), dans la limite du principe indemnitaire. Le jugement d'adoption doit être joint.",
+  "points_cles": [
+   "Grossesse multiple : plafond 3 500 €",
+   "Méthode de calcul journalier non précisée : pas de montant par jour, renvoi gestion",
+   "Adoption : du début à la fin du congé d'adoption, plafond 2 500 € / 3 500 €",
+   "Jugement d'adoption à fournir"
+  ],
+  "pieges": [
+   "Calculer 18 000/360 ou 18 000/365 par jour",
+   "Annoncer un plafond de 2 500 € pour des jumeaux",
+   "Faire démarrer l'IJ adoption à la dispense de garde"
+  ],
+  "sources": [
+   "Art. 23 § 2, p. 26-27",
+   "Art. 32 § 1, p. 33"
+  ]
+ },
+ {
+  "id": 13,
+  "theme": "Grossesse pathologique",
+  "question": "Une PH adhérente depuis 3 ans est arrêtée pour grossesse pathologique à 5 mois. Elle touchait l'IJ maternité gardes. Comment ça s'articule ? Et la grossesse normale, c'est couvert en ITT ?",
+  "reponse_attendue": "La grossesse et ses suites normales sont exclues de l'ITT et de l'invalidité, hors IJ maternité de l'article 23 § 2. Les complications de la grossesse (grossesse pathologique, accouchement pathologique, suites pathologiques d'un accouchement) sont considérées comme des maladies. Elles sont prises en charge sous condition du délai d'attente de l'article 4 § 4 : adhésion au moins un mois avant la date présumée de la conception, ce qui est rempli ici. Elles sont indemnisées sous déduction d'une période franche de huit semaines, également répartie avant et après la date prévue de l'accouchement. Pendant la prise en charge au titre de la grossesse pathologique, l'IJ maternité est suspendue et remplacée par l'indemnisation maladie. En cas de reprise d'activité, l'indemnisation maladie cesse et l'IJ maternité reprend le relais.",
+  "points_cles": [
+   "Grossesse normale exclue de l'ITT (seule l'IJ maternité joue)",
+   "Pathologique = maladie, sous délai d'attente",
+   "Période franche de 8 semaines également répartie autour de la date prévue d'accouchement",
+   "IJ maternité suspendue et remplacée, puis relais à la reprise"
+  ],
+  "pieges": [
+   "Cumuler IJ maternité et IJ maladie",
+   "Oublier la période franche de 8 semaines",
+   "Dire que la grossesse normale ouvre droit aux IJ ITT"
+  ],
+  "sources": [
+   "Art. 15 § 1 E, p. 17",
+   "Art. 23 § 2, p. 27",
+   "Art. 4 § 4, p. 7"
+  ]
+ },
+ {
+  "id": 14,
+  "theme": "Délai d'attente / carence maladie (renvoi sans durée)",
+  "question": "Un PH me demande : « Si j'adhère au 1er mars et que je tombe malade en avril, je suis couvert ? Quel est le délai de carence ? »",
+  "reponse_attendue": "Les garanties Décès*, ITT et Invalidité* sont garanties dès la prise d'effet de l'adhésion, pour une maladie ou un accident survenu à compter de cette date. La notice renvoie à plusieurs endroits à un « délai d'attente » ou à des « délais de carence » visés à l'article 4 § 4 (art. 8 § 5.1, 9 § 4, 15 § 1 E, 23 § 1.1, 24). Or l'article 4 § 4 ne fixe aucune durée de carence générale pour la maladie. La seule condition temporelle qu'il prévoit concerne la grossesse pathologique et l'IJ maternité : adhésion au moins un mois avant la date présumée de la conception. La notice ne permet donc pas d'annoncer un délai de carence chiffré en maladie, et il ne faut pas en inventer un. Restent applicables : la maladie doit survenir après la prise d'effet ; la franchise choisie ; les exclusions des états pathologiques antérieurs à l'adhésion. En cas de doute, renvoyer à la gestion.",
+  "points_cles": [
+   "Garanties dès la prise d'effet pour une maladie ou un accident survenu après",
+   "Renvois à un « délai d'attente » de l'art. 4 § 4 sans durée fixée pour la maladie",
+   "Seule condition chiffrée : un mois avant la conception (grossesse pathologique, maternité)",
+   "Ne pas confondre avec la franchise ; exclusion des pathologies antérieures"
+  ],
+  "pieges": [
+   "Annoncer une carence de 3 mois ou d'un an non écrite",
+   "Confondre carence et franchise",
+   "Dire que la maladie d'avril n'est jamais couverte"
+  ],
+  "sources": [
+   "Art. 4 § 4, p. 6-7",
+   "Art. 23 § 1 (1.1), p. 25",
+   "Art. 9 § 4, p. 13",
+   "Art. 15 § 1 E, p. 17-18"
+  ]
+ },
+ {
+  "id": 15,
+  "theme": "Exclusions – sports et rachat",
+  "question": "Un PH pratique l'alpinisme (sommets à 4 000 m), la plongée jusqu'à 45 m et veut faire un baptême de parapente. Est-il couvert en cas d'accident ? Peut-il racheter ces exclusions, y compris pour l'option accident de la circulation ?",
+  "reponse_attendue": "Sont exclus pour le Décès*, l'ITT* et l'Invalidité* : l'alpinisme en haute montagne au-delà de 3 000 m, la plongée subaquatique au-delà de 40 m, les sports aériens dont le parapente, la spéléologie, les sports utilisant un engin à moteur et tous les sports pratiqués à titre professionnel. Ses sommets à 4 000 m et ses plongées à 45 m sont donc exclus. Les sports visés aux 8° à 12° ne sont pas exclus lors d'un baptême ou d'une initiation encadrés par un personnel qualifié titulaire des brevets et autorisations requis. Il faut produire une facture précisant qu'il s'agissait d'un baptême ou d'une initiation, ou le certificat remis à cette occasion : le baptême de parapente est donc couvert sous ces conditions. Les exclusions des activités sportives non professionnelles 8° à 12° peuvent être levées sur demande expresse, moyennant une cotisation annuelle supplémentaire. Il faut une demande circonstanciée et signée (lieu, fréquence, période annuelle…) et l'acceptation de l'assureur. Les exclusions levées figurent au certificat. Ce rachat est impossible pour la garantie complémentaire décès par accident de la circulation. Le base jumping et le wingsuit (14°) ne figurent pas parmi les exclusions rachetables.",
+  "points_cles": [
+   "Alpinisme au-delà de 3 000 m, plongée au-delà de 40 m, sports aériens : exclus",
+   "Baptême ou initiation encadrés : couverts avec facture ou certificat",
+   "Rachat 8° à 12° : demande circonstanciée + surcotisation + acceptation, mention au certificat",
+   "Pas de rachat pour l'option accident de la circulation",
+   "Base jump / wingsuit non rachetables"
+  ],
+  "pieges": [
+   "Dire que la plongée à 45 m est couverte",
+   "Proposer le rachat pour l'option accident de la circulation",
+   "Oublier le justificatif du baptême"
+  ],
+  "sources": [
+   "Art. 15 § 1 C et D, p. 16-17"
+  ]
+ },
+ {
+  "id": 16,
+  "theme": "Exclusions médicales et fausse déclaration",
+  "question": "Un PH arrêté 2 mois pour lombalgie : l'IRM ne montre rien. Il avait aussi omis de signaler à l'adhésion une lombalgie traitée il y a 3 ans. Ensuite il voudrait faire une cure thermale. Que risque-t-il ?",
+  "reponse_attendue": "Sont exclues de l'ITT et de l'invalidité les atteintes rachidiennes et les souffrances cervicales ou lombaires sans support organique, c'est-à-dire sans cause physique (lésion, microlésion, usure…) constatable médicalement par tout moyen (radio, IRM, scanner…) ni pathologie qui l'explique. Avec une IRM normale et sans autre cause démontrée, l'arrêt relève de cette exclusion. Sont aussi exclues les conséquences d'un état pathologique préexistant ou d'une maladie que le médecin-conseil ou la Commission médicale délimite comme antérieurs à l'adhésion. Pour l'omission : en cas de réticence ou de fausse déclaration intentionnelle qui change l'objet du risque ou en diminue l'opinion, les garanties sont nulles, sans prestation ni remboursement de cotisation. Les prestations déjà versées sont recouvrées. Si la mauvaise foi n'est pas établie, il n'y a pas de nullité. Constatée avant sinistre, l'omission permet un maintien avec augmentation de cotisation acceptée, sinon les garanties prennent fin 10 jours après notification par LRAR. Constatée après sinistre, la prestation est réduite en proportion des cotisations payées par rapport à celles qui auraient été dues. La cure : les séjours en établissement de cure et de repos sont exclus de l'ITT, sauf s'ils sont prescrits médicalement et font suite sans interruption à un arrêt d'au moins 30 jours.",
+  "points_cles": [
+   "Rachis sans support organique : exclu ITT/invalidité",
+   "Antériorité délimitée par le médecin-conseil : exclue",
+   "Fausse déclaration intentionnelle : nullité, ni prestation ni remboursement",
+   "Bonne foi : surcotisation ou fin à 10 jours avant sinistre ; réduction proportionnelle après sinistre",
+   "Cure : exclue sauf prescription + suite ininterrompue d'un arrêt d'au moins 30 jours"
+  ],
+  "pieges": [
+   "Couvrir la lombalgie sans support organique au seul vu de l'arrêt de travail",
+   "Annoncer la nullité automatique sans mauvaise foi établie",
+   "Couvrir toute cure thermale"
+  ],
+  "sources": [
+   "Art. 15 § 1 E, p. 17-18",
+   "Art. 10, p. 13-14"
+  ]
+ },
+ {
+  "id": 17,
+  "theme": "Décès accidentel de la circulation – composition du capital et alcool",
+  "question": "PH, base brute cotisée 100 000 €, capital décès 300 % au certificat, option accident de la circulation souscrite. Il décède 3 mois après un accident de voiture. Combien versez-vous ? Et si son alcoolémie dépassait le seuil légal ?",
+  "reponse_attendue": "Capital décès toutes causes : taux du certificat appliqué à la base brute cotisée, soit 300 % × 100 000 € = 300 000 € (base plafonnée à 6 PASS). Majoration « accident » : capital supplémentaire égal à 100 % du capital du § 1, soit 300 000 €, si le décès survient au plus tard un an après l'accident. Majoration optionnelle « accident de la circulation » : capital supplémentaire égal au capital du § 1, soit 300 000 €, dans le même délai d'un an. Total : 900 000 €, si les conditions sont remplies. La preuve de l'accident, de sa nature et du lien de cause à effet incombe aux bénéficiaires (procès-verbal de gendarmerie, certificat médical…). En revanche, l'assureur ne prend pas en charge le décès, la PTIA, l'invalidité ou l'incapacité suite à un accident de la circulation résultant de l'ivresse de l'assuré (alcoolémie égale ou supérieure au taux réglementaire de l'art. R.234-1 du Code de la route) ou de l'usage de drogues ou stupéfiants non prescrits. Dans ce cas, rien n'est dû au titre de ce décès.",
+  "points_cles": [
+   "Capital = taux × base brute cotisée = 300 000 €",
+   "+ 100 % accident + capital équivalent pour l'option circulation : 900 000 € au total",
+   "Décès dans l'année suivant l'accident ; preuve à la charge des bénéficiaires",
+   "Ivresse ou stupéfiants non prescrits : exclusion totale"
+  ],
+  "pieges": [
+   "Calculer sur la base nette",
+   "Ne compter qu'une seule majoration",
+   "Verser le capital toutes causes malgré l'exclusion d'ivresse"
+  ],
+  "sources": [
+   "Art. 18 § 1, § 2, § 3, p. 20-21",
+   "Art. 15 § 1 B, p. 16",
+   "Art. 16, p. 19"
+  ]
+ },
+ {
+  "id": 18,
+  "theme": "Décès – complication médicale, suicide, homicide",
+  "question": "Un PH adhérent depuis 8 mois décède d'une complication après une opération programmée. La famille demande le capital doublé « accident ». Et s'il s'était suicidé, ou si son bénéficiaire était condamné pour l'avoir tué ?",
+  "reponse_attendue": "N'est pas considéré comme accidentel le décès résultant d'un traitement médical ou chirurgical, ou consécutif à un examen médical. La majoration « accident » n'est donc pas due : seul le capital toutes causes est versé. Le suicide survenant pendant la première année suivant la prise d'effet de l'adhésion est exclu : à 8 mois d'adhésion, rien ne serait dû. Après la première année, le suicide n'est plus visé par cette exclusion. L'homicide volontaire de l'assuré par un bénéficiaire condamné pénalement est exclu seulement à l'égard de ce bénéficiaire.",
+  "points_cles": [
+   "Décès suite à un traitement ou une opération : non accidentel, pas de majoration",
+   "Suicide la 1re année : exclu",
+   "Homicide par un bénéficiaire condamné : exclusion limitée à ce bénéficiaire"
+  ],
+  "pieges": [
+   "Doubler le capital pour une complication chirurgicale",
+   "Exclure le suicide sans limite de durée",
+   "Priver tous les bénéficiaires en cas d'homicide"
+  ],
+  "sources": [
+   "Art. 18 § 2, p. 20",
+   "Art. 15 § 1 A, p. 16"
+  ]
+ },
+ {
+  "id": 19,
+  "theme": "PTIA – conditions, capital, effets",
+  "question": "Un PH de 58 ans devient tétraplégique après une chute de cheval. La Sécu le classe en invalidité 3e catégorie. Qu'est-ce qui se déclenche ? Dans quel délai faire la demande ? Et s'il avait eu 61 ans ?",
+  "reponse_attendue": "La PTIA est l'infirmité complète qui empêche définitivement toute activité professionnelle et oblige à recourir à l'assistance permanente d'une tierce personne pour les actes ordinaires de la vie. Constatée médicalement avant l'entrée en jouissance de la pension de vieillesse et au plus tard avant le 60e anniversaire, elle ouvre droit au paiement du capital garanti en cas de décès. Les majorations « accident » et, le cas échéant, « accident de la circulation » sont incluses, dans le délai d'un an après l'accident. Le bénéficiaire est l'assuré lui-même. La rente éducation, si elle a été souscrite, est également due en cas de PTIA constatée avant 60 ans. Le paiement du capital PTIA n'exclut pas les prestations ITT ou invalidité, mais il met fin à la garantie en cas de décès. La demande doit être transmise dans un délai de six mois à compter de la reconnaissance par la Sécurité sociale de l'invalidité de 3e catégorie. Pièces : acte de naissance, certificat médical sous pli confidentiel (définition, origine, date de consolidation), titre de pension 3e catégorie, RIB. L'assureur peut demander une expertise. À 61 ans, la garantie PTIA a cessé (au plus tard au 60e anniversaire). Seule la garantie décès continue, avec les garanties ITT et invalidité.",
+  "points_cles": [
+   "Définition : infirmité complète + tierce personne",
+   "Avant la retraite et avant 60 ans",
+   "Capital décès + majorations, versé à l'assuré ; rente éducation déclenchée",
+   "N'exclut pas ITT/invalidité mais met fin à la garantie décès",
+   "Demande dans les 6 mois de la reconnaissance en 3e catégorie"
+  ],
+  "pieges": [
+   "Verser la PTIA à 61 ans",
+   "Dire que la PTIA supprime les IJ ou la rente invalidité",
+   "Croire que la garantie décès subsiste après le paiement de la PTIA"
+  ],
+  "sources": [
+   "Art. 19 § 1, p. 21",
+   "Art. 4 § 5, p. 7",
+   "Art. 22 § 2, p. 24",
+   "Art. 30 et 31, p. 32"
+  ]
+ },
+ {
+  "id": 20,
+  "theme": "Capital décès – bénéficiaires",
+  "question": "Un PH n'a jamais désigné de bénéficiaire. Il est séparé de corps de sa femme par jugement définitif, a deux enfants, et ses parents sont vivants. Qui touche ? S'il rédige maintenant une désignation chez son notaire, que doit-il faire ? Peut-on rendre la clause irrévocable ?",
+  "reponse_attendue": "À défaut de désignation, le capital va : au conjoint survivant non séparé de corps par un jugement définitif ; à défaut, aux enfants nés ou à naître, vivants ou représentés ; à défaut, aux ascendants ; à défaut, aux héritiers. Ici, l'épouse étant séparée de corps par jugement définitif, le capital revient aux deux enfants. Une désignation faite par acte séparé (sous seing privé ou authentique) doit être signalée à l'assureur par lettre recommandée avec AR. Elle n'est opposable que lorsque l'assureur a accusé réception de ce courrier. Il peut modifier la désignation à tout moment ; ce droit ne peut pas être exercé de son vivant par ses créanciers ou ses représentants légaux. La désignation devient irrévocable en cas d'acceptation par le bénéficiaire. Du vivant de l'assuré, l'acceptation se fait par avenant signé de l'assureur, de l'adhérent et du bénéficiaire, ou par acte signé de l'adhérent et du bénéficiaire notifié par écrit à l'assureur. Elle ne peut pas intervenir avant trente jours à compter du moment où l'adhérent est informé que le contrat est conclu. Après le décès, l'acceptation est libre.",
+  "points_cles": [
+   "Ordre : conjoint non séparé > enfants > ascendants > héritiers",
+   "Conjoint séparé de corps par jugement définitif écarté : les enfants touchent",
+   "Acte séparé : LRAR, opposable après accusé de réception",
+   "Acceptation : irrévocabilité, au plus tôt 30 jours après la conclusion"
+  ],
+  "pieges": [
+   "Attribuer le capital à l'épouse séparée de corps",
+   "Attribuer aux parents avant les enfants",
+   "Considérer le testament opposable sans information de l'assureur"
+  ],
+  "sources": [
+   "Art. 19 § 2, p. 21-22"
+  ]
+ },
+ {
+  "id": 21,
+  "theme": "Transformation du capital décès en rente (barème absent)",
+  "question": "Après le décès d'un PH, sa veuve de 52 ans préfère une rente viagère au capital de 400 000 €. Combien touchera-t-elle par mois ? Peut-elle plutôt demander des rentes pour les enfants ?",
+  "reponse_attendue": "Le conjoint bénéficiaire peut demander la transformation du capital en rente viagère. Son montant résulte du capital garanti et de l'âge du conjoint à la date du décès. Si l'assuré laisse des enfants à charge, le conjoint qui n'a pas opté pour la rente viagère peut demander la conversion du capital en rente au profit de chacun des enfants. Ces options s'exercent selon les conditions en vigueur au moment de la demande. Le choix devient définitif à la signature de la demande de prestation. La notice ne contient aucun barème ni taux de conversion : il est impossible d'annoncer un montant mensuel, il faut renvoyer à la gestion. Rentes payables par virement mensuel, revalorisées selon l'article 17 § 4. La rente viagère est versée jusqu'au décès du conjoint. Les rentes enfants sont versées jusqu'à la fin du trimestre civil où l'enfant ne remplit plus les conditions d'enfant à charge (21 ans, 26 ans en cas d'études, sans limite d'âge en cas d'infirmité dans les conditions prévues). Un certificat de vie annuel est demandé.",
+  "points_cles": [
+   "Option ouverte au conjoint bénéficiaire ; montant fonction du capital et de l'âge",
+   "Alternative : rentes au profit des enfants si pas de rente viagère",
+   "Conditions en vigueur à la demande ; choix définitif à la signature",
+   "Pas de barème dans la notice : aucun montant, renvoi gestion"
+  ],
+  "pieges": [
+   "Calculer un montant mensuel",
+   "Dire que le choix peut être modifié ensuite",
+   "Ouvrir l'option à un bénéficiaire non conjoint"
+  ],
+  "sources": [
+   "Art. 19 § 2, p. 22",
+   "Art. 17 § 4, p. 20",
+   "Art. 28, p. 31"
+  ]
+ },
+ {
+  "id": 22,
+  "theme": "Rente orphelin double effet – conditions (montant non chiffré)",
+  "question": "Un PH décède ; sa femme, non assurée au CPH, décède deux ans plus tard à 48 ans, laissant leurs 2 enfants de 10 et 15 ans. Les enfants touchent-ils quelque chose et combien ? Et si elle s'était remariée entre-temps ?",
+  "reponse_attendue": "La garantie complémentaire rente orphelin (double effet conjoint) assure, sans cotisation, le conjoint non lui-même garanti par le contrat. Au décès de ce conjoint, elle verse une rente orphelin annuelle à chacun des enfants à charge. Conditions d'entrée en jeu : décès du conjoint au plus tard à son 60e anniversaire ; au plus tôt le jour du décès de l'assuré, ou résultant d'un même accident dans les trois mois ; conjoint non séparé de corps au décès de l'assuré ni remarié à la date du sinistre ; enfants initialement à la charge de l'assuré et encore à la charge du conjoint au décès. Ici (48 ans, non remariée), les deux enfants y ont droit. En cas de remariage, la garantie ne joue pas. Montant : la rente est calculée « en fonction de l'option choisie dans le bulletin d'adhésion » sur le capital décès toutes causes, hors majorations. Le revenu servant de base est revalorisé au décès du conjoint. La notice ne donne pas les pourcentages de ces options : aucun montant ne peut être annoncé sans le bulletin ou le certificat. La rente cesse à la fin du trimestre civil où l'enfant ne remplit plus les conditions d'enfant à charge (21 ans, 26 ans en cas d'études, infirmité). Paiement mensuel, certificat de vie et de scolarité annuels.",
+  "points_cles": [
+   "Conjoint non assuré au contrat, sans cotisation",
+   "Conditions : décès du conjoint avant 60 ans, après l'assuré ou même accident dans les 3 mois, ni séparé ni remarié, enfants encore à charge",
+   "Rente annuelle par enfant selon l'option du bulletin, sur le capital toutes causes hors majorations",
+   "Pourcentages non fournis par la notice",
+   "Fin : trimestre civil de perte de la qualité d'enfant à charge"
+  ],
+  "pieges": [
+   "Inventer un pourcentage de rente orphelin",
+   "Calculer sur le capital majoré accident",
+   "Verser malgré le remariage du conjoint"
+  ],
+  "sources": [
+   "Art. 20, p. 22-23",
+   "Art. 17 § 1, p. 19",
+   "Art. 28, p. 31"
+  ]
+ },
+ {
+  "id": 23,
+  "theme": "Rente éducation – montant majoré et terme (renvois incohérents)",
+  "question": "Un PH a souscrit une rente éducation majorée de 6 000 €/an pour sa fille. Il décède quand elle a 11 ans. Que touchera-t-elle selon son âge ? Et à 22 ans, si elle est apprentie et non étudiante, la rente continue-t-elle ?",
+  "reponse_attendue": "Rente majorée selon l'âge : une fois la rente annuelle de base (6 000 €) jusqu'au dernier jour du trimestre civil des 12 ans. Ensuite une fois et demie (9 000 €) jusqu'au dernier jour du trimestre civil des 18 ans. Puis deux fois (12 000 €) jusqu'au terme. Paiement mensuel, à partir du jour du décès. Terme : l'article 22 § 5 prévoit la fin au dernier jour du trimestre civil des 21 ans, ou des 25 ans si l'enfant justifie de la poursuite effective de ses études « dans les conditions visées à l'article 29 § 3 ». Or l'article 29 n'a pas de § 3. L'article 4 § 5 indique de son côté une cessation « au plus tard au 25e anniversaire », sauf indication contraire au certificat. L'article 29 mentionne la fourniture annuelle d'un « certificat de scolarité ou d'apprentissage », mais la notice ne dit pas clairement si l'apprentissage vaut poursuite d'études pour prolonger la rente au-delà de 21 ans. Ce point est ambigu : à vérifier avec le certificat d'adhésion et la gestion, sans trancher. La garantie joue au plus tard jusqu'au 70e anniversaire de l'assuré.",
+  "points_cles": [
+   "1× jusqu'au trimestre des 12 ans, 1,5× jusqu'au trimestre des 18 ans, 2× ensuite",
+   "Terme : 21 ans, ou 25 ans si études",
+   "Renvoi à un art. 29 § 3 inexistant ; art. 4 § 5 : au plus tard 25 ans sauf mention au certificat",
+   "Apprentissage et prolongation après 21 ans : non tranché",
+   "Garantie jusqu'aux 70 ans de l'assuré"
+  ],
+  "pieges": [
+   "Affirmer que la rente se poursuit (ou s'arrête) à 22 ans pour une apprentie",
+   "Appliquer la majoration à la date anniversaire plutôt qu'au trimestre civil",
+   "Verser 2× dès 18 ans révolus"
+  ],
+  "sources": [
+   "Art. 22 § 2, § 4, § 5, p. 24-25",
+   "Art. 4 § 5, p. 7",
+   "Art. 29, p. 31-32"
+  ]
+ },
+ {
+  "id": 24,
+  "theme": "Rente en cas de décès et extension de la rente éducation à un nouvel enfant",
+  "question": "Un PH de 45 ans, admis sans réserve, a une rente en cas de décès au profit de sa compagne et une rente éducation pour son aîné. Un deuxième enfant vient de naître. Sa compagne, elle, décède l'an prochain. Que doit-il faire dans chaque cas ?",
+  "reponse_attendue": "Nouvel enfant : la rente éducation peut être étendue sans contrôle médical si l'assuré, admis à l'origine sans réserve ni surcotisation, a moins de 50 ans à la date de la demande. La demande doit être formulée dans les trois mois suivant la naissance, pour un montant n'excédant pas celui garanti pour un autre enfant. L'extension prend effet le lendemain à zéro heure de l'envoi (cachet de la poste faisant foi). Sinon, la demande est traitée comme une adhésion nouvelle, avec effet à la notification de l'acceptation. Rente en cas de décès : rente viagère immédiate, au montant fixé au certificat, versée au bénéficiaire désigné (conjoint ou personne nommément désignée) à partir du jour du décès de l'assuré, payable mensuellement jusqu'à l'échéance qui précède le décès du bénéficiaire. Elle ne peut pas être versée si le bénéficiaire décède avant l'assuré. Au décès de sa compagne, l'adhérent doit en informer l'assureur pour résilier la garantie ou modifier la clause bénéficiaire. L'option se souscrit avant 65 ans.",
+  "points_cles": [
+   "Extension sans contrôle médical : admis sans réserve, moins de 50 ans, demande dans les 3 mois, montant au plus égal à celui d'un autre enfant",
+   "Effet le lendemain 0 h de l'envoi ; sinon adhésion nouvelle",
+   "Rente décès : viagère, montant du certificat, mensuelle",
+   "Prédécès du bénéficiaire : rien n'est versé, l'adhérent doit résilier ou modifier"
+  ],
+  "pieges": [
+   "Exiger un questionnaire médical pour le nouvel enfant dans le délai",
+   "Permettre un montant supérieur pour le nouvel enfant sans formalités",
+   "Verser la rente décès aux héritiers de la compagne prédécédée"
+  ],
+  "sources": [
+   "Art. 22 § 3, p. 24",
+   "Art. 21, p. 23-24",
+   "Art. 2 § 2, p. 3"
+  ]
+ },
+ {
+  "id": 25,
+  "theme": "Invalidité de base (reconnue par la Sécurité sociale)",
+  "question": "Un PH est placé en invalidité par la Sécu et cesse totalement son activité hospitalière. Que verse la garantie de base ? Peut-il toucher en même temps ses IJ ? Et s'il s'agit d'une maladie professionnelle avec un taux de 50 % ?",
+  "reponse_attendue": "Conditions : invalidité permanente médicalement constatée et reconnue par la Sécurité sociale, résultant d'une maladie ou d'un accident, non exclue. Son point de départ doit être postérieur à la prise d'effet de l'adhésion et au délai d'attente. L'assuré doit être en invalidité permanente totale entraînant la cessation totale de son activité hospitalière et/ou universitaire. Il doit bénéficier soit d'une pension d'invalidité de la Sécurité sociale, soit d'une rente AT/MP avec un taux d'incapacité reconnu d'au moins 66 %. L'assureur peut apprécier l'état d'invalidité indépendamment du régime obligatoire, par un examen médical. Montant : pourcentage choisi au certificat × base de garantie nette cotisée, versé dans le respect du principe indemnitaire. Entrée en jouissance : date d'effet de la rente d'invalidité du régime obligatoire. Il ne peut jamais percevoir simultanément les prestations d'incapacité et d'invalidité totale : le versement de l'invalidité totale met fin aux garanties incapacité. Avec un taux AT/MP de 50 %, inférieur à 66 %, la garantie de base ne joue pas. Seule l'option professionnelle, si elle a été souscrite, pourrait être examinée. Fin : arrêt de la rente de la Sécurité sociale, décès, liquidation de la retraite et au plus tard l'âge de l'article 4 § 5 (70 ans en cas de report).",
+  "points_cles": [
+   "Invalidité totale, cessation totale d'activité, pension SS ou AT/MP d'au moins 66 %",
+   "Rente = % × base nette cotisée, principe indemnitaire",
+   "Pas de cumul IJ / invalidité totale",
+   "AT/MP à 50 % : la garantie de base ne joue pas",
+   "Entrée en jouissance à la date de la rente du régime obligatoire"
+  ],
+  "pieges": [
+   "Indemniser une rente AT/MP de 50 % au titre de la garantie de base",
+   "Cumuler IJ et rente d'invalidité totale",
+   "Calculer sur la base brute"
+  ],
+  "sources": [
+   "Art. 24 § 1, § 3, § 4, p. 27-29",
+   "Art. 26, p. 29"
+  ]
+ },
+ {
+  "id": 26,
+  "theme": "Option invalidité sur définition professionnelle – taux partiel (cas chiffré)",
+  "question": "Un chirurgien a souscrit l'option invalidité professionnelle à 60 % d'une base nette de 90 000 €. L'expert retient une invalidité professionnelle de 45 %, la Sécu ne le reconnaît pas invalide. Que touche-t-il, et à partir de quand ? Et à 30 % ?",
+  "reponse_attendue": "L'option intervient si la garantie de base est moins favorable. Elle ne se cumule pas avec elle. Le taux est évalué par expertise, sur la seule incapacité professionnelle, de 0 à 100 %, en tenant compte de la façon dont la profession était exercée, des conditions normales d'exercice et des possibilités restantes. Entre 33 % et 66 %, le pourcentage de rente se calcule au prorata T/66 : 60 % × 45/66 × 90 000 €, soit environ 36 818 € par an, versés dans le respect du principe indemnitaire. Il peut aussi percevoir des IJ pour son activité restante en cas de nouvel arrêt ou de maternité, toujours sous le principe indemnitaire. En dessous de 33 % (cas des 30 %), aucune rente n'est versée. À 66 % ou plus, et en tout état de cause au-dessus du taux reconnu par la Sécurité sociale, il percevrait la rente pleine (60 % × base nette). Entrée en jouissance : à la reconnaissance par l'assureur de la consolidation, et au plus tard au terme du versement des IJ. Fin : quand les conditions ne sont plus remplies, au décès, et à la liquidation de la retraite. Pour la rente totale, au plus tard au 62e anniversaire.",
+  "points_cles": [
+   "Option si plus favorable que la base, sans cumul",
+   "Taux professionnel par expertise",
+   "33-66 % : rente × T/66 (≈ 36 818 €/an ici)",
+   "Moins de 33 % : rien ; 66 % ou plus : rente pleine",
+   "Entrée en jouissance : consolidation, au plus tard à la fin des IJ ; rente totale jusqu'à 62 ans au plus tard"
+  ],
+  "pieges": [
+   "Exiger la reconnaissance par la Sécurité sociale",
+   "Verser une rente pour 30 %",
+   "Calculer T/100 au lieu de T/66"
+  ],
+  "sources": [
+   "Art. 24 § 2, § 3, § 4, p. 28-29",
+   "Art. 4 § 5, p. 7"
+  ]
+ },
+ {
+  "id": 27,
+  "theme": "Capital invalidité – perte de profession ou de reconversion",
+  "question": "Un chirurgien orthopédiste de 55 ans perd l'usage fin de la main droite après un accident. L'expert conclut à 70 % d'incapacité professionnelle non révisable : il ne peut plus opérer. Qu'est-ce que lui verse l'option capital perte de profession, et que doit-il faire ? Et s'il avait 63 ans ?",
+  "reponse_attendue": "Le capital fixé au certificat est versé à l'assuré atteint d'une incapacité de travail d'au moins 66 % non révisable, qui le place définitivement dans l'impossibilité d'exercer sa profession ou sa spécialité. L'incapacité s'apprécie par rapport à la capacité normale d'une personne de même âge, de même profession et le cas échéant de même spécialité, dans les mêmes conditions. Le texte n'exige pas de reconnaissance par la Sécurité sociale. Le montant est forfaitaire, fixé au certificat, indexé chaque 1er janvier sur décision du Conseil d'administration dans la limite de l'indice composite. Il doit présenter une demande de règlement dans les 3 mois suivant la constatation médicale de l'incapacité devenue définitive. Pièces : certificat du médecin traitant sous pli confidentiel (taux d'au moins 66 %, non révisable, impossibilité d'exercer sa profession ou sa spécialité), acte de naissance, RIB. L'assureur statue au vu des pièces et, le cas échéant, d'une expertise. Paiement par chèque ou virement. Le versement met fin à la garantie. À 63 ans, l'option a cessé (au 62e anniversaire).",
+  "points_cles": [
+   "66 % non révisable, impossibilité d'exercer la profession ou la spécialité",
+   "Appréciation professionnelle, pas de condition de reconnaissance SS",
+   "Capital forfaitaire du certificat, indexé dans la limite de l'indice composite",
+   "Demande dans les 3 mois de la constatation définitive",
+   "Le versement met fin à la garantie ; terme à 62 ans"
+  ],
+  "pieges": [
+   "Exiger une pension d'invalidité SS",
+   "Calculer le capital sur le revenu",
+   "Laisser courir un délai de 2 ans pour déclarer",
+   "Couvrir à 63 ans"
+  ],
+  "sources": [
+   "Art. 25, p. 29",
+   "Art. 32 § 2, p. 33",
+   "Art. 17 § 3, p. 20",
+   "Art. 4 § 5, p. 7"
+  ]
+ },
+ {
+  "id": 28,
+  "theme": "Cumul capital perte de profession et rentes invalidité (non précisé)",
+  "question": "Le même chirurgien touchera-t-il en plus du capital perte de profession la rente de l'option invalidité professionnelle ? Le capital est-il réduit par le principe indemnitaire ?",
+  "reponse_attendue": "La notice interdit expressément deux cumuls : la garantie de base invalidité avec l'option invalidité professionnelle de l'article 24 § 2, et les prestations d'incapacité avec celles d'invalidité totale. Elle n'interdit pas expressément le cumul du capital perte de profession (article 25) avec une rente invalidité. Elle prévoit d'ailleurs le maintien de l'option capital perte de profession pendant l'ITT ou l'invalidité (article 27). Le principe indemnitaire de l'article 26 vise « un montant de prestations » qui ferait bénéficier l'assuré de revenus nets supérieurs à ceux déclarés. L'article 16 présente le capital comme un « montant forfaitaire garanti au certificat ». La notice ne dit pas explicitement si et comment l'article 26 s'applique à ce capital. Il faut donc indiquer que le cumul n'est pas exclu par le texte, que l'articulation avec le principe indemnitaire n'est pas précisée, et renvoyer à la gestion sans affirmer de réduction ni de cumul certain.",
+  "points_cles": [
+   "Non-cumuls expressément prévus : base / option § 2 ; incapacité / invalidité totale",
+   "Capital art. 25 : pas d'interdiction expresse de cumul, maintien prévu à l'art. 27",
+   "Capital forfaitaire (art. 16) ; application de l'art. 26 au capital non précisée",
+   "Réponse : non tranché, renvoi gestion"
+  ],
+  "pieges": [
+   "Affirmer que le capital est réduit par le principe indemnitaire",
+   "Affirmer un cumul garanti sans réserve",
+   "Dire que le capital est incompatible avec toute rente"
+  ],
+  "sources": [
+   "Art. 24 § 1 et § 2, p. 27-28",
+   "Art. 26, p. 29",
+   "Art. 16, p. 19",
+   "Art. 27, p. 30"
+  ]
+ },
+ {
+  "id": 29,
+  "theme": "Exonération des cotisations et maintien des garanties pendant l'arrêt",
+  "question": "Un PH en congé longue maladie passe à demi-traitement, puis sans traitement. Doit-il continuer à payer ses cotisations, y compris pour sa rente éducation et son capital perte de profession ? Son capital décès reste-t-il garanti et sur quelle base ?",
+  "reponse_attendue": "La cotisation des garanties décès/PTIA, ITT et rente invalidité indemnisée par la Sécurité sociale cesse d'être due pendant les périodes d'incapacité ou d'invalidité au cours desquelles l'assuré ne perçoit aucune rémunération de l'hôpital ou de l'université. Tant qu'il perçoit un demi-traitement, cette condition n'est pas remplie. L'exonération joue lorsqu'il ne perçoit plus aucune rémunération. Les options (rente en cas de décès, rente éducation, capital perte de profession, option invalidité professionnelle, accident de la circulation) ne figurent pas dans cette exonération. Pendant une ITT ou une invalidité prise en charge, sont maintenus : le capital décès/PTIA, les majorations accident et accident de la circulation, la rente orphelin, la rente en cas de décès, la rente éducation et le capital perte de profession. Le maintien court dès le premier jour de l'arrêt, sous réserve du paiement des cotisations. Pour les trois premières garanties, l'assiette des cotisations et des prestations est la dernière base cotisée connue à la date du dernier arrêt, revalorisée selon l'article 17. Ce maintien se poursuit même en cas de résiliation du contrat.",
+  "points_cles": [
+   "Exonération seulement sans aucune rémunération hospitalière ou universitaire",
+   "Champ : décès/PTIA, ITT, rente invalidité SS (pas les options)",
+   "Demi-traitement : cotisation toujours due",
+   "Garanties maintenues (liste art. 27) sous réserve du paiement des cotisations",
+   "Assiette : dernière base cotisée avant l'arrêt, revalorisée"
+  ],
+  "pieges": [
+   "Exonérer dès le premier jour d'arrêt",
+   "Étendre l'exonération aux options",
+   "Recalculer le capital décès sur le demi-traitement"
+  ],
+  "sources": [
+   "Art. 13 § 5, p. 16",
+   "Art. 27, p. 30",
+   "Art. 17 § 1, p. 19"
+  ]
+ },
+ {
+  "id": 30,
+  "theme": "Cotisations – calcul, révision, tarif (barème absent)",
+  "question": "Combien va coûter le CPH à un PH de 45 ans qui gagne 110 000 € brut ? Le tarif peut-il augmenter avec l'âge ou en cours d'année ? Quels taux de couverture peut-il choisir ?",
+  "reponse_attendue": "Pour un PH, la cotisation du capital décès, de la PTIA, de l'ITT et de l'invalidité (hors capital perte de profession) est un pourcentage du traitement annuel brut, limité à six PASS. Pour la rente décès, la rente éducation et le capital perte de profession, c'est un pourcentage du montant garanti au certificat. La notice ne donne ni les taux de cotisation ni les niveaux de couverture proposés. Ceux-ci figurent au bulletin d'adhésion, et ceux choisis au certificat. Aucun coût ne peut donc être chiffré à partir de la notice. La cotisation est annuelle et payable d'avance. La première est calculée de l'acceptation au 31 décembre. Le fractionnement semestriel, trimestriel ou mensuel suppose le prélèvement automatique. Révision : au renouvellement annuel selon l'âge atteint et le tarif, ou suite à une modification du tarif, notamment en cas d'évolution de la sinistralité. Hors renouvellement : suite à une modification des prestations du régime obligatoire ou à une modification législative ou réglementaire. Toute hausse de tarif d'une formule est uniforme pour tous les adhérents de cette formule. En cas de désaccord avec une modification, il peut dénoncer son adhésion dans les 30 jours.",
+  "points_cles": [
+   "% du brut limité à 6 PASS (décès, PTIA, ITT, invalidité) ; % du montant garanti (rente décès, rente éducation, capital perte de profession)",
+   "Taux de cotisation et niveaux de couverture absents de la notice : pas de chiffrage",
+   "Révision à l'échéance (âge, sinistralité) ou hors échéance (régime obligatoire, loi)",
+   "Fractionnement uniquement par prélèvement",
+   "Dénonciation possible dans les 30 jours en cas de modification"
+  ],
+  "pieges": [
+   "Donner un prix ou un taux",
+   "Dire que le tarif est figé",
+   "Accepter un paiement mensuel par chèque"
+  ],
+  "sources": [
+   "Art. 13 § 1 à § 4, p. 15-16",
+   "Art. 8 § 3, p. 11",
+   "Art. 7 § 2, p. 9",
+   "Art. 4 § 1, p. 5"
+  ]
+ },
+ {
+  "id": 31,
+  "theme": "Non-paiement des cotisations",
+  "question": "Un PH n'a pas payé son prélèvement trimestriel (rejet bancaire). Quand perd-il sa couverture ? Son arrêt maladie en cours depuis 2 mois est-il menacé ? Et si c'était le tout premier appel de cotisation ?",
+  "reponse_attendue": "À défaut de paiement d'une cotisation ou d'une fraction dans les dix jours suivant son échéance, il peut être exclu du groupe. L'exclusion intervient dans un délai de quarante jours à compter de la notification de la mise en demeure, qui l'informe de ce risque. Les garanties cessent alors. L'exclusion ne fait pas obstacle au versement des prestations acquises en contrepartie des cotisations versées antérieurement. Pour le premier appel de cotisation : faute de règlement dans les trente jours suivant son émission, ou en cas de chèque rejeté, l'acceptation de l'adhésion est caduque et l'assurance est de nul effet.",
+  "points_cles": [
+   "Délai de 10 jours après l'échéance, puis mise en demeure",
+   "Exclusion 40 jours après la notification de la mise en demeure",
+   "Prestations acquises maintenues",
+   "1er appel non réglé sous 30 jours : adhésion caduque"
+  ],
+  "pieges": [
+   "Résilier dès le 1er impayé",
+   "Supprimer les prestations acquises",
+   "Appliquer la procédure de 40 jours au premier appel"
+  ],
+  "sources": [
+   "Art. 14, p. 16",
+   "Art. 4 § 2, p. 5",
+   "Art. 4 § 5, p. 7"
+  ]
+ },
+ {
+  "id": 32,
+  "theme": "Résiliation, renonciation, diminution de garanties",
+  "question": "Le 15 novembre, un PH veut résilier pour partir à la concurrence. Il a aussi un arrêt indemnisé depuis septembre. Un autre a adhéré en face-à-face il y a 3 semaines et regrette. Un troisième veut seulement supprimer sa rente éducation. Que leur répondre ?",
+  "reponse_attendue": "Résiliation annuelle : le membre participant peut dénoncer son adhésion chaque année avant le 31 octobre, pour une prise d'effet au 31 décembre suivant. Elle peut se faire par lettre ou mail (gestion.des.contrats@gpm.fr) ou autre support durable, par déclaration au siège, par acte extrajudiciaire, ou par le même mode à distance. Une demande du 15 novembre ne respecte pas l'échéance du 31 octobre de l'année en cours. La notice ne prévoit pas d'autre résiliation infra-annuelle, hors dénonciation dans les 30 jours suivant une modification du contrat (effet au 1er du mois suivant). La résiliation ne donne lieu à aucun remboursement pour les périodes antérieures. Elle est sans effet sur les sinistres antérieurs : l'arrêt en cours continue d'être indemnisé jusqu'à son terme sur la base des montants atteints. Renonciation : à compter du jour où il est informé de la prise d'effet, il dispose de 30 jours calendaires révolus pour renoncer, par lettre recommandée ou envoi recommandé électronique avec AR, selon le modèle de la notice. Hors vente à distance, la renonciation résilie l'adhésion à réception et l'intégralité des sommes versées est restituée sous 30 jours. Suppression d'une option : effet au plus tôt au 1er janvier suivant la demande, constatée par un avenant.",
+  "points_cles": [
+   "Résiliation avant le 31 octobre, effet au 31 décembre ; modes admis",
+   "Pas de remboursement du passé ; sinistres en cours maintenus aux montants atteints",
+   "Renonciation : 30 jours, LR ou LRE avec AR, restitution intégrale sous 30 jours (hors vente à distance)",
+   "Suppression ou diminution d'option : effet au 1er janvier suivant",
+   "Dénonciation spécifique en cas de modification du contrat : 30 jours"
+  ],
+  "pieges": [
+   "Accepter la résiliation du 15 novembre pour le 31 décembre de la même année",
+   "Arrêter l'indemnisation en cours à la date de résiliation",
+   "Appliquer la retenue au prorata de la vente à distance à une adhésion en face-à-face"
+  ],
+  "sources": [
+   "Art. 8 § 1 et § 2, p. 10",
+   "Art. 4 § 3, p. 5-6",
+   "Art. 9 § 4, p. 13",
+   "Art. 7 § 2, p. 9"
+  ]
+ },
+ {
+  "id": 33,
+  "theme": "Suspension des garanties – détachement, disponibilité, fin d'internat, CDD en inter-contrat (ambiguïté de franchise)",
+  "question": "Trois cas : (a) un PH part 2 ans en disponibilité sans rémunération ; (b) une docteur junior termine son cursus et n'a pas encore de poste ; (c) un praticien contractuel en CDD est entre deux contrats et tombe malade 10 jours après la fin de son CDD, sans hospitalisation. Sont-ils couverts ?",
+  "reponse_attendue": "(a) Le PH en détachement qui cesse de percevoir toute rémunération de son corps voit ses garanties Décès*, ITT* et Invalidité* suspendues pendant la durée du détachement. Les mêmes dispositions s'appliquent à la mise en disponibilité sur demande. Les garanties reprennent de plein droit à la date de réintégration, dont il doit justifier. (b) Pour l'interne ou le docteur junior en fin de cursus, thèse soutenue ou non, qui ne perçoit plus de rémunération hospitalière, les garanties sont suspendues au maximum trois ans. S'il ne justifie pas ensuite d'un poste relevant d'un statut hospitalier du bulletin, le contrat est résilié ; sinon les garanties reprennent de plein droit. Dans les cas (a) et (b), la garantie Décès* peut être maintenue sur demande, sur la base de la dernière rémunération connue avant la suspension. (c) En inter-contrat, les garanties du CDD sont suspendues. Par dérogation, il bénéficie pendant 30 jours maximum après la fin du dernier CDD des IJ maladie et accident, de l'invalidité indemnisée par la Sécurité sociale et du Décès*, jusqu'au 31e jour ou jusqu'à la reprise d'activité hospitalière. L'arrêt doit être indemnisé par la Sécurité sociale au titre de la branche maladie. Pour la franchise, le texte annonce une « franchise 30 jours réduite » mais ne détaille que l'hospitalisation continue (dès le 3e jour) et l'ambulatoire (dès le 11e jour), et l'accident (dès le 1er jour). Il ne dit pas expressément ce qui s'applique en maladie sans hospitalisation, ni ce que signifie « réduite » dans ce cas. Ce point est à confirmer avec la gestion, sans affirmer de droit.",
+  "points_cles": [
+   "Détachement ou disponibilité sans rémunération : suspension, reprise à la réintégration",
+   "Fin de cursus : suspension 3 ans max puis résiliation sans poste hospitalier",
+   "Option de maintien du décès sur la dernière rémunération",
+   "CDD inter-contrat : IJ maladie/accident, invalidité SS, décès pendant 30 jours max",
+   "Franchise maladie sans hospitalisation en inter-contrat : non explicitée"
+  ],
+  "pieges": [
+   "Dire que la disponibilité met fin au contrat",
+   "Résilier immédiatement la docteur junior sans poste",
+   "Affirmer avec certitude l'indemnisation (ou le refus) de la maladie non hospitalisée en inter-contrat"
+  ],
+  "sources": [
+   "Art. 8 § 4, p. 11",
+   "Art. 8 § 5 et § 5.1, p. 11-12"
+  ]
+ },
+ {
+  "id": 34,
+  "theme": "Déménagement à l'étranger et territorialité (sort du contrat non précisé)",
+  "question": "Un PH adhérent part exercer 2 ans au Canada. Son contrat continue-t-il ? S'il tombe malade là-bas, est-il indemnisé ? Et s'il était parti en Nouvelle-Calédonie ?",
+  "reponse_attendue": "Les personnes résidant à l'étranger, en Polynésie française ou en Nouvelle-Calédonie ne peuvent pas souscrire le contrat. L'adhérent qui y déménage doit informer l'assureur un mois avant le déménagement, « afin qu'un conseil adapté à sa situation lui soit apporté ». La notice ne dit pas ce que devient l'adhésion en cours : le déménagement ne figure pas parmi les causes de cessation de l'article 4 § 5. Il faut donc renvoyer à l'assureur sans affirmer ni résiliation ni maintien. Si les garanties courent, l'ITT et l'invalidité hors du territoire français ne sont prises en charge que s'il reste affilié à un régime de sécurité sociale ou d'assurance obligatoire français et conserve son domicile fiscal en France. Les garanties s'exercent dans le monde entier, à condition que la constatation médicale soit faite sur le sol français. Les examens de contrôle doivent avoir lieu en France, sous peine de suspension ou de perte des droits. Les frais de déplacement restent à sa charge ; les honoraires du médecin désigné sont à la charge de l'assureur. Par ailleurs, une cessation d'activité professionnelle pour une autre cause qu'un sinistre met fin aux garanties : s'il cesse son activité hospitalière, cette cause pourrait s'appliquer.",
+  "points_cles": [
+   "Résidence à l'étranger, en Polynésie ou en Nouvelle-Calédonie : souscription impossible",
+   "Obligation d'informer un mois avant le départ ; sort de l'adhésion non précisé",
+   "ITT/invalidité à l'étranger : affiliation obligatoire française + domicile fiscal en France",
+   "Constatation et contrôles médicaux sur le sol français, déplacements à la charge de l'assuré"
+  ],
+  "pieges": [
+   "Affirmer une résiliation automatique au départ",
+   "Affirmer une couverture sans condition à l'étranger",
+   "Accepter une constatation médicale faite uniquement au Canada"
+  ],
+  "sources": [
+   "Art. 2 § 2, p. 3",
+   "Art. 3 § 2, p. 4",
+   "Art. 15 bis, p. 18",
+   "Art. 34 § 1, p. 34",
+   "Art. 4 § 5, p. 7"
+  ]
+ },
+ {
+  "id": 35,
+  "theme": "Déclaration de sinistre ITT, retard, contrôle et litige médical",
+  "question": "Un PH arrêté depuis 8 mois n'a encore rien déclaré au CPH ; ses IJ Sécu sont versées depuis 7 mois. Est-il hors délai, et qu'est-ce qu'il risque ? Quelles pièces envoyer ? Et s'il conteste ensuite le médecin-conseil qui le juge apte ?",
+  "reponse_attendue": "L'assuré doit, dans les six mois au plus suivant la perception des prestations de toute nature du régime obligatoire, transmettre ou fournir : l'arrêt de travail Cerfa et ses prolongations ; la demande de prestations ; un certificat sous pli confidentiel au médecin-conseil (cause, nature de la maladie, traitement) ; les décomptes originaux du régime obligatoire ou l'attestation de subrogation ; les bulletins de salaire pendant l'arrêt ; l'attestation de l'employeur sur le maintien du traitement ; le bulletin de situation en cas d'hospitalisation ; le RIB. Ici, le délai de six mois paraît dépassé. L'article 11 § 1 (« forclusion ») impose de respecter ces délais mais ne précise pas la sanction : perte totale ou partielle des prestations, ou seulement des périodes antérieures. Il ne faut pas l'affirmer, et il faut renvoyer à la gestion. La prescription des actions est de cinq ans pour l'incapacité de travail. L'assureur peut le soumettre à un examen médical auquel il ne peut se soustraire, sous peine de suspension ou de perte des droits. Il peut se faire assister par le médecin de son choix, à ses frais. En cas de contestation, un médecin-arbitre est désigné d'un commun accord par le médecin-conseil et le médecin traitant. À défaut d'accord, le président du tribunal du ressort de sa résidence le désigne. Les honoraires du tiers expert sont à la charge de l'assureur, sauf si celui-ci confirme la décision de l'assureur. Paiements mensuels à terme échu jusqu'au 1 095e jour en CMO (ou fin du CLM/CLD), puis trimestriels.",
+  "points_cles": [
+   "Déclaration dans les 6 mois suivant la perception des prestations du régime obligatoire + liste des pièces",
+   "Sanction du retard non précisée par l'art. 11 § 1 : pas d'affirmation, renvoi gestion",
+   "Prescription 5 ans en incapacité",
+   "Contrôle médical obligatoire ; arbitrage par un tiers médecin, frais à la charge de l'assuré si la décision est confirmée",
+   "Versement mensuel puis trimestriel au-delà de la limite"
+  ],
+  "pieges": [
+   "Affirmer une déchéance totale pour retard",
+   "Confondre délai de déclaration (6 mois) et prescription (2 ou 5 ans)",
+   "Dire que l'avis de la Sécurité sociale s'impose à l'assureur"
+  ],
+  "sources": [
+   "Art. 32 § 1, p. 32-33",
+   "Art. 11 § 1 et § 2, p. 14",
+   "Art. 34, p. 34",
+   "Art. 35, p. 34-35",
+   "Art. 33, p. 34",
+   "Art. 23 § 1 (1.1), p. 25"
+  ]
+ },
+ {
+  "id": 36,
+  "theme": "Règlement Prévention – forfait inclus",
+  "question": "Un PH a le CPH et une complémentaire santé GPM. Combien de services de prévention peut-il utiliser par an ? Paie-t-il la cotisation prévention deux fois ? S'il résilie en juin, est-il remboursé ? Et le Programme M ?",
+  "reponse_attendue": "Le forfait prévention est inclus notamment dans CPH Prévoyance (A.CPH) et dans les contrats santé listés. Les bénéficiaires sont les membres participants à jour de leurs cotisations, y compris celle du règlement prévention. L'accès se fait par l'Espace adhérent. Il a un accès illimité aux vidéos, sans copie ni enregistrement autorisés. Il peut consommer un seul service par année civile parmi les autres services, quel que soit le nombre de contrats éligibles : les accès ne se cumulent pas. La cotisation prévention, fixée par le Conseil d'administration et indiquée sur l'appel de cotisation, est prélevée une fois par an. Elle n'est due qu'une fois par année civile s'il a plusieurs contrats éligibles. Elle n'est pas proratisable, même en cas d'adhésion ou de résiliation en cours d'année. En cas de résiliation en cours d'année, l'accès est fermé à la date d'effet, sans remboursement du prorata. Le Programme M (écoute et accompagnement des soignants en difficulté) est proposé gratuitement par le Fonds de dotation de la Villa M, accessible depuis l'espace prévention. Les thématiques (sport santé, TMS, nutrition, santé mentale, addictions, santé des enfants, dépistage des cancers) ne sont pas exhaustives et peuvent évoluer. Ce sont des recommandations, qui ne sont ni des dispositifs médicaux ni un substitut à un professionnel de santé.",
+  "points_cles": [
+   "Un seul service par année civile, non cumulable entre contrats ; vidéos illimitées",
+   "Cotisation due une fois par an, non proratisable",
+   "Résiliation : accès fermé, sans remboursement",
+   "Programme M gratuit via l'espace prévention",
+   "Ni dispositif médical ni substitut à un soignant"
+  ],
+  "pieges": [
+   "Dire qu'il a un service par contrat",
+   "Promettre un remboursement au prorata",
+   "Présenter la prévention comme une prestation de soins"
+  ],
+  "sources": [
+   "Règlement Prévention art. 1 à 3, p. 38-39",
+   "Règlement Prévention art. 4 à 6, p. 39",
+   "Règlement Prévention art. 8, p. 40"
+  ]
+ }
+]
