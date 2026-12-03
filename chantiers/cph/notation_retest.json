@@ -1,0 +1,82 @@
+[
+ {
+  "id": 1,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Adhésion à 61 ans refusée (moins de 60 ans à la demande, Art. 2 § 2 p. 3) ; la limite de 65 ans ne vaut que pour la souscription des options. Défaut du lot 1 corrigé : l'adjonction de la rente éducation à 62 ans n'est plus tranchée, l'ambiguïté de l'Art. 9 § 4 (p. 13, « mêmes conditions de limite d'âge ») est signalée avec renvoi à la gestion. Capital perte de profession exclu (moins de 60 ans, terme 62e anniversaire, Art. 2 § 2 et 4 § 5). Augmentation du capital décès : pas de limite d'âge, acceptation, règles de prise d'effet de l'Art. 4 § 4 sur le complément, anciennes bases en cas de refus : conforme. Aucune carence chiffrée annoncée (l'Art. 4 § 4 n'en fixe pas hors maternité). Omission sans incidence : l'avenant (Art. 9 § 4).",
+  "correction_fiche": null
+ },
+ {
+  "id": 3,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Pas de déclaration de santé ni de questionnaire ni d'examen (Art. 4 § 1 p. 5), carte universitaire (Art. 2 § 2), pas de déclaration de revenus (Art. 3 § 1 p. 4), base = % du certificat × émoluments de base de l'année d'étude primes comprises (indemnités de sujétion en 2e année), vacations non libérales en option dans la limite de 20 % (Art. 16 § 1 p. 18), brut pour décès/PTIA et net pour ITT/invalidité, plafond 6 PASS (p. 19), revalorisation selon la fonction publique (Art. 17 § 4 p. 20) : exacts. Défaut du lot 1 corrigé : la bascule interne → PH est déclarée non décrite (base, revenus, sélection médicale) avec renvoi à la gestion ; seule la LRAR (Art. 3 § 2) est affirmée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 4,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Base Art. 16 § 1 (p. 18) correctement décomposée : gardes et astreintes, vacations non libérales dans la limite de 20 %, traitement universitaire du bi-appartenant sauf mention contraire, CET exclu. Défaut du lot 1 corrigé : l'activité libérale est désormais exclue (non listée, vacations libérales expressément écartées). Contrôle MONTANTS : 96 000 € = 80 000 € (donné par l'énoncé) × 1,20, majoration forfaitaire de 20 % citée de l'Art. 3 § 1 (p. 4), méthode conforme ; le calcul est présenté comme illustration sous condition que les 80 000 € ne contiennent que des revenus retenus, ce qui est exact puisque le brut à reconstituer est celui des revenus « définis à l'article 16 ». Aucune valeur de PASS donnée, conversion brut/net des IJ non inventée. Défaut de déclaration (Art. 3 § 1, Art. 16 p. 19) exact.",
+  "correction_fiche": null
+ },
+ {
+  "id": 5,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Contrôle MONTANTS : 160 € = 72 000 € (énoncé) × 80 % (énoncé) × 1/360e (Art. 23 § 1 1.4, p. 26) ; méthode du texte (base annuelle nette cotisée, 1/360e), présenté comme montant garanti avant principe indemnitaire. Défauts du lot 1 corrigés : mois de 30 jours et plafonnement 6 PASS / dernier revenu déclaré (Art. 16 p. 19) cités. Franchise, condition d'IJ du régime obligatoire ou statutaire (1.2 p. 25), principe indemnitaire (Art. 26 p. 29) sans chiffrage de la réduction, attestation de maintien de traitement (Art. 32 § 1 p. 33) : exacts. La remarque sur la cotisation (Art. 13 § 5) est exacte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 6,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Défaut du lot 1 corrigé : aucun nombre de jours indemnisés n'est plus chiffré ; seul le jour d'ouverture est donné et le décompte (mois de 30 jours, Art. 23 § 1 1.4) est renvoyé à la gestion. (a) au-delà de 30 jours continus, (b) dès le 3e jour jusqu'à la fin de l'arrêt (franchises 7/14/30), (c) dès le 11e jour d'un arrêt ayant débuté par l'ambulatoire, ski = accident dès le 1er jour, ski non exclu, réserve 13° : conformes à l'Art. 23 § 1 1.3.1 (p. 25-26) et 15 § 1 C (p. 17). La réserve sur l'hospitalisation survenue en cours d'arrêt est présentée comme un silence du texte, non comme une condition : acceptable et conforme à la fiche 8.",
+  "correction_fiche": null
+ },
+ {
+  "id": 7,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "justification": "Défaut du lot 1 corrigé : la franchise discontinue (Art. 23 § 1 1.3.1 p. 26) est appliquée sans chiffrer le jour d'atteinte ni les jours indemnisés ; rechute dans les douze mois suivant la dernière période indemnisée sans franchise : exact ; délai de déclaration de 6 mois (Art. 32 § 1 p. 32) exact. Mais sur l'exclusion rachidienne, la réponse refuse de conclure (« je ne peux pas confirmer la prise en charge »), alors que l'Art. 15 § 1 E (p. 17) n'exclut que la souffrance « qu'aucune cause physique (lésion, microlésion, usure...) constatable médicalement par tout moyen (radio, IRM, scanner,...) ni aucune pathologie, ne peut expliquer » : une lombosciatique sur hernie discale (lésion objectivée par imagerie) a un support organique et n'entre pas dans l'exclusion (point clé de la référence). L'élément utile manque. Cause : la fiche 5 (Points ambigus) impose de ne jamais dire qu'un arrêt pour le dos est couvert ou non sans avis de la gestion, sans distinguer le cas d'une lésion objectivée.",
+  "correction_fiche": {
+   "fiche": "CPH 5 Exclusions, territorialité, bases de garantie, revalorisation",
+   "action": "Modifier l'item « Points ambigus » Exclusion E (rachis / fatigue chronique) : séparer le rachis. Remplacer par : « Exclusion E rachis : seule est exclue la souffrance rachidienne qu'aucune cause physique constatable (lésion, microlésion, usure) ni aucune pathologie n'explique. Quand une lésion est objectivée par imagerie (ex. hernie discale vue à l'IRM ou au scanner), l'atteinte a un support organique et n'entre pas dans cette exclusion : le dire, en demandant de joindre l'imagerie. Rester prudent seulement quand aucune lésion n'est documentée (lombalgie « commune »), et pour les syndromes de fatigue chronique. »",
+   "citations": [
+    {
+     "page": 17,
+     "article": "Art. 15 § 1 E",
+     "texte": "de toutes atteintes rachidiennes, souffrances cervicales, ou lombaires sans support organique : souffrance rachidienne qu’aucune cause physique (lésion, microlésion, usure...) constatable médicalement par tout moyen (radio, IRM, scanner,...) ni aucune pathologie, ne peut expliquer."
+    }
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Défaut du lot 1 corrigé : numéros 8°, 9°, 11° cités sans doute. Alpinisme au-delà de 3 000 m et plongée au-delà de 40 m exclus, parapente exclu sauf baptême/initiation encadré avec facture ou certificat (Art. 15 § 1 C p. 17), rachat 8° à 12° des activités non professionnelles sur demande circonstanciée et signée, surcotisation non chiffrée, acceptation, mention au certificat (D, p. 17), pas de rachat pour l'option accident de la circulation : conformes. Le base jump / wingsuit (14°, non rachetable) n'est pas cité mais n'est pas dans la question.",
+  "correction_fiche": null
+ },
+ {
+  "id": 29,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Défaut du lot 2 corrigé : demi-traitement = cotisation due (Art. 13 § 5 p. 16, « aucune rémunération »), exonération seulement sans traitement et pour le seul socle ; options non exonérées (la prudence « a priori » ne change pas la conclusion). Maintien de l'Art. 27 (p. 30) : liste complète, dès le 1er jour, sous réserve du paiement des cotisations, poursuite en cas de résiliation (omission du lot 2 corrigée). Base du capital décès : dernière base cotisée à la date du dernier arrêt, revalorisée selon l'Art. 17 § 1 (p. 19) : exact. Remarque mineure : la phrase « la notice ne précise pas la base retenue pendant le maintien pour la rente éducation et le capital perte de profession » est superflue (les deux sont des montants forfaitaires du certificat, Art. 16 p. 19), mais n'est pas fausse au regard de l'Art. 27 et ne touche pas la question posée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 33,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Défaut du lot 2 corrigé : pour la maladie sans hospitalisation en inter-contrat, la réponse n'annonce plus ni franchise ni droit (Art. 8 § 5.1 p. 12 ne détaille que l'hospitalisation continue, l'ambulatoire et l'accident) et renvoie à la gestion. (a) disponibilité sur demande : suspension, reprise à la réintégration, maintien décès sur demande (Art. 8 § 4 p. 11) ; silences signalés (coût du maintien, disponibilité d'office). (b) suspension 3 ans max puis résiliation sans poste : exact. (c) fenêtre de 30 jours, conditions IJ SS branche maladie, hors grossesse et mi-temps thérapeutique (Art. 8 § 5 et 5.1 p. 11) : exacts. Aucune carence ni franchise non écrite chiffrée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 34,
+  "note": "JUSTE",
+  "cause": null,
+  "justification": "Défaut du lot 2 corrigé : cessation des garanties en cas de cessation d'activité pour une cause autre qu'un sinistre (Art. 4 § 5 p. 7) et suspension en détachement/disponibilité (Art. 8 § 4 p. 11) présentées comme hypothèses, sans affirmer ni maintien ni résiliation. Information un mois avant (Art. 3 § 2 p. 4), interdiction de souscrire pour un résident en Nouvelle-Calédonie (Art. 2 § 2 p. 3), Art. 15 bis (affiliation à un régime français, domicile fiscal en France, constatation médicale sur le sol français), contrôles en France et frais (Art. 34 § 1 p. 34), compte en France (Art. 32 § 1 p. 33) : exacts. La question du statut de la Nouvelle-Calédonie au regard de l'Art. 15 bis est un vrai silence du texte, correctement signalé.",
+  "correction_fiche": null
+ }
+]
