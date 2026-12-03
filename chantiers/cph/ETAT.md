@@ -42,3 +42,4 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 - C corrigé (fiches 6-8, 159 citations, 3/3). Alignement demandé à B : fiche 3 « maladie sans hospitalisation » en point ambigu comme fiche 8.
 - A corrigé (fiches 1-2, 100 citations, 2/2).
 - B corrigé (fiches 3-5, 172). Étape 4 faite. Tests lancés sur cph/test_fiches (copie figée).
+- réponses 1 et 2 écrites ; notation 1 et 2 en cours.
