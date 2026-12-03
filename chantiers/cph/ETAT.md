@@ -34,3 +34,5 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 - C terminé : spec_C 3/3 (143 citations). Relecture : coupures […] entre puces fiches 6-7, renvoi art. 29 § 3 inexistant.
 - B terminé : spec_B 3/3 (163). Étape 1-2 OK (w_all).
 - Étape 3 lancée : relecteurs 1 (fiches 1-4), 2 (5-8), 3 (9-11). Ensuite corrections : A 1-2, B 3-5, C 6-8, D 9-11.
+- tests.json prêt (36 questions, 13 muettes/ambiguës). Note : plusieurs articles renvoient à un « délai d'attente » de l'art. 4 § 4 sans durée maladie, à vérifier par relecture 1. Tests lancés APRÈS corrections.
+- relecture_2 : 2 bloquants (fiche 8 CDD inter-contrat) + 14 mineurs → C (6-8), B (5 + alignement fiche 3). relecture_3 : 3 bloquants (âge capital PP, exemple T/66, délai 2 ans décès) + 14 mineurs → D. Attente relecture_1.
