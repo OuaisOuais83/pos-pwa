@@ -44,3 +44,7 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 - B corrigé (fiches 3-5, 172). Étape 4 faite. Tests lancés sur cph/test_fiches (copie figée).
 - réponses 1 et 2 écrites ; notation 1 et 2 en cours.
 - notation_1 : 11 JUSTE, 4 INCOMPLETE, 3 FAUSSE ; 6 défauts de fiche (1, 2, 3, 5, 8) → A, B, C. Retest Q1, Q3, Q4, Q6, Q7, Q15 après corrections.
+- C (fiche 8) et A (fiches 1-2) corrigés après lot 1.
+- B (fiches 3, 5) corrigé après lot 1 (option 60-65 ans ambiguë, base art. 16 § 1, numérotation 8/-14/).
+- Notation lot 2 (Q19-36) : 15 JUSTE, 2 INCOMPLETE (Q29, Q34), 1 FAUSSE (Q33). Q23 et Q26 JUSTE.
+- Corrections lot 2 envoyées : B fiche 4 (demi-traitement = pas d'exonération) + fiche 3 (pas de franchise chiffrée inter-contrat), C fiche 8 (idem), A fiche 1 (Art. 4 § 5 et 8 § 4).
