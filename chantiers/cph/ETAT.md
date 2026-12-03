@@ -1,0 +1,31 @@
+# Chantier Contrat Praticien Hospitalier (A.CPH26.1) — état
+
+Même méthode que Sérénité revenus (voir ../sr/ETAT.md). PDF dans le coffre : « CRM GPM/Métier/Produits GPM/Documents/CG Contrat Praticien Hospitalier 2026 (A.CPH26.1).pdf », texte intégral dans « Textes intégraux ».
+Périmètre : notice p. 1-37 + règlement Prévention p. 38-41. Hors périmètre : PJ vie privée p. 42-69.
+Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
+
+## Étapes
+- [x] 0. PDF + texte intégral dans le coffre, outillage
+- [ ] 1. Rédaction 11 fiches (A 1-2, B 3-5, C 6-8, D 9-11) + banque de tests (tests.json, 36 questions)
+- [ ] 2. check.sh w_all 11/11 sans avertissement
+- [ ] 3. Relecture de sens indépendante (3 relecteurs)
+- [ ] 4. Corrections
+- [ ] 5. Tests d'usage aveugles + notation
+- [ ] 6. Corrections + retest
+- [ ] 7. Import coffre + verifier prod + Validé + index + synthèse (si besoin)
+- [ ] 8. Rapport
+
+## Découpage
+1 Objet, garanties, définitions, conditions d'adhésion (Art. 1-2, p. 2-4)
+2 Obligations déclaratives, date d'effet, renonciation, carences, terme des garanties (Art. 3-4, p. 4-9)
+3 Refus, réserves, information, durée, dénonciation, résiliation, modification, fausse déclaration, forclusion, prescription, subrogation (Art. 5-12, p. 9-15)
+4 Cotisations, exonération, non-paiement (Art. 13-14, p. 15-16)
+5 Exclusions, territorialité, bases de garantie, revalorisation (Art. 15-17, p. 16-20)
+6 Capital décès, PTIA, versement, rente orphelin double effet (Art. 18-20, 30-31, p. 20-23, 32)
+7 Rente en cas de décès, rente éducation (Art. 21-22, 29, p. 23-25, 31)
+8 Incapacité temporaire totale, indemnités journalières, mi-temps thérapeutique, maternité (Art. 23, p. 25-27)
+9 Invalidité, capital perte de profession ou de reconversion, principe indemnitaire, maintien des garanties (Art. 24-27, p. 27-30)
+10 Déclaration de sinistre, pièces, service des prestations, contrôle médical, litiges, excédents (Art. 28, 32-36, p. 30-35)
+11 Règlement Prévention (p. 38-41)
+
+## Journal
