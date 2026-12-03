@@ -43,3 +43,4 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 - A corrigé (fiches 1-2, 100 citations, 2/2).
 - B corrigé (fiches 3-5, 172). Étape 4 faite. Tests lancés sur cph/test_fiches (copie figée).
 - réponses 1 et 2 écrites ; notation 1 et 2 en cours.
+- notation_1 : 11 JUSTE, 4 INCOMPLETE, 3 FAUSSE ; 6 défauts de fiche (1, 2, 3, 5, 8) → A, B, C. Retest Q1, Q3, Q4, Q6, Q7, Q15 après corrections.

@@ -1,0 +1,223 @@
+[
+ {
+  "id": 1,
+  "note": "FAUSSE",
+  "cause": "a",
+  "explication": "Adhésion à 61 ans refusée à juste titre et augmentation de niveau correctement traitée. Mais pour l'adjonction de la rente éducation à 62 ans, la réponse tranche (« Son âge le permet donc ») alors que l'Art. 9 § 4 renvoie aux « mêmes conditions de limite d'âge […] qu'une adhésion nouvelle », ce qui peut viser aussi la limite générale de moins de 60 ans de l'Art. 2 § 2 : ambiguïté que la notice ne tranche pas (piège listé). Les fiches 1 et 3 citent les deux textes sans signaler cette ambiguïté.",
+  "correction_fiche": {
+   "fiche": "CPH 1 Objet, garanties, définitions, adhésion (et même ajout dans CPH 3, section Points ambigus)",
+   "action": "Ajouter dans « Points ambigus » : Adjonction d'une option en cours de contrat (rente éducation, rente en cas de décès, entre 60 et 65 ans) : l'Art. 9 § 4 renvoie aux « mêmes conditions de limite d'âge » qu'une adhésion nouvelle ; la notice ne dit pas si cela vise seulement la limite propre à l'option (moins de 65 ans) ou aussi la condition générale de l'assuré (moins de 60 ans lors de la demande d'adhésion). Ne pas affirmer que l'adjonction est possible ou impossible : faire confirmer par la gestion GPM.",
+   "citations": [
+    {
+     "page": 13,
+     "article": "Art. 9 § 4",
+     "texte": "La demande d’adjonction de garantie est soumise aux mêmes conditions de limite d’âge, et d’acceptation qu’une adhésion nouvelle."
+    },
+    {
+     "page": 3,
+     "article": "Art. 2 § 2",
+     "texte": "La personne physique sur la tête de laquelle repose la garantie doit être obligatoirement âgée de moins de 60 ans lors de la demande d’adhésion"
+    },
+    {
+     "page": 3,
+     "article": "Art. 2 § 2",
+     "texte": "Pour la souscription des options, l’adhérent doit être âgé : De moins de 65 ans - Rente en cas de décès - Rente éducation"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Indissociabilité du socle correctement citée (Art. 1, p. 2) ; PJ Vie privée indissociable avec contenu renvoyé à l'annexe, sans invention. La liste des options n'était pas demandée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 3,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Formalités (pas de questionnaire, pas d'examen, pas de déclaration de revenus, carte universitaire) et base de l'Art. 16 § 1 exactes. Pour le passage au statut de PH, la réponse déduit la nouvelle base et la déclaration des revenus sans signaler que la notice ne décrit pas les modalités de la bascule (date de prise en compte, éventuelle nouvelle déclaration de santé, cotisation) : il manque le renvoi à la gestion. Aucune fiche ne mentionne ce silence.",
+  "correction_fiche": {
+   "fiche": "CPH 2 Date d'effet, renonciation, terme des garanties",
+   "action": "Ajouter dans « Ce que les CG ne disent pas » : Passage d'interne ou docteur junior à praticien hospitalier : la notice impose seulement de déclarer le changement de statut par LRAR ; elle ne dit pas à quelle date la base « revenus » de l'Art. 16 remplace la base « émoluments de l'année d'étude », ni si une déclaration de santé, une nouvelle acceptation ou un avenant sont exigés. Renvoyer à la gestion GPM.",
+   "citations": [
+    {
+     "page": 4,
+     "article": "Art. 3 § 2",
+     "texte": "Le membre participant a l’obligation de déclarer, par lettre recommandée avec accusé de réception à l’organisme assureur, tout changement de statut, toute modification dans les conditions d’exercice de la fonction"
+    }
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Éléments de base, CET exclu, vacations à 20 %, bi-appartenant, 80 000 × 1,20 = 96 000 € (calcul strictement prévu par l'Art. 3 § 1), défaut de déclaration : exacts. En revanche la réponse laisse en doute l'activité libérale (« à faire confirmer ») alors que l'Art. 16 § 1 définit la base de façon limitative (émoluments, rémunérations et indemnités liés à la fonction hospitalière + vacations hors libéral + traitement universitaire) : les revenus libéraux n'y entrent pas. La fiche 5 reprend la définition sans dire qu'elle est limitative.",
+  "correction_fiche": {
+   "fiche": "CPH 5 Exclusions, territorialité, bases de garantie, revalorisation",
+   "action": "Compléter l'item « Statut hospitalier : la base de garantie = … » par : La base ne comprend que les éléments énumérés ; les honoraires d'activité libérale (y compris l'activité libérale exercée à l'hôpital) n'en font pas partie, et même les vacations effectuées à titre libéral en sont expressément exclues.",
+   "citations": [
+    {
+     "page": 18,
+     "article": "Art. 16 § 1",
+     "texte": "La base de garantie est le revenu constitué du traitement correspondant au montant des émoluments, des rémunérations et des indemnités liés à la fonction hospitalière (dont les gardes et astreintes) tels que définis aux articles R.6152-23 et D.6152-23-1 du Code de la Santé publique ainsi que les vacations (hors vacation effectuées à titre libéral) dans la limite de 20% de la base de garantie totale"
+    }
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "note": "INCOMPLETE",
+  "cause": "b",
+  "explication": "160 €/jour découle strictement du texte (taux × 1/360e de la base nette cotisée, Art. 23 § 1 1.4) ; principe indemnitaire et maintien de traitement bien traités sans chiffrer la réduction. Manquent la règle « tous les mois sont considérés comme étant de trente jours » et le plafonnement de la base à 6 PASS / dernier revenu déclaré (Art. 16, p. 19), pourtant présents dans les fiches 8 et 5.",
+  "correction_fiche": null
+ },
+ {
+  "id": 6,
+  "note": "FAUSSE",
+  "cause": "a",
+  "explication": "Règles de franchise exactes (maladie > 30 jours continus, hospitalisation > 2 jours : dès le 3e jour, ambulatoire franchise 30 : dès le 11e jour, accident : dès le 1er jour, ski non exclu). Mais la réponse chiffre « 15 jours », « 18 jours », « 15 jours » indemnisés en assimilant jours calendaires et jours comptés, alors que l'Art. 23 § 1 1.4 impose que « tous les mois sont considérés comme étant de trente jours pour le calcul de la franchise et du nombre de jours indemnisés » : sans les dates de l'arrêt (mois de 31 jours, février), le nombre de jours indemnisés ne découle pas strictement du texte. La référence, elle, ne chiffre pas. En outre, pour (b) la réponse ajoute une condition non écrite (« si l'hospitalisation ouvre l'arrêt »), qui ne vaut que pour l'ambulatoire. La fiche 8 cite la règle des 30 jours sans avertir qu'elle interdit de convertir une durée calendaire en nombre de jours indemnisés.",
+  "correction_fiche": {
+   "fiche": "CPH 8 Incapacité temporaire totale, indemnités journalières",
+   "action": "Ajouter dans « Points ambigus » : Décompte des jours : les mois comptent pour 30 jours pour la franchise et pour le nombre de jours indemnisés. Une durée d'arrêt exprimée en jours calendaires (« 45 jours ») ne donne donc pas directement le nombre de jours indemnisés : ne pas annoncer de nombre de jours (ni de montant total) sans les dates exactes de l'arrêt ; indiquer seulement à partir de quel jour d'arrêt l'IJ est due et renvoyer le décompte à la gestion GPM. Préciser aussi que la condition « ayant débuté par une hospitalisation » ne figure que pour l'hospitalisation ambulatoire.",
+   "citations": [
+    {
+     "page": 26,
+     "article": "Art. 23 § 1 1.4",
+     "texte": "Tous les mois sont considérés comme étant de trente jours pour le calcul de la franchise et du nombre de jours indemnisés."
+    },
+    {
+     "page": 25,
+     "article": "Art. 23 § 1 1.3.1",
+     "texte": "En cas d’hospitalisation continue supérieure à deux jours (et une nuit) : Franchise 7, 14 et 30 jours : dès le 3e jour d’arrêt de travail et jusqu’à la fin de l’arrêt de travail ;"
+    }
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "note": "FAUSSE",
+  "cause": "a",
+  "explication": "Franchise discontinue (totalisation 10 + 12 = 22 jours > 14) et rechute sans franchise dans les douze mois suivant la dernière période indemnisée : exacts, ambiguïté « peut être » signalée. Mais la réponse chiffre « les jours 5 à 12 de juillet seraient indemnisés, soit 8 jours » : ce décompte ne découle pas strictement du texte, car le nombre de jours comptés dépend des dates (mois de 30 jours, Art. 23 § 1 1.4 : un arrêt incluant un 31 mars ou un 31 juillet change le compte) et des modalités de la totalisation, que la notice ne détaille pas. Le reste (hernie : prudence médicale) est acceptable. Même lacune de fiche qu'en Q6, aggravée pour la franchise discontinue.",
+  "correction_fiche": {
+   "fiche": "CPH 8 Incapacité temporaire totale, indemnités journalières",
+   "action": "Ajouter dans « Points ambigus », item franchise discontinue : Le texte dit seulement que les périodes d'arrêt sont « totalisé[es] pour le calcul de sa durée » ; avec la règle des mois de 30 jours, ne pas calculer le jour exact où la franchise est atteinte ni le nombre de jours indemnisés sans les dates des arrêts : dire que la totalisation peut permettre d'atteindre la franchise et renvoyer le décompte à la gestion GPM.",
+   "citations": [
+    {
+     "page": 26,
+     "article": "Art. 23 § 1 1.3.1",
+     "texte": "la franchise peut être discontinue : l’ensemble des périodes d’arrêt de travail susvisées est alors totalisé pour le calcul de sa durée."
+    },
+    {
+     "page": 26,
+     "article": "Art. 23 § 1 1.4",
+     "texte": "Tous les mois sont considérés comme étant de trente jours pour le calcul de la franchise et du nombre de jours indemnisés."
+    }
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Terme normal (âge L.351-8 1° non chiffré), prolongation jusqu'au 70e anniversaire sur demande avant le terme, cumul emploi-retraite jusqu'au 72e sauf Invalidité* et sans discontinuité, limite de 365 jours d'IJ, 1 095e jour en CMO : conformes à l'Art. 4 § 5 et à l'Art. 23 § 1 1.5.",
+  "correction_fiche": null
+ },
+ {
+  "id": 9,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Prise en charge des émoluments non maintenus et des gardes sur le net cotisé, limite 365 jours et niveau du certificat ; refus de chiffrer le montant journalier et de se prononcer sur une franchise ; justificatifs (arrêté préfectoral, bulletin) : conformes à l'Art. 23 § 3 et à l'Art. 32 § 1.",
+  "correction_fiche": null
+ },
+ {
+  "id": 10,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Taux du certificat × base Art. 16 § 1 sous déduction des émoluments primes incluses (prime d'autonomie supervisée), 365 jours, justificatifs : conformes à l'Art. 23 § 3 et à l'Art. 32 § 1. Aucun chiffre inventé.",
+  "correction_fiche": null
+ },
+ {
+  "id": 11,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Condition d'un mois avant la conception présumée (Art. 4 § 4, p. 7) correctement appliquée aux deux hypothèses ; rappel du montant, point de départ, plafonds et fin (Art. 23 § 2). Les justificatifs détaillés de l'Art. 32 ne sont qu'en partie cités, sans incidence sur la conclusion.",
+  "correction_fiche": null
+ },
+ {
+  "id": 12,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Refus de calculer un montant journalier à partir des 18 000 € (mode de calcul non fixé), plafond 3 500 € pour jumeaux, adoption (début/fin du congé, plafonds, jugement) : conformes à l'Art. 23 § 2, à l'Art. 16 (p. 19) et à l'Art. 32 § 1.",
+  "correction_fiche": null
+ },
+ {
+  "id": 13,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Grossesse normale exclue sauf IJ maternité, complications traitées comme maladies sous délai d'attente et déduction de huit semaines, suspension puis relais de l'IJ maternité : conformes à l'Art. 15 § 1 E et à l'Art. 23 § 2.",
+  "correction_fiche": null
+ },
+ {
+  "id": 14,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Garanties dès la prise d'effet pour une maladie survenue ensuite (Art. 4 § 4, p. 6) ; aucune carence chiffrée annoncée, renvois à un « délai d'attente » signalés ; distinction avec franchise et antériorité : conforme.",
+  "correction_fiche": null
+ },
+ {
+  "id": 15,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Conclusions exactes (4 000 m et 45 m exclus, parapente exclu sauf baptême encadré avec facture ou certificat, rachat 8° à 12° sur demande circonstanciée et surcotisation, pas de rachat pour l'option accident de la circulation). Mais la réponse doute de l'appartenance de l'alpinisme, de la plongée et des sports aériens aux points 8° à 12° (« numérotation à vérifier sur la p. 17 »), ce qui fragilise la conclusion sur le baptême et le rachat. Cause : la fiche 5 cite ces exclusions sans leur numéro (8/, 9/, 11/).",
+  "correction_fiche": {
+   "fiche": "CPH 5 Exclusions, territorialité, bases de garantie, revalorisation",
+   "action": "Dans les items d'exclusions sportives de l'Art. 15 § 1 C, indiquer le numéro de chaque point : 8° alpinisme au-delà de 3 000 m, 9° plongée au-delà de 40 m, 10° spéléologie, 11° sports aériens (dont parapente), 12° sports avec engin à moteur et tous sports à titre professionnel, 14° base jumping et wingsuit (hors exception baptême et hors rachat).",
+   "citations": [
+    {
+     "page": 17,
+     "article": "Art. 15 § 1 C",
+     "texte": "8/ de la pratique de l’alpinisme en haute montagne au-delà de 3000 mètres d’altitude."
+    },
+    {
+     "page": 17,
+     "article": "Art. 15 § 1 C",
+     "texte": "9/ de la plongée subaquatique au-delà de 40 mètres ; 10/ de la pratique de la spéléologie ;"
+    },
+    {
+     "page": 17,
+     "article": "Art. 15 § 1 C",
+     "texte": "11/ de la pratique de sports aériens et notamment vols sur aile volante, ULM, delta-plane, vol à voile, parachutisme, parachutisme ascensionnel, parapente, saut à l’élastique, voltige aérienne ;"
+    },
+    {
+     "page": 17,
+     "article": "Art. 15 § 1 C",
+     "texte": "14/ de la pratique du base jumping (ou saut extrême en parachute) et du wingsuits (ou vol en combinaison ailée)."
+    }
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Exclusion rachis sans support organique (IRM normale) correctement présentée avec réserve d'appréciation médicale, antériorité délimitée par le médecin-conseil, Art. 10 (nullité si mauvaise foi, réduction proportionnelle après sinistre), cure exclue sauf prescription et suite ininterrompue d'un arrêt d'au moins 30 jours : conformes. La branche « bonne foi constatée avant sinistre » n'est pas citée mais ne s'applique pas ici (sinistre déjà survenu).",
+  "correction_fiche": null
+ },
+ {
+  "id": 17,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Vérification du chiffrage : chaque élément est cité. Capital = taux du certificat × base brute cotisée (Art. 18 § 1) = 300 % × 100 000 = 300 000 € ; majoration accident « égal à 100 % du capital garanti visé au § 1 » (Art. 18 § 2) = 300 000 € ; option circulation « égal au capital défini au § 1 » (Art. 18 § 3) = 300 000 € ; le cumul des deux majorations est confirmé par l'Art. 19 § 1 (« y compris les majorations de garantie “accident” et le cas échéant “accident de la circulation” ») ; décès à 3 mois, dans le délai d'un an. Total 900 000 € conforme à la référence, sous réserve signalée du plafond 6 PASS. Alcool : l'Art. 15 § 1 B exclut « le décès » lui-même (pas seulement les majorations) en cas d'accident de la circulation résultant de l'ivresse ; la réponse le dit et conclut qu'aucune prestation n'est due (Art. 15 § 2). Conforme.",
+  "correction_fiche": null
+ },
+ {
+  "id": 18,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Décès consécutif à un traitement chirurgical non accidentel (pas de majoration), suicide la première année exclu (8 mois), homicide exclu seulement à l'égard du bénéficiaire condamné : conformes à l'Art. 18 § 2 et à l'Art. 15 § 1 A. Réattribution de la part renvoyée à la gestion sans invention.",
+  "correction_fiche": null
+ }
+]
