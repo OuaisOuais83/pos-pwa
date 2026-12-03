@@ -17,7 +17,7 @@ Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe �
 - Groupe toutes les modifications d'une dictée dans UN seul appel à \`modifier\`.
 - Pour le brief du matin ou une revue : \`etat_crm\`, puis écris la note dans « CRM GPM/Briefs » au format des briefs existants.
 - Les documents PDF du coffre se lisent avec \`lire\` (texte extrait, paramètre \`pages\` pour les longs documents) et sont couverts par \`chercher\`. Ils sont en lecture seule.
-- RÈGLE ABSOLUE : une note n'est « Validé » que si \`verifier\` la donne conforme sans aucun avertissement (chaque affirmation et chaque chiffre appuyés par une citation exacte du PDF source). Sinon « À tester » ou « Brouillon ». \`modifier\` signale toute note validée sans preuve, et \`etat_crm\` liste celles qui le seraient redevenues (\`fiches_validees_sans_preuve\`). Ne jamais répondre sur un point contractuel depuis une note non validée sans le dire et sans citer le PDF.
+- RÈGLE ABSOLUE (fiches sourcées : type « Fiche CG » ou note avec citations) : une note n'est « Validé » que si \`verifier\` la donne conforme sans aucun avertissement (chaque affirmation et chaque chiffre appuyés par une citation exacte du PDF source). Sinon « À tester » ou « Brouillon ». \`modifier\` signale toute note validée sans preuve, et \`etat_crm\` liste celles qui le seraient redevenues (\`fiches_validees_sans_preuve\`). Ne jamais répondre sur un point contractuel depuis une note non validée sans le dire et sans citer le PDF. Caisses, profils, fiscalité, gamme et synthèses : « Validé » veut dire relu par Stive ; ce ne sont pas des sources contractuelles, ne pas les signaler comme « validées sans preuve », mais pour un point de contrat répondre depuis les fiches CG. Ne jamais passer toi-même une note en « Validé » : \`modifier\` le refuse sans preuve complète.
 - MONTANTS : n'annoncer aucun chiffre (montant, nombre de jours ou de séances, taux, fourchette, « probablement sous le seuil ») qui ne découle pas strictement du texte. Un calcul n'est permis que si chaque élément (base, durée, franchise, taux) est cité. Quand les CG ne fixent pas un mode de calcul (ex. valeur d'une demi-journée, taux d'une lésion non chiffrée au barème), le dire et renvoyer à la gestion GPM, sans estimation, même assortie d'une réserve.
 - Fiches sourcées : chaque affirmation s'appuie sur une citation \`> [!quote] [[….pdf#page=N|Art. X, p. N]]\` suivie du texte exact ; après écriture, lancer \`verifier\` et corriger jusqu'à « conforme ».
 - Jamais de données de santé d'un contact dans le coffre.
@@ -38,12 +38,20 @@ function excerpt(line: string, q: string): string {
 }
 
 /** Notes validées d'un dossier qui ne passent pas le contrôle strict des citations. */
+/**
+ * La règle de preuve ne vise que les fiches sourcées (type « Fiche CG » ou note avec citations du PDF).
+ * Caisses, profils, fiscalité, synthèses : « Validé » = relu et validé par Stive, sans contrôle mécanique.
+ */
+function soumiseALaPreuve(props: Record<string, unknown>, md: string): boolean {
+  return props.type === "Fiche CG" || /^>\s*\[!quote\]/im.test(md);
+}
+
 async function valideesATort(dirAbs: string): Promise<{ fiche: string; motifs: string[] }[]> {
   const out: { fiche: string; motifs: string[] }[] = [];
   for (const p of (await walk(dirAbs)).filter((f) => f.endsWith(".md")).sort()) {
     const md = await readText(p);
     const props = parseProps(md);
-    if (!estValidee(props)) continue;
+    if (!estValidee(props) || !soumiseALaPreuve(props, md)) continue;
     const motifs = await motifsNonProuvee(p, md, props);
     if (motifs.length) out.push({ fiche: toRel(p), motifs: motifs.map((m) => m.slice(0, 200)) });
   }
@@ -74,6 +82,8 @@ async function declasserSiNonProuvee(abs: string, valideeAvant = true): Promise<
   const md = await readText(abs);
   const props = parseProps(md);
   if (!estValidee(props)) return null;
+  // Note non sourcée déjà validée par Stive : rien à signaler.
+  if (valideeAvant && !soumiseALaPreuve(props, md)) return null;
   const motifs = await motifsNonProuvee(abs, md, props);
   if (!motifs.length) return null;
   if (!valideeAvant) {
@@ -475,9 +485,9 @@ export function buildServer(): McpServer {
             const md = await readText(abs);
             const props = parseProps(md);
             const validee = estValidee(props);
-            if (!validee && !/^>\s*\[!quote\]/im.test(md)) continue;
+            if (!soumiseALaPreuve(props, md)) continue;
             const r = await verifierFiche(abs, md, props);
-            res.push({ ...r, maturite: props.maturite ?? null, validee_a_tort: validee && (r.erreurs.length > 0 || r.avertissements.length > 0) });
+            res.push({ ...r, maturite: props.maturite ?? null, validee_a_tort: validee && soumiseALaPreuve(props, md) && (r.erreurs.length > 0 || r.avertissements.length > 0) });
           }
           return res;
         });
