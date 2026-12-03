@@ -38,3 +38,7 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 - relecture_2 : 2 bloquants (fiche 8 CDD inter-contrat) + 14 mineurs → C (6-8), B (5 + alignement fiche 3). relecture_3 : 3 bloquants (âge capital PP, exemple T/66, délai 2 ans décès) + 14 mineurs → D. Attente relecture_1.
 - B corrigé fiche 5 + fiche 3 CDD (3/3). À vérifier : cohérence fiche 3 / fiche 8 sur CDD inter-contrat (IJ au-delà du 31e jour).
 - relecture_1 : 2 bloquants (Évin fiche 3, exclusion à l'expiration des 40 j fiche 4) + 27 mineurs ; renvois « délai d'attente art. 4 § 4 » sans durée → A (1-2), B (3-4). Étape 3 faite, corrections en cours (A, B, C, D).
+- D corrigé (fiches 9-11, 102 citations, 3/3).
+- C corrigé (fiches 6-8, 159 citations, 3/3). Alignement demandé à B : fiche 3 « maladie sans hospitalisation » en point ambigu comme fiche 8.
+- A corrigé (fiches 1-2, 100 citations, 2/2).
+- B corrigé (fiches 3-5, 172). Étape 4 faite. Tests lancés sur cph/test_fiches (copie figée).
