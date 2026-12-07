@@ -1,0 +1,82 @@
+[
+ {
+  "id": 1,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Défauts précédents corrigés : la phrase des 7 500 € n'est plus présentée comme condition certaine et la réserve « sauf stipulation contraire au certificat » est donnée pour les 800 000 €. Exact : moins de 67 ans à l'adhésion, dérogation à 75 ans « peut être portée » pour la seule garantie décès (non automatique), ITT/IPT impossibles, formule Décès-PTIA seule possible (tableau Art. 1 p. 2 : « Oui » / option IPP « Non »), décès jusqu'au 80e anniversaire, PTIA avant la pension de vieillesse et au plus tard avant le 70e anniversaire (Art. 2 § 2 p. 3, Art. 7 § 1 p. 8, Art. 18 p. 15, Art. 19 p. 16). Défaut : l'assistant écrit que « pour quelqu'un qui cumule retraite et activité, la notice ne dit pas si la PTIA reste couverte après la liquidation de la pension ». Le texte tranche : la PTIA doit être « médicalement constatée […] avant la date d'entrée en jouissance de la pension vieillesse » (Art. 18 p. 15, Art. 19 p. 16) et la garantie expire à cette date (Art. 7 § 1 p. 8) ; si le dentiste perçoit déjà sa pension (cas fréquent à 69 ans en exercice), aucune PTIA ne peut être prise en charge, seul le décès reste couvert. L'information utile (PTIA sans portée en cas de cumul emploi-retraite) est remplacée par un faux doute, repris de la fiche 6 (« Points ambigus »).",
+  "correction_fiche": {
+   "fiche": "Couverture de prêt 6 Décès, PTIA, assurance sur deux têtes",
+   "retrait": "Section « Points ambigus » : supprimer « - Pour un assuré qui cumule retraite et activité, le texte ne dit pas si la PTIA reste couverte après la liquidation de la pension. »",
+   "ajout": "Section « Ce que disent les CG », item sourcé : « PTIA : elle doit être médicalement constatée avant l'entrée en jouissance de la pension de vieillesse du régime obligatoire (et au plus tard avant le 70e anniversaire). Un assuré qui perçoit déjà sa pension (cumul emploi-retraite) ne peut donc pas être indemnisé en PTIA : seul le décès reste couvert, jusqu'au 80e anniversaire. »",
+   "citation": "Art. 19, p. 16 : « être médicalement constatée sur le sol français avant la date d’entrée en jouissance de la pension vieillesse du régime obligatoire dont dépend le membre participant, et au plus tard avant le 70ème anniversaire de l’assuré. » ; Art. 18, p. 15 : « En cas de décès survenant avant le 80ème anniversaire de l’assuré ou de perte totale et irréversible d’autonomie médicalement constatée avant la date d’entrée en jouissance de la pension vieillesse du régime obligatoire de l’adhérent, et au plus tard avant le 70ème anniversaire de l’assuré » ; Art. 7 § 1, p. 8 : « à la date d’entrée en jouissance de la pension de vieillesse du régime obligatoire dont dépend l’assuré, et au plus tard au 70ème anniversaire de l’assuré pour les garanties incapacité temporaire de travail, incapacité permanente de travail et perte totale et irréversible d’autonomie. »"
+  }
+ },
+ {
+  "id": 4,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : le plafond de 800 000 € est apprécié par assuré, tous prêts additionnés, 850 000 € le dépassent sauf stipulation contraire ; seule la base (capital emprunté ou assuré) est laissée ouverte, à juste titre (Art. 1 p. 2, Art. 4 § 1 p. 4). Crédit auto (conso exclu), différé de 18 mois (> 1 an, sauf stipulation contraire), prêt en CHF auprès d'une banque genevoise (exclu), adhésion distincte par prêt : exacts. Chiffres du tableau d'incapacité (5 ans : 410 000 € ; 6 ans : 485 000 €) strictement tirés de l'Art. 1 p. 2 (vérifiés sur l'image). Nuance sans effet : le plafond des prêts de 10 ans au plus vaut pour tout prêt, pas seulement le prêt pro. Phrase des 7 500 € correctement signalée comme incertaine.",
+  "correction_fiche": null
+ },
+ {
+  "id": 6,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : l'assistant dit désormais que la notice n'impose pas de fournir les coordonnées du tiers. Calcul vérifié : 2 400 / 30 × 50 % = 40 €/j (Art. 21 § 2 p. 17), 75 − 30 = 45 jours (franchise, Art. 26 p. 20), 45 × 40 = 1 800 €, à la banque (Art. 21 § 1 p. 16, Art. 33 p. 24 : pour chaque échéance, dans les dix jours des pièces). Déclaration dans les 30 jours et effet du retard (Art. 31 p. 22) exacts ; accident de vélo non exclu (Art. 16 § 2 A/ p. 14) ; subrogation de l'Art. 10 p. 12 exactement délimitée. Les pièces de l'Art. 31 ne sont pas listées, mais la question ne les demande pas.",
+  "correction_fiche": null
+ },
+ {
+  "id": 7,
+  "note": "FAUSSE",
+  "cause": "a",
+  "explication": "Défaut précédent corrigé : c) médecin à franchise de 30 jours : 60 jours, 0 €. Calculs vérifiés : 1 500/30 × 100 % = 50 €/j ; a) 50 − 30 = 20 j × 50 = 1 000 € ; b) kiné hors liste des professions médicales (Art. 2 § 2 p. 3), franchise 60 j, 0 € ; c) 0 € (Art. 26 p. 20). Franchise discontinue correctement rendue (« peut »). Défaut : « c'est le médecin-conseil qui qualifie l'arrêt de « psychopathologique » » est une affirmation absente de la notice : l'Art. 26 ne définit pas les troubles psychopathologiques et ne dit pas qui qualifie l'arrêt ; l'Art. 34 § 1 (p. 24) permet seulement à l'assureur de faire examiner l'assuré par son médecin-conseil pour se prononcer sur l'ouverture des droits. Certitude là où la notice est muette, reprise de la fiche 9, qui l'écrit dans ses « Points ambigus » (« la qualification d'un arrêt […] relève du médecin-conseil »). Même travers dans la fiche 9 pour la rechute (« donc décidée par le médecin-conseil »), alors que le texte dit seulement « médicalement reconnue ».",
+  "correction_fiche": {
+   "fiche": "Couverture de prêt 9 Point de départ et terme des IJ, rechute, deux têtes",
+   "retrait": "Section « Points ambigus » : supprimer « la qualification d'un arrêt (burn-out, épuisement, trouble anxieux…) relève du médecin-conseil. » et, dans le point Rechute, « donc décidée par le médecin-conseil ».",
+   "ajout": "« - Le texte parle de « troubles psychopathologiques » puis de troubles « d'origine psycho-pathologique » sans les définir ni dire qui qualifie l'arrêt : ne pas affirmer qu'un arrêt (burn-out, épuisement, trouble anxieux…) est ou n'est pas psychopathologique, renvoyer à la gestion GPM. L'assureur peut faire examiner l'assuré par son médecin-conseil ou un médecin expert pour se prononcer sur l'ouverture des droits (Art. 34 § 1, p. 24). » ; point Rechute : « la rechute doit être « médicalement reconnue » ; le texte ne dit pas par qui. »",
+   "citation": "Art. 26, p. 20 : « En cas d’arrêt de travail consécutif à des troubles psychopathologiques, la durée de franchise de 14 et 30 jours est portée à 60 jours. » ; Art. 34 § 1, p. 24 : « Pour se prononcer sur l’ouverture du droit aux prestations, l’organisme assureur se réserve le droit de faire subir à l’assuré qui ne peut s’y soustraire sous peine de non-application de la garantie, un examen médical, soit par son propre médecin-conseil, ou par un médecin expert désigné par l’organisme assureur. » ; Art. 27, p. 20 : « est due à une affection médicalement reconnue comme étant une rechute de la précédente »"
+  }
+ },
+ {
+  "id": 8,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : le mi-temps est chiffré. Calcul vérifié : 3 000/30 × 100 % = 100 €/j (Art. 21 § 2 p. 17) ; 120 − 90 = 30 j × 100 = 3 000 € (Art. 26 p. 20) ; mi-temps 50 % de la quotité = 50 €/j × 180 j = 9 000 €, sans nouvelle franchise, condition ITT ≥ franchise remplie (Art. 22 p. 17) ; total 12 000 € à la banque. Limites exactes : 365 jours consécutifs, imputation sur une durée d'indemnisation contractuelle non chiffrée (renvoi correct), termes de l'Art. 26, pièces de l'Art. 32 § 3 p. 23-24, suspension Art. 32 § 4. Le doute sur l'exonération pendant le mi-temps est fondé (Art. 15 ne vise que l'ITT et l'IPT).",
+  "correction_fiche": null
+ },
+ {
+  "id": 20,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défauts précédents corrigés : refus/ajournement « susceptible d'aucun recours » (Art. 5 p. 7) cité, avec la tension signalée face à la contestation de la décision automatisée (Art. 9 § 5 p. 11) ; la formule réductrice sur l'omission de bonne foi a disparu. Exact : dispense loi 2022-270 sans critères dans la notice, renvoi gestion (Art. 3 § 1 p. 4) ; nullité pour fausse déclaration intentionnelle (Art. 8 p. 9) ; exclusion des antécédents réservée aux adhérents avec sélection médicale, sous réserve AERAS, appréciée par le médecin-conseil (Art. 16 § 3 p. 15), pas d'exclusion propre au dos ; réserves : LRAR confidentielle en deux exemplaires, 15 jours après l'envoi, 30 jours en dématérialisé, sinon pas d'adhésion et cotisation remboursée, banque informée de l'existence de la réserve (Art. 6 p. 8) ; effet à l'acceptation des conditions particulières (Art. 4 § 3 p. 5).",
+  "correction_fiche": null
+ },
+ {
+  "id": 21,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : l'option perte d'emploi est identifiée dans le modèle de lettre de renonciation (p. 25), assurée par PANACEA, sans conditions dans la notice, renvoi à sa documentation ou à la gestion. Durée : aucune durée maximale chiffrée, « durée d'indemnisation contractuelle » non chiffrée (Art. 22 p. 17), causes de fin des IJ exactes (Art. 26 p. 20), 365 jours par mi-temps. Conforme à la référence.",
+  "correction_fiche": null
+ },
+ {
+  "id": 23,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : plus de pièce inventée (tableau d'amortissement). Exact : déclaration en LRAR dans le mois de l'amortissement anticipé et du rachat (Art. 3 § 2 p. 4) ; cotisation « proportionnellement au montant de l'emprunt » sans précision de base, baisse non affirmée, renvoi gestion (Art. 12 p. 12) ; garanties limitées au prêt du certificat, une adhésion par prêt, nouveau prêt non couvert automatiquement (Art. 4 § 1 p. 4) ; résiliation de plein droit en cas d'amortissement total (Art. 7 § 2 p. 8), portée en cas de rachat renvoyée à la gestion ; aucun remboursement pour les périodes antérieures, silence sur la période postérieure (Art. 7 § 2 p. 9).",
+  "correction_fiche": null
+ },
+ {
+  "id": 26,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : l'option doit être souscrite à l'adhésion (Art. 15 p. 13), plus de doute sur un ajout ultérieur. Exact : adhésion distincte par prêt ; option impossible sur l'in fine et le relais ; exonération dès le 1er jour indemnisé après franchise, paiement puis remboursement en ITT, arrêt des paiements à la reconnaissance de l'invalidité, 66 % en IPT, IPP non visée, co-emprunteur (Art. 15) ; IJ in fine = intérêts courus seuls, sans capital, montant non chiffré faute de données (Art. 21 § 2 p. 17). La remarque sur la condition « annuités constantes » de l'Art. 1 p. 2 pour un prêt pro in fine est une prudence fondée sur le texte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 29,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Défaut précédent corrigé : l'indemnité est chiffrée. Calcul vérifié : 1 500/30 × 100 % = 50 €/j ; franchise minimum de 90 jours à compter du 1er jour de prescription du repos total, la franchise de 30 jours ne s'applique pas ; 150 − 90 = 60 j × 50 = 3 000 €, à la banque (Art. 21 § 2 et § 3 p. 17, Art. 33 p. 24), avec la réserve correcte sur le point de départ des 150 jours. Exact : définition de l'inactif, repos complet prescrit, constatation en France, aucune autorisation de sortie (Art. 21 § 3, Art. 34 § 1 p. 24), activité exigée au jour de l'adhésion (Art. 2 § 2 p. 3), contenu du certificat (Art. 31 p. 22) et pièces à chaque échéance (Art. 32 § 1 p. 23). La réserve sur la qualification du congé sabbatique est prudente mais ne contredit pas le texte.",
+  "correction_fiche": null
+ }
+]

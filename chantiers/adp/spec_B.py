@@ -22,7 +22,8 @@ items=[
 ("Garanties incapacité temporaire, incapacité permanente et PTIA : fin à la date d'entrée en jouissance de la pension de vieillesse du régime obligatoire, et au plus tard au 70e anniversaire.",8,"Art. 7 § 1, p. 8","à la date d’entrée en jouissance de la pension de vieillesse du régime obligatoire dont dépend l’assuré, et au plus tard au 70ème anniversaire de l’assuré pour les garanties incapacité temporaire de travail, incapacité permanente de travail et perte totale et irréversible d’autonomie."),
 # Art. 7 § 2 Résiliation
 ("L'assureur peut résilier avant le terme en cas de non-paiement de la cotisation, selon les conditions de l'article 14.",8,"Art. 7 § 2, p. 8","L’organisme assureur peut procéder à la résiliation du contrat avant son terme en cas de non-paiement de la cotisation dans les conditions prévues à l’article 14."),
-("Remboursement anticipé total du prêt : le contrat est résilié automatiquement.",8,"Art. 7 § 2, p. 8","Le contrat est résilié de plein droit en cas d’amortissement total anticipé du prêt."),
+("Remboursement anticipé total du prêt : le contrat est résilié automatiquement. Le texte ne prévoit cette résiliation que pour le remboursement total.",8,"Art. 7 § 2, p. 8","Le contrat est résilié de plein droit en cas d’amortissement total anticipé du prêt."),
+("Remboursement anticipé total ou partiel : l'adhérent doit le déclarer par lettre recommandée avec accusé de réception dans le mois qui suit.",4,"Art. 3 § 2, p. 4","le membre participant a l’obligation de déclarer par lettre recommandée avec accusé de réception dans le délai d’un mois suivant sa survenance : […] tout amortissement anticipé total ou partiel du prêt,"),
 ("Changer d'assurance emprunteur : l'adhérent peut résilier son adhésion à tout moment, dès la signature de l'offre de prêt.",8,"Art. 7 § 2, p. 8","le membre participant a la possibilité de résilier son adhésion à tout moment à compter de la signature de l’offre de prêt"),
 ("Forme de la demande de résiliation : notamment par lettre ou tout autre support durable, adressée à AGMF Prévoyance.",8,"Art. 7 § 2, p. 8","Le membre participant notifie à AGMF Prévoyance sa demande dans les conditions prévues à l’article L. 221-10-3 du Code de la mutualité (notamment par lettre ou tout autre support durable)."),
 ("L'adhérent doit ensuite transmettre à AGMF Prévoyance, par lettre recommandée ou envoi recommandé électronique, la décision de la banque sur le nouveau contrat et la date d'effet du contrat de substitution.",8,"Art. 7 § 2, p. 8","Dans ce cas, le membre participant notifie à AGMF Prévoyance, par lettre recommandée ou par envoi recommandé électronique la décision de l’organisme prêteur d’accepter ou non le nouveau contrat d’assurance prêteur, et la date de prise d’effet du contrat d’assurance accepté en substitution."),
@@ -53,9 +54,11 @@ items=[
 # Art. 9 § 2 Prescription
 ("Prescription de principe : deux ans à compter de l'événement qui donne naissance à l'action.",9,"Art. 9 § 2, p. 9","toutes les actions dérivant du contrat sont prescrites par deux ans à compter de l’événement qui y donne naissance."),
 ("Capital décès : dix ans quand le bénéficiaire n'est pas l'adhérent lui-même.",10,"Art. 9 § 2, p. 10","La prescription est portée à dix ans pour le paiement du capital dû versé au décès de l’assuré dès lors que le bénéficiaire n’est pas le membre participant."),
+("Dans ce contrat, le bénéficiaire désigné est l'établissement prêteur : pour le capital décès, c'est donc en principe le délai de dix ans qui s'applique.",3,"Art. 2 § 2, p. 3","Bénéficiaire : l’établissement prêteur créancier des annuités du prêt concerné par le contrat"),
 ("Incapacité de travail : cinq ans.",10,"Art. 9 § 2, p. 10","La prescription est portée à cinq ans pour l’incapacité de travail."),
-("Le délai ne court qu'à partir du jour où la mutuelle a eu connaissance d'une réticence ou fausse déclaration de l'adhérent.",10,"Art. 9 § 2, p. 10","en cas de réticence, omission, déclaration fausse ou inexacte sur le risque couru, du fait du membre participant, que du jour où la mutuelle en a eu connaissance ;"),
-("En cas de sinistre, le délai ne court que du jour où les intéressés en ont eu connaissance, s'ils prouvent l'avoir ignoré jusque-là.",10,"Art. 9 § 2, p. 10","en cas de réalisation du risque, que du jour où les intéressés en ont eu connaissance, s’ils prouvent qu’ils l’ont ignoré jusque-là."),
+("Pour le délai de cinq ans de l'incapacité de travail, le texte prévoit des reports du point de départ (« ce délai »).",10,"Art. 9 § 2, p. 10","La prescription est portée à cinq ans pour l’incapacité de travail. Toutefois, ce délai ne court :"),
+("Délai de cinq ans (incapacité) : il ne court qu'à partir du jour où la mutuelle a eu connaissance d'une réticence ou fausse déclaration de l'adhérent.",10,"Art. 9 § 2, p. 10","en cas de réticence, omission, déclaration fausse ou inexacte sur le risque couru, du fait du membre participant, que du jour où la mutuelle en a eu connaissance ;"),
+("Délai de cinq ans (incapacité) : en cas de sinistre, il ne court que du jour où les intéressés en ont eu connaissance, s'ils prouvent l'avoir ignoré jusque-là.",10,"Art. 9 § 2, p. 10","en cas de réalisation du risque, que du jour où les intéressés en ont eu connaissance, s’ils prouvent qu’ils l’ont ignoré jusque-là."),
 ("La prescription peut être interrompue par les causes ordinaires du Code civil (détaillées dans les items suivants).",10,"Art. 9 § 2, p. 10","La prescription peut être interrompue par une des causes ordinaires d’interruption de la prescription telles que définies par les articles 2240 et suivants du Code civil :"),
 ("Cause ordinaire : reconnaissance par une partie du droit de l'autre.",10,"Art. 9 § 2, p. 10","reconnaissance par une des parties du droit de l’autre partie,"),
 ("Demande en justice, même en référé.",10,"Art. 9 § 2, p. 10","demande en justice, même en référé,"),
@@ -82,6 +85,7 @@ items=[
 ("Exercice des droits auprès du Délégué à la protection des données d'AGMF Prévoyance (dpo@gpm.fr), réclamation possible auprès de la CNIL.",11,"Art. 9 § 5, p. 11","Ils peuvent exercer leurs droits en s’adressant à AGMF Prévoyance, Délégué à la protection des données - TSA 74433 - 77213 AVON CEDEX - dpo@gpm.fr"),
 ("Réclamation CNIL possible.",11,"Art. 9 § 5, p. 11","En cas de réclamation, ils peuvent choisir de saisir la CNIL."),
 ("Inscription possible sur Bloctel contre le démarchage téléphonique.",12,"Art. 9 § 5, p. 12","Ils disposent, en outre, d’un droit d’inscription sur une liste d’opposition au démarchage téléphonique qu’ils peuvent exercer sur www.bloctel.gouv.fr."),
+("Convention AERAS : la notice contient seulement l'engagement de principe de la respecter.",3,"Art. 1, p. 3","s’engage à respecter la convention AERAS (s’Assurer et Emprunter avec un Risque Aggravé de Santé)"),
 # Art. 10 Subrogation
 ("Subrogation, pour les seuls risques incapacité temporaire et incapacité permanente : l'assureur se retourne de plein droit contre le tiers responsable d'un accident, responsabilité entière ou partagée.",12,"Art. 10, p. 12","Pour les risques incapacité temporaire de travail et incapacité permanente de travail, l’organisme assureur est subrogé de plein droit à l’assuré victime d’un accident dans son action contre le tiers responsable, que la responsabilité du tiers soit entière ou qu’elle soit partagée."),
 ("Limite : les dépenses de l'assureur, à hauteur de la part d'indemnité du tiers qui répare l'atteinte à l'intégrité physique.",12,"Art. 10, p. 12","Cette subrogation s’exerce dans la limite des dépenses exposées par l’organisme assureur, à due concurrence de la part d’indemnité mise à charge du tiers qui répare l’atteinte à l’intégralité physique de la victime"),
@@ -95,15 +99,17 @@ ambigu=[
 "Le titre de l'article 7 parle de « renouvellement » et de « dénonciation de l'adhésion », mais le texte ne contient aucun paragraphe sur le renouvellement ni sur une dénonciation annuelle : ne rien promettre.",
 "L'article 7 emploie « contrat » et « adhésion » de façon interchangeable (ex. « Le contrat est résilié de plein droit » en cas de remboursement anticipé total, dans le paragraphe sur la résiliation de l'adhésion) : faire confirmer par la gestion GPM si un doute porte sur la portée exacte.",
 "Substitution : le texte décrit l'acceptation ou le refus de la banque, mais ne dit pas ce qui se passe si l'adhérent ne transmet jamais la décision de la banque, ni le délai pour le faire.",
+"Les reports du point de départ (connaissance de la fausse déclaration ou du sinistre) sont rattachés par le texte au seul délai de cinq ans de l'incapacité (« ce délai ») : leur application aux délais de deux et dix ans n'est pas dite.",
 "La prescription de cinq ans vise « l'incapacité de travail » : le texte ne précise pas si l'invalidité (incapacité permanente) ou la PTIA relèvent de ce délai ou du délai de deux ans.",
 "Le « droit à l'oubli » mentionné dans le paragraphe sur la protection des données est le droit à l'effacement des données (RGPD) : ne pas le confondre avec le droit à l'oubli de la convention AERAS, qui n'est pas traité dans ces articles.",
 "Fausse déclaration de bonne foi : la réduction proportionnelle se calcule sur un « taux des cotisations qui auraient été dues », que la notice ne chiffre pas.",
 ],
 nondit=[
-"Les articles sur la durée, la résiliation, la fausse déclaration et la prescription ne disent rien de la convention AERAS : elle est traitée ailleurs dans la notice (voir les autres fiches).",
+"La notice ne contient sur la convention AERAS qu'un engagement de principe, sans détail (ni conditions, ni droit à l'oubli AERAS dans ces articles).",
 "Pas de délai de préavis chiffré pour la résiliation par l'adhérent en cas de substitution : seul compte le délai après l'accord de la banque.",
 "Les CG ne disent pas si la cotisation déjà payée au-delà de la date d'effet de la résiliation (substitution ou remboursement anticipé) est remboursée ; seul est exclu le remboursement pour les périodes antérieures.",
 "Aucun montant ni taux de participation aux excédents n'est garanti.",
+"Subrogation : la notice ne fixe à l'assuré aucune obligation de communiquer les coordonnées du tiers responsable ou de son assureur ; les recueillir (voir « À demander ») est une simple bonne pratique.",
 "Les délais de déclaration de sinistre eux-mêmes sont aux articles 29 à 32 (autre fiche).",
 ],
 ademander=[
@@ -112,7 +118,7 @@ ademander=[
 "En cas de changement d'assurance : copie de l'accord ou du refus de la banque et date d'effet du nouveau contrat.",
 "En cas de remboursement anticipé : total ou partiel, et à quelle date.",
 "En cas de litige : copie de la première réclamation écrite et sa date.",
-"En cas d'accident causé par un tiers : coordonnées du tiers et de son assureur.",
+"En cas d'accident causé par un tiers : coordonnées du tiers et de son assureur (utile pour la subrogation, sans que la notice en fasse une obligation de l'assuré).",
 ])
 
 fiche(slug="4 Cotisations, non-paiement, exonération",
@@ -137,9 +143,11 @@ items=[
 ("La cotisation est versée à AGMF-Prévoyance.",12,"Art. 13 § 1, p. 12","La cotisation est versée à AGMF-Prévoyance."),
 ("Cotisation annuelle ou unique (en une seule fois à la conclusion), taxes éventuelles comprises, payable d'avance aux échéances de l'appel de cotisation ; elle peut être payée par l'adhérent ou toute personne y ayant intérêt ou agissant pour son compte.",12,"Art. 13 § 1, p. 12","La cotisation annuelle ou unique (versée en une seule fois lors de la conclusion du contrat) et, s’il y a lieu, les taxes y afférentes selon la réglementation en vigueur, sont payables d’avance aux dates d’échéance prévues sur l’appel de cotisation. Elle est payée par le membre participant ou tout autre personne y ayant intérêt ou agissant pour son compte."),
 ("Paiement par prélèvement automatique ou par chèque.",12,"Art. 13 § 1, p. 12","Le règlement s’effectue par prélèvement automatique ou par chèque."),
+("Le chèque n'est prévu que pour une souscription sur support papier ; sinon, prélèvement automatique (le paiement fractionné l'impose aussi, voir plus bas).",5,"Art. 4 § 3, p. 5","Le règlement des cotisations s’effectue par prélèvement automatique (ou par chèque dans le cadre de la souscription sur support papier)."),
 ("Souscription sur tablette en face à face : montant et échéances indiqués dans le formulaire tablette, paiement d'avance, uniquement par prélèvement automatique.",12,"Art. 13 § 1, p. 12","Pour les souscriptions par tablette numérique en « face à face », le montant des cotisations et les dates d’échéance sont indiqués dans le formulaire tablette lors de cette adhésion. Elles sont payables d’avance aux dates d’échéances mentionnées sur l’appel de cotisation lors de l’adhésion puis lors de son renouvellement. Le règlement s’effectue par prélèvement automatique."),
 ("Fractionnement semestriel, trimestriel ou mensuel possible à la demande de l'adhérent, à condition de payer par prélèvement automatique.",13,"Art. 13 § 2, p. 13","La cotisation annuelle peut donner lieu, à la demande du membre participant, et sous réserve d’opter pour le prélèvement automatique, à un paiement fractionné, semestriel, trimestriel ou mensuel."),
 # Art. 14
+("Première cotisation, règle distincte : non réglée dans les trente jours de son émission (ou chèque rejeté), l'adhésion est caduque et l'assurance sans effet.",5,"Art. 4 § 3, p. 5","Faute pour le membre participant d’avoir réglé le montant du premier appel de cotisation dans les trente jours suivant son émission, ou en cas de chèque rejeté, l’acceptation de l’adhésion est caduque et l’assurance ou le contrat est de nul effet."),
 ("Cotisation impayée dans les dix jours de l'échéance : l'adhérent peut être exclu.",13,"Art. 14, p. 13","À défaut de paiement d’une cotisation ou fraction de cotisation due dans les dix jours de son échéance, le membre participant peut être exclu du groupe."),
 ("L'exclusion intervient quarante jours après la notification de la mise en demeure.",13,"Art. 14, p. 13","L’exclusion intervient dans un délai de quarante jours à compter de la notification de la mise en demeure par l’organisme assureur."),
 ("La mise en demeure prévient l'adhérent du risque d'exclusion à l'expiration du délai.",13,"Art. 14, p. 13","Lors de la mise en demeure, le membre participant est informé qu’à l’expiration de ce délai, le défaut de paiement de la cotisation est susceptible d’entraîner son exclusion des garanties au contrat collectif."),
@@ -150,9 +158,13 @@ items=[
 # Art. 15
 ("Option exonération, seulement si elle a été souscrite à l'adhésion : en incapacité temporaire totale ou permanente totale, l'assuré est exonéré de ses cotisations pendant le versement des prestations, à partir du premier jour d'indemnisation après la franchise.",13,"Art. 15, p. 13","Si le membre participant a souscrit cette option au moment de son adhésion, en cas d’incapacité temporaire totale de travail ou d’incapacité permanente totale de travail, l’assuré est exonéré du paiement de ses cotisations pendant toute la durée de versement desdites prestations par l’assureur à compter du premier jour d’indemnisation, après déduction de la franchise appliquée au sinistre."),
 ("En incapacité de travail, l'assuré continue de payer et se fait rembourser la part exonérée à chaque versement de prestations.",13,"Art. 15, p. 13","L’assuré en incapacité de travail continue de régler ses cotisations et se verra rembourser la part exonérée à chaque versement de prestations."),
-("Dès que l'assureur reconnaît l'invalidité, l'assuré arrête de payer.",13,"Art. 15, p. 13","Au jour de la reconnaissance de l’état d’invalidité par l’assureur, l’assuré cesse de verser les cotisations."),
+("L'exonération ne joue que si l'option a été souscrite au moment de l'adhésion : une option ajoutée en cours de contrat ne remplit pas cette condition.",13,"Art. 15, p. 13","Si le membre participant a souscrit cette option au moment de son adhésion"),
+("Seulement si l'option exonération a été souscrite : dès que l'assureur reconnaît l'incapacité permanente totale, l'assuré cesse de verser ses cotisations (sous réserve du taux d'au moins 66 %, item suivant). Sans l'option, aucune exonération n'est prévue : les cotisations restent dues.",13,"Art. 15, p. 13","Si le membre participant a souscrit cette option au moment de son adhésion, en cas d’incapacité temporaire totale de travail ou d’incapacité permanente totale de travail, l’assuré est exonéré du paiement de ses cotisations […] Au jour de la reconnaissance de l’état d’invalidité par l’assureur, l’assuré cesse de verser les cotisations."),
 ("Avec un co-emprunteur, seule la cotisation de l'assuré en incapacité est exonérée.",13,"Art. 15, p. 13","En présence de co-emprunteur, seule la cotisation de l’assuré en incapacité de travail ouvre droit à exonération."),
 ("Incapacité permanente totale : exonération seulement si le taux d'incapacité est d'au moins 66%.",13,"Art. 15, p. 13","En cas d’incapacité permanente totale, l’exonération du paiement des cotisations ne s’applique que si l’assuré à un taux d’incapacité d’au moins 66%."),
+("L'option exonération ne vise que l'incapacité temporaire totale et l'incapacité permanente totale d'au moins 66 % : l'incapacité permanente partielle (IPP) n'ouvre pas droit à exonération. Un client en IPP continue de payer, sinon il s'expose aux règles de non-paiement.",13,"Art. 15, p. 13","En cas d’incapacité permanente totale, l’exonération du paiement des cotisations ne s’applique que si l’assuré à un taux d’incapacité d’au moins 66%."),
+("Pour mémoire, l'IPP couvre les taux de 25 % (ou 33 % selon l'option) jusqu'à 65 % : elle est donc toujours sous le seuil de 66 % de l'exonération.",19,"Art. 25, p. 19","IPP à partir de 25 % jusqu’à 65 %,"),
+("Seconde option IPP : de 33 % à 65 %.",19,"Art. 25, p. 19","IPP à partir de 33 % jusqu’à 65 %."),
 ("Option impossible pour les prêts in fine et les prêts relais.",13,"Art. 15, p. 13","Cette option ne peut pas être souscrite pour les prêts in fine et les prêts relais."),
 ],
 ambigu=[
@@ -160,14 +172,14 @@ ambigu=[
 "Non-paiement : le texte fixe un délai de quarante jours après mise en demeure, puis parle d'un « délai de 30 jours » porté à 120 jours en cas de surendettement. Ce délai de 30 jours n'apparaît nulle part ailleurs dans l'article : contradiction à faire confirmer par la gestion GPM.",
 "L'article sur le non-paiement parle d'« exclusion » de l'adhérent, puis informe la banque de la « résiliation du contrat » : les deux notions semblent viser la même chose sans que le texte le dise.",
 "Le texte mentionne la « cotisation unique » mais ne dit pas qui y a accès, ni ce qu'elle devient en cas de résiliation anticipée.",
-"Option exonération : le texte parle d'« incapacité temporaire totale » et d'« incapacité permanente totale » ; pour l'incapacité partielle, rien n'est dit explicitement.",
+"Exonération pendant un mi-temps thérapeutique : l'option vise l'incapacité temporaire totale ; le mi-temps thérapeutique donne lieu à une indemnité journalière réduite sans être une incapacité totale. Le texte ne dit pas si l'exonération continue pendant cette période : à faire préciser par la gestion GPM.",
 "L'âge de fin de la cotisation incapacité est fixé en anniversaire, mais le texte ne précise pas si la cotisation est recalculée au prorata en cours d'année.",
 ],
 nondit=[
 "Aucun tarif, aucun taux de cotisation : tout est renvoyé au certificat d'adhésion.",
 "Les CG ne disent pas si la cotisation évolue avec l'âge de l'assuré en cours de prêt.",
 "Le coût de l'option exonération n'est pas indiqué.",
-"Le texte ne dit pas si l'option exonération peut être ajoutée ou retirée après l'adhésion ; il indique seulement qu'elle se souscrit au moment de l'adhésion.",
+"Le texte ne dit pas si l'option exonération peut être retirée en cours de contrat.",
 "Les franchises appliquées au sinistre sont définies ailleurs (certificat et garanties incapacité).",
 ],
 ademander=[

@@ -16,3 +16,5 @@ Découpage : A fiches 1-2 (Art 1-6, p.1-8) ; B fiches 3-4 (Art 7-15, p.8-13) ; C
 - A corrigé (fiches 1-2, 2/2).
 - D corrigé (9-11, 94). Étape 4 faite. Tests lancés sur adp/test_fiches (copie figée).
 - Notation lot 1 : 10 J, 3 I (q4,q7,q8 cause a), 2 F (q1,q6 cause b). Lot 2 : 10 J, 4 I (Q20 b, Q21 a, Q26 a, Q29 a), 1 F (Q23 b). Corrections envoyées A (1-2), B (3-4), C (7), D (9).
+- Corrections tests faites (A,B,C,D). Retest 1,4,6,7,8,20,21,23,26,29 sur test_fiches2.
+- Retest : 8 J, q1 I (fiche 6 PTIA retraite), q7 F (fiche 9 qualification psy). Corrections envoyées C et D, puis retest q1,q7.
