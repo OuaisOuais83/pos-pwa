@@ -11,3 +11,8 @@ Découpage : A fiches 1-2 (Art 1-6, p.1-8) ; B fiches 3-4 (Art 7-15, p.8-13) ; C
 - C fait : fiches 5-8, 126 citations. Étape 1-2 : check w_all fait. Étape 3 relecture lancée.
 - Tests prêts : tests.json (30), questions_1/2. Références non relues (le noteur tranchera, le texte prime).
 - Relecture : R1 2 bloq/17 min, R2 3/14, R3 3/16. Corrections envoyées à A, B, C, D.
+- C corrigé (fiches 5-8, 145 citations, 4/4).
+- B corrigé (fiches 3-4, 93 citations, 2/2).
+- A corrigé (fiches 1-2, 2/2).
+- D corrigé (9-11, 94). Étape 4 faite. Tests lancés sur adp/test_fiches (copie figée).
+- Notation lot 1 : 10 J, 3 I (q4,q7,q8 cause a), 2 F (q1,q6 cause b). Lot 2 : 10 J, 4 I (Q20 b, Q21 a, Q26 a, Q29 a), 1 F (Q23 b). Corrections envoyées A (1-2), B (3-4), C (7), D (9).

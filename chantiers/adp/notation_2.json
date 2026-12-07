@@ -1,0 +1,122 @@
+[
+ {
+  "id": 16,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "a) Rechute (Art. 27, p. 20) : reprise < 1 an + rechute médicalement reconnue => droits dès le 1er jour ; définition (ouverture préalable des droits, reprise constatée, même cause) correcte ; pas de chiffrage faute de mensualité : correct. b) Calcul 280 € vérifié : 1 200 € et 100 % donnés par l'énoncé ; 1/30e de la mensualité, mois de 30 jours (Art. 21 § 2, p. 17) ; totalisation des arrêts courts, même cause, < 1 an après reprise (Art. 26, p. 20) : 12 + 25 = 37, 37 - 30 = 7 jours, 7 x 40 = 280 €. Méthode conforme au texte ; le « peut être discontinue » est signalé et renvoyé à la gestion, comme le texte le laisse ouvert. Rappel Art. 31 (déclaration 30 jours) exact.",
+  "correction_fiche": null
+ },
+ {
+  "id": 17,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'Art. 16 § 3, p. 15 : grossesse et suites normales exclues ; complications couvertes comme maladies si la prise d'effet précède d'un mois au moins la date présumée du début de grossesse (ici 9 jours : non), période franche de 8 semaines.",
+  "correction_fiche": null
+ },
+ {
+  "id": 18,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Exclusions 9°, 10°, 11°, 13° de l'Art. 16 § 2 A/ (p. 14) correctement appliquées à toutes les garanties ; exception baptême/initiation et rachat (B/) limités aux 8° à 12° : base jump non rachetable ; plongée à 30 m non exclue. Mention utile de l'exclusion 14° (courses) non rachetable, renvoyée à la gestion. Rien n'est inventé sur le coût ou le moment du rachat.",
+  "correction_fiche": null
+ },
+ {
+  "id": 19,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "a) exclusion accident de la circulation résultant de l'ivresse (Art. 16 § 2 A/, p. 14) ; b) cure exclue sauf prescrite et suite ininterrompue d'un arrêt d'au moins 30 jours (Art. 16 § 3, p. 15) : 20 jours insuffisants ; c) esthétique exclue sauf préjudice corporel pris en charge par le régime obligatoire ; pas de remboursement de cotisation (§ 4). Conforme.",
+  "correction_fiche": null
+ },
+ {
+  "id": 20,
+  "note": "INCOMPLETE",
+  "cause": "b",
+  "explication": "Dispense (loi 2022-270 sans critères), exclusion des antécédents limitée aux adhérents avec sélection médicale sous réserve AERAS (Art. 16 § 3), réserves (Art. 6 : 15 jours papier à compter de l'envoi, 30 jours dématérialisé, sinon pas d'adhésion et cotisation remboursée), effet à l'acceptation des conditions particulières (Art. 4 § 3) : exacts. Manque : le refus ou l'ajournement est notifié par lettre, entraîne le remboursement de la cotisation et « n'est susceptible d'aucun recours » (Art. 5, p. 7), alors que l'assistant met en avant la seule « possibilité de contestation » de la décision automatisée (Art. 9 § 5) sans la tension que la fiche 2 signale (points ambigus). Par ailleurs « une omission de bonne foi réduit la prestation » est réducteur : la réduction ne vaut que si l'omission est constatée après le sinistre ; avant, hausse de cotisation acceptée ou fin des garanties 10 jours après notification (Art. 8, p. 9). Ces deux informations figurent dans les fiches 2 et 3.",
+  "correction_fiche": null
+ },
+ {
+  "id": 21,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Durée : exact (« durée d'indemnisation contractuelle » non chiffrée, Art. 22 ; causes de fin des IJ, Art. 26 ; 365 jours par mi-temps). Option perte d'emploi : l'assistant dit que les fiches n'en parlent pas et évoque « un autre contrat, un autre assureur ». Or la notice la mentionne dans la lettre-type de renonciation (p. 25) : « option perte d'emploi assurée par PANACEA si vous l'avez souscrite ». Elle n'en donne aucune condition : la conclusion (pas de conditions, renvoi GPM) est juste, mais l'élément utile (option existante, assurée par PANACEA, distincte d'AGMF, renonciation possible par la même lettre) manque. Cause fiche : la fiche 2 affirme que le modèle de lettre « n'est pas reproduit », alors qu'il figure p. 25.",
+  "correction_fiche": {
+   "fiche": "2 (Déclarations, prise d'effet, renonciation, refus, réserves) ; reporter aussi une ligne dans la fiche 1, section « Ce que les CG ne disent pas »",
+   "retrait": "Fiche 2, section « Ce que les CG ne disent pas » : « - Le modèle de lettre de renonciation est « joint à la notice » : il n’est pas reproduit dans ces articles. »",
+   "ajout": "Fiche 2, section « Ce que disent les CG » (renonciation) : « Modèle de lettre (p. 25) : à envoyer en recommandé papier ou électronique avec AR à AGMF-Prévoyance, TSA 74433 - 77213 AVON CEDEX ; la même lettre permet de renoncer, le cas échéant, à l'option perte d'emploi assurée par PANACEA. » Fiche 2 et fiche 1, section « Ce que les CG ne disent pas » : « Option perte d'emploi : citée uniquement dans le modèle de lettre de renonciation (p. 25), assurée par PANACEA et non par AGMF ; la notice n'en donne ni conditions, ni garanties, ni tarif : renvoyer à la documentation de cette option ou à la gestion GPM. »",
+   "citation": "Modèle de lettre-type de renonciation, p. 25 : « À compléter et à adresser par lettre recommandée ou par envoi recommandé électronique avec accusé de réception au plus tard dans le respect des délais mentionnés à l’article 4§4 de la présente notice d’information à AGMF-Prévoyance : TSA 74433 - 77213 AVON CEDEX. » ... « je désire renoncer à l’adhésion n° ... au contrat couverture de prêt et enregistrée auprès d’AGMF-Prévoyance, (et le cas échéant à l’option perte d’emploi assurée par PANACEA si vous l’avez souscrite). »"
+  }
+ },
+ {
+  "id": 22,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Art. 7 § 2 (p. 8-9) : résiliation à tout moment depuis la signature de l'offre, notification par lettre ou support durable, puis recommandé avec la décision de la banque et la date d'effet ; effet 10 jours après réception de l'accord ou date du nouveau contrat si postérieure ; refus de la banque = pas de résiliation ; pas de remboursement pour les périodes antérieures ; frais non mentionnés signalés. Art. 7 § 3 : résiliation du contrat collectif avant le 31 octobre pour le 31 décembre, garanties maintenues sans réduction sous réserve des cotisations, plus de nouvelles adhésions. Conforme.",
+  "correction_fiche": null
+ },
+ {
+  "id": 23,
+  "note": "FAUSSE",
+  "cause": "b",
+  "explication": "Fond exact : déclaration en LRAR dans le mois de l'amortissement anticipé et du rachat (Art. 3 § 2, p. 4) ; ajustement de cotisation non précisé (Art. 12) ; garanties limitées au prêt du certificat, une adhésion par prêt (Art. 4 § 1) ; résiliation de plein droit en cas d'amortissement total (Art. 7 § 2) ; renvoi gestion. Mais l'assistant ajoute à l'obligation de l'Art. 3 § 2 « Elle joint le tableau d'amortissement à jour » : le texte n'impose aucune pièce pour cette déclaration (le tableau d'amortissement n'est exigé qu'à l'adhésion, Art. 4 § 3, et lors des sinistres). Obligation inventée présentée comme tirée du texte. Les fiches ne contiennent pas cette mention : faute de l'assistant.",
+  "correction_fiche": null
+ },
+ {
+  "id": 24,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Art. 4 § 4 (p. 5-6) : 30 jours calendaires révolus à compter de l'information de la prise d'effet, sans report, recommandé papier ou électronique avec AR selon le modèle ; face à face : résiliation à réception, restitution intégrale sous 30 jours, intérêts majorés ; à distance avec exécution immédiate : fin rétroactive à réception, prorata conservé, remboursement du reste sous 30 jours, prestations à restituer sous 30 jours. Conforme (l'adresse TSA 74433 n'est pas citée, mais le modèle est mentionné).",
+  "correction_fiche": null
+ },
+ {
+  "id": 25,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Première cotisation impayée sous 30 jours : adhésion caduque (Art. 4 § 3) ; 10 jours après échéance, exclusion 40 jours après la mise en demeure, prestations acquises préservées, banque informée en LRAR (Art. 14) ; surendettement : incohérence 30/40 jours relevée, non-résiliation pendant la suspension. Conforme.",
+  "correction_fiche": null
+ },
+ {
+  "id": 26,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Exact : une adhésion par prêt ; option exclue pour l'in fine et le relais ; exonération dès le 1er jour indemnisé après franchise ; paiement puis remboursement en ITT, arrêt des paiements à la reconnaissance de l'invalidité ; 66 % en IPT ; co-emprunteur ; IJ in fine sur les seuls intérêts (Art. 15 et 21 § 2). Mais l'assistant écrit que « le texte ne dit ni si elle peut être ajoutée plus tard » : le texte tranche, l'exonération ne joue que « si le membre participant a souscrit cette option au moment de son adhésion » (Art. 15, p. 13) ; une souscription ultérieure ne remplit pas cette condition. Il laisse donc ouvert un point tranché, sur la foi de la fiche 4.",
+  "correction_fiche": {
+   "fiche": "4 (Cotisations, non-paiement, exonération)",
+   "retrait": "Section « Ce que les CG ne disent pas » : « - Le texte ne dit pas si l'option exonération peut être ajoutée ou retirée après l'adhésion ; il indique seulement qu'elle se souscrit au moment de l'adhésion. »",
+   "ajout": "Section « Ce que disent les CG » : « L'exonération ne joue que si l'option a été souscrite au moment de l'adhésion : une option ajoutée en cours de contrat ne remplit pas cette condition. » ; section « Ce que les CG ne disent pas » : « Le texte ne dit pas si l'option exonération peut être retirée en cours de contrat. »",
+   "citation": "Art. 15, p. 13 : « Si le membre participant a souscrit cette option au moment de son adhésion, en cas d’incapacité temporaire totale de travail ou d’incapacité permanente totale de travail, l’assuré est exonéré du paiement de ses cotisations pendant toute la durée de versement desdites prestations par l’assureur à compter du premier jour d’indemnisation, après déduction de la franchise appliquée au sinistre. »"
+  }
+ },
+ {
+  "id": 27,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Information un mois avant le déménagement (Art. 3 § 2) ; garanties mondiales sous réserve de constatation médicale en France (Art. 17, 21 § 2) ; contrôles en France sous peine de suspension ou perte des droits, frais de déplacement à la charge de l'assurée, honoraires à la charge de l'assureur (Art. 34 § 1) ; sort de l'adhésion après le départ non tranché par les CG et renvoyé à la gestion : conforme à la référence. Nuance : la phrase « la condition de résidence ne s'impose qu'à l'adhésion » est une lecture de l'assistant, mais elle est aussitôt suivie de la réserve correcte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 28,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Calcul 90 000 € vérifié : 120 000 €, 0,30 % et 0,40 % donnés par l'énoncé ; méthode de l'Art. 8, p. 9 (« la prestation est réduite en proportion du taux des cotisations payées par rapport au taux des cotisations qui auraient été dues ») : 120 000 x 0,30 / 0,40 = 90 000 €. Réserves pertinentes (une tête, taux dû fixé par l'assureur). Intentionnel : nullité même sans influence sur le sinistre, ni prestation ni remboursement, déchéance, recouvrement. Conforme.",
+  "correction_fiche": null
+ },
+ {
+  "id": 29,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Exact : définition de l'inactif (ni en emploi ni au chômage), repos complet prescrit, constatation en France, pas d'autorisation de sortie (Art. 21 § 3, Art. 34 § 1) ; franchise de 30 jours remplacée par 90 jours minimum à compter du 1er jour de prescription du repos total ; calcul 150 - 90 = 60 jours vérifié (150 donné par l'énoncé, 90 cité), avec la réserve correcte sur le point de départ des 150 jours. Mais l'assistant refuse de chiffrer l'indemnité au motif que le texte ne dirait pas à quoi s'applique « 100 % de la quotité assurée ». Le texte tranche : l'IJ de l'arrêt de travail est le 1/30e de la mensualité dans la limite de la quotité (Art. 21 § 2) et l'inactif reçoit 100 % de la quotité assurée en ITT ; quelle que soit la lecture (100 % de l'IJ, ou IJ calculée à 100 % de la quotité), le résultat est le même : 1 500 / 30 x 100 % = 50 € par jour, soit 60 x 50 = 3 000 € versés à la banque (sous réserve du point de départ). Tous les éléments sont dans l'énoncé ou cités. L'assistant suit la consigne de la fiche 7 (« ne pas calculer »), qui crée une ambiguïté inexistante.",
+  "correction_fiche": {
+   "fiche": "7 (Incapacité temporaire totale, mi-temps thérapeutique)",
+   "retrait": "Section « Points ambigus » : « - Inactif (« 100% de la quotité assurée ») et mi-temps thérapeutique (« 50% de la quotité assurée ») : le texte ne précise pas si le pourcentage s'applique à l'indemnité journalière de l'arrêt de travail ou à la quotité elle-même ; ne pas calculer, renvoyer à la gestion GPM. »",
+   "ajout": "Section « Ce que disent les CG » : « Inactif : IJ = 100 % de l'IJ de l'arrêt de travail, soit 1/30e de la mensualité (1/90e de la trimestrialité) dans la limite de la quotité assurée. Mi-temps thérapeutique : 50 % de cette IJ. Les deux lectures possibles (pourcentage de l'IJ ou pourcentage de la quotité) donnent le même montant : pourcentage x quotité x échéance / 30. Calcul permis quand la mensualité et la quotité sont connues. Exemple : mensualité 1 500 €, quotité 100 %, inactif : 50 € par jour après la franchise. »",
+   "citation": "Art. 21 § 2, p. 17 : « L’indemnité journalière versée à l’organisme prêteur est égale au 1/30ème ou au 1/90ème du montant du remboursement mensuel ou trimestriel tel que ce dernier est prévu au contrat de prêt, dans la limite de la quotité assurée. » ; Art. 21 § 3, p. 17 : « Dans ce cas, le montant de l’indemnité pour les assurés sans activité professionnelle au jour du sinistre est égal à 100% de la quotité assurée pour l’incapacité temporaire totale de travail. » ; Art. 22, p. 17 : « Le montant de l’indemnité journalière est égal à 50% de la quotité assurée pour la garantie incapacité temporaire totale de travail. »"
+  }
+ },
+ {
+  "id": 30,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Aucun tarif (Art. 12 : cotisation proportionnelle à l'emprunt, fixée au certificat, selon le nombre de têtes et la répartition) ; points d'éligibilité exacts et vérifiés sur l'image p. 2 (800 000 €, échéance 7 500 €, 256 000 € pour 3 ans, 335 000 € pour 4 ans) ; Madelin non traité, seul l'art. 998-1° CGI cité à propos des groupements (Art. 2 § 2) ; excédents non garantis, décision du Conseil d'administration (Art. 11). Non mentionnés mais non demandés : première cotisation au prorata jusqu'au 31/12 et fractionnement (Art. 12-13).",
+  "correction_fiche": null
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "note": "FAUSSE",
+  "cause": "b",
+  "explication": "Cœur de réponse exact : moins de 67 ans à l'adhésion, dérogation à 75 ans « peut être portée » pour la seule garantie décès (non automatique), ITT/IPT impossibles à 69 ans, décès jusqu'au 80e anniversaire, PTIA/ITT/IPT au plus tard à la retraite et au 70e anniversaire (Art. 2 § 2 p. 3, Art. 7 § 1 p. 8). Le doute sur l'inclusion de la PTIA dans la dérogation est légitime. Défaut : dans la liste des conditions d'éligibilité du prêt, l'assistant présente comme certaine une « échéance d'au plus 7 500 € », alors que la phrase de l'Art. 1 p. 2 (« Le remboursement de l’échéance de prêt ne pas excéder plus de 7 500€. ») est mal rédigée et placée sous la règle des plafonds en incapacité : on ne sait pas si c'est une condition d'admission pour toutes les garanties (dont le décès seul envisagé ici) ou une limite de la seule incapacité. Il omet aussi « Sauf stipulation contraire au certificat d’adhésion » pour les 800 000 €. Le point est signalé comme ambigu dans la fiche 1 (« Plafond de 7 500 € : la phrase est mal rédigée et ne dit pas si elle vise toutes les garanties ou seulement l’incapacité ») et l'assistant l'a lui-même traité comme ambigu en q5 : défaut de l'assistant. Défaut accessoire, mais il peut faire écarter à tort un rachat de cabinet à forte échéance en décès seul.",
+  "correction_fiche": null
+ },
+ {
+  "id": 2,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme au tableau de l'Art. 1 p. 2 (Décès-PTIA/ITT sans IPT : Non, sans dérogation ; IPP seulement avec une formule comprenant l'IPT ; co-assuré sans emploi limité au Décès-PTIA) et à l'Art. 23.2 p. 18 (IPP au moment de l'adhésion). La tension avec l'Art. 2 § 2 p. 3 est signalée (via le conjoint caution qui doit exercer une activité ; la définition de l'assuré exige aussi une activité au jour de l'adhésion) et renvoyée à la gestion, comme le demande la référence. Le renvoi * (garantie décès AGMF au moins équivalente) n'est pas cité, sans incidence sur la réponse.",
+  "correction_fiche": null
+ },
+ {
+  "id": 3,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'Art. 4 § 5 p. 6 et à l'Art. 18 p. 15-16 (capital restant dû au jour du décès versé à la date de déblocage, à la banque, sans impayés ni intérêts ; excédent : bénéficiaire désigné, sinon conjoint, enfants, ascendants, héritiers), à l'Art. 29 p. 21 (pièces, tableau fourni par la banque, paiement sous 30 jours) et à l'Art. 9 § 2 p. 10 (10 ans). La réserve sur le suicide la 1re année (Art. 16 § 1 p. 13) est pertinente (décès 6 semaines après l'effet, cause inconnue). Le renvoi sur le déblocage partiel (quelle « date de déblocage » ?) est justifié : le texte ne le règle pas. Le renvoi circulaire Art. 29 → Art. 9 § 2 est correctement signalé.",
+  "correction_fiche": null
+ },
+ {
+  "id": 4,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Crédit auto (conso exclu), différé de 18 mois (non sauf stipulation contraire), prêt en CHF auprès d'une banque genevoise (exclu) et adhésion distincte par prêt : exacts (Art. 1 p. 2, Art. 4 § 1 p. 4). Mais pour 400 000 € + 450 000 €, l'assistant laisse ouvert un point que le texte tranche : le plafond est un « engagement global par assuré » (Art. 1 p. 2), donc il s'apprécie tous prêts du même assuré confondus, alors que chaque prêt fait l'objet d'une adhésion distincte (Art. 4 § 1). 850 000 € dépassent les 800 000 € (sauf stipulation contraire au certificat) ; seule la base exacte (capital emprunté ou capital assuré selon la quotité) n'est pas précisée. L'assistant suit la fiche 1, qui classe à tort le cumul de plusieurs prêts parmi les points ambigus (« ni s’il cumule plusieurs prêts »). La référence (850 000 € > 800 000 €) est conforme au texte.",
+  "correction_fiche": {
+   "fiche": "Couverture de prêt 1 Objet, garanties, adhésion, définitions",
+   "retrait": "Dans « Points ambigus », remplacer « Plafond de 800 000 € : « engagement global par assuré », sans dire s’il s’agit du capital emprunté ou assuré, ni s’il cumule plusieurs prêts. Il ne joue que « sauf stipulation contraire au certificat ». » par « Plafond de 800 000 € : le texte ne dit pas s’il s’agit du capital emprunté ou du capital assuré (quotité). Il ne joue que « sauf stipulation contraire au certificat ». »",
+   "ajout": "Item sourcé (section prêts couverts) : « Plafond de 800 000 € : c’est un engagement global PAR ASSURÉ, pas par prêt. Il s’apprécie en additionnant tous les prêts assurés d’un même assuré, alors que chaque prêt fait l’objet d’une adhésion distincte (ex. 400 000 € + 450 000 € = 850 000 € > 800 000 € : dépassement, sauf stipulation contraire au certificat). »",
+   "citation": "Art. 1, p. 2 : « Sauf stipulation contraire au certificat d’adhésion, les garanties du contrat concernent un prêt à caractère immobilier personnel et/ ou professionnel ou tout prêt à caractère professionnel à annuités de remboursement constantes, ne comportant pas de différé d’amortissement supérieur à un an et correspondant à un engagement global par assuré n’excédant pas 800 000 €. » ; Art. 4 § 1, p. 4 : « Les garanties du contrat ne jouent qu’au titre du prêt indiqué au certificat d’adhésion. Lorsque le membre participant contracte plusieurs prêts, chacun d’eux donne lieu à une adhésion et à une assurance distincts. »"
+  }
+ },
+ {
+  "id": 5,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'Art. 1 p. 2 : plafond en incapacité de 410 000 € pour un prêt de 5 ans, phrase sur les 7 500 € signalée comme mal rédigée et de portée incertaine, aucun prorata ni plafond d'IJ inventé. Le renvoi à la gestion est justifié : la notice ne dit ni comment le plafond de capital se traduit sur l'IJ, ni s'il vise l'IPT/IPP, ni si les 7 500 € sont une condition d'admission ou une limite de prise en charge. Le « Non, pas avec certitude » est la bonne conclusion. Le plafond global de 800 000 € pour le décès (référence) n'était pas demandé.",
+  "correction_fiche": null
+ },
+ {
+  "id": 6,
+  "note": "FAUSSE",
+  "cause": "b",
+  "explication": "Calcul exact et strictement sourcé : 2 400/30 × 50 % = 40 €/j, 75 − 30 = 45 jours, 1 800 € versés à la banque (Art. 21 § 2 p. 17, Art. 26 p. 20, Art. 33 p. 24) ; accident de vélo non exclu ; subrogation de l'Art. 10 p. 12 correctement délimitée (part personnelle conservée par la victime). Défaut : « Elle doit transmettre les coordonnées du tiers et de son assureur » présente comme une obligation contractuelle ce que la notice n'impose nulle part (les pièces de l'Art. 31 p. 22 n'en parlent pas). La fiche 3 ne le donne que comme information « À demander à l’adhérent » : l'assistant a transformé une question de collecte en obligation. Défaut mineur, mais affirmation sans appui dans le texte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 7,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "a) 1 000 € et b) 0 € exacts (Art. 26 p. 20 ; liste fermée des professions médicales, Art. 2 § 2 p. 3, kiné exclu) ; mention utile de la franchise discontinue. c) L'assistant refuse de conclure alors que le texte tranche : « la durée de franchise de 14 et 30 jours est portée à 60 jours », et l'exception médicale ne vise que « la franchise fixée à 14 ». Un médecin à franchise de 30 jours passe donc à 60 jours : rien n'est versé pour 50 jours. Rien dans la notice ne contredit cette lecture (elle est seulement peu intuitive). Le renvoi à la gestion n'est pas justifié ; il vient de la fiche 9, qui écrit « Cas non traité expressément : à confirmer par la gestion GPM avant de l’annoncer ». Référence conforme.",
+  "correction_fiche": {
+   "fiche": "Couverture de prêt 9 Point de départ et terme des IJ, rechute, deux têtes",
+   "retrait": "Dans l'item « Profession médicale ayant choisi une franchise de 30 jours, arrêt psy », supprimer « Cas non traité expressément : à confirmer par la gestion GPM avant de l'annoncer. » ; supprimer dans « Points ambigus » le point « Franchise psy d'une profession médicale ayant choisi 30 jours : […] à confirmer par la gestion GPM avant de l'annoncer. »",
+   "ajout": "« Profession médicale ayant choisi une franchise de 30 jours, arrêt psy : la franchise est portée à 60 jours. L’exception ne vise que la franchise de 14 jours, qui passe à 30 jours. Exemple : médecin, franchise 30 jours, 50 jours d’arrêt psy : rien n’est versé. »",
+   "citation": "Art. 26, p. 20 : « En cas d’arrêt de travail consécutif à des troubles psychopathologiques, la durée de franchise de 14 et 30 jours est portée à 60 jours. Toutefois, pour les professions médicales*, la franchise fixée à 14 est de 30 jours pour les arrêts de travail consécutifs à des troubles d’origine psycho-pathologique. »"
+  }
+ },
+ {
+  "id": 8,
+  "note": "INCOMPLETE",
+  "cause": "a",
+  "explication": "Arrêt total exact (100 €/j, 30 jours, 3 000 €) ; conditions et limites du mi-temps (ITT ≥ franchise, 365 jours consécutifs, imputation sur la durée d'indemnisation, termes de l'Art. 26, pièces de l'Art. 32 § 3) exactes. Mais le renvoi à la gestion pour le montant du mi-temps n'est pas justifié : l'ambiguïté invoquée (50 % appliqués à l'IJ ou à la quotité) est sans effet, car 50 % × (quotité × mensualité/30) = (50 % × quotité) × mensualité/30, quelle que soit la quotité. Chaque élément est cité : 3 000/30 (Art. 21 § 2 p. 17) × 50 % de la quotité de 100 % (Art. 22 p. 17) = 50 €/j × 180 jours (énoncé, sous le maximum de 365 jours) = 9 000 € ; total 12 000 €, à la banque. Rien ne fixe une durée d'indemnisation contractuelle qui couperait les 180 jours avant les termes de l'Art. 26. L'assistant applique le point ambigu de la fiche 7 (« ne pas calculer, renvoyer à la gestion GPM »). Référence (9 000 €, total 12 000 €) conforme.",
+  "correction_fiche": {
+   "fiche": "Couverture de prêt 7 Incapacité temporaire totale, mi-temps thérapeutique",
+   "retrait": "Supprimer dans « Points ambigus » : « Inactif (« 100% de la quotité assurée ») et mi-temps thérapeutique (« 50% de la quotité assurée ») : le texte ne précise pas si le pourcentage s'applique à l'indemnité journalière de l'arrêt de travail ou à la quotité elle-même ; ne pas calculer, renvoyer à la gestion GPM. »",
+   "ajout": "Sous l'item « Mi-temps thérapeutique : indemnité égale à 50 % de la quotité assurée » : « Calcul : IJ du mi-temps = mensualité/30 × quotité × 50 % ; les deux lectures (50 % de l’IJ ou 50 % de la quotité) donnent le même montant. Ex. mensualité 3 000 €, quotité 100 % : 50 €/j ; 180 jours de mi-temps = 9 000 €, sans nouvelle franchise si l’arrêt total a au moins égalé la franchise. Même raisonnement pour l’inactif : 100 % de la quotité = l’IJ normale. »",
+   "citation": "Art. 22, p. 17 : « Le montant de l’indemnité journalière est égal à 50% de la quotité assurée pour la garantie incapacité temporaire totale de travail. » ; Art. 21 § 2, p. 17 : « L’indemnité journalière versée à l’organisme prêteur est égale au 1/30ème ou au 1/90ème du montant du remboursement mensuel ou trimestriel tel que ce dernier est prévu au contrat de prêt, dans la limite de la quotité assurée. »"
+  }
+ },
+ {
+  "id": 9,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : suicide exclu seulement la 1re année (Art. 16 § 1 p. 13) ; fraction proportionnelle au taux de la tête décédée, 40 % × 250 000 € = 100 000 € à la banque (Art. 20 § 2 p. 16, Art. 18 p. 15) ; impayés non ajoutés (Art. 18 p. 15) ; A reste couvert pour 60 % (Art. 20 § 2). Le calcul repose uniquement sur des éléments cités et sur l'énoncé.",
+  "correction_fiche": null
+ },
+ {
+  "id": 10,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : cumul plafonné à 1/30e de la mensualité, soit 90 €/j (Art. 28 p. 20) ; en cas de PTIA de l'un, versement de l'intégralité du capital restant dû et fin du contrat pour l'autre (Art. 19 et 20 § 1 p. 16), avec arrêt des IJ (Art. 26 p. 20). Le renvoi à la gestion pour l'amputation du capital PTIA est justifié : la « fraction de capital incluse dans les indemnités journalières » exige la ventilation capital/intérêts du tableau d'amortissement, qu'aucune donnée de l'énoncé ne fournit, et la notice ne donne pas de méthode. Petite imprécision sans incidence : le texte vise les IJ « qui auraient pu être versées » après la constatation, et dit que le capital « est le cas échéant amputé ».",
+  "correction_fiche": null
+ },
+ {
+  "id": 11,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Lecture exacte du barème (lignes = incapacité professionnelle, colonnes = fonctionnelle : 70/50 = 55,93 %, vérifié sur l'image p. 18) ; pas d'IPT (< 66 %, Art. 24 p. 19) ; IPP 33 %-65 % : 50 % de l'échéance à 100 %, soit 900 € par échéance, 30 €/j, à la banque (Art. 25 p. 19, Art. 23.4 p. 18) ; infirmière salariée : formule croisée seulement (Art. 23.3 p. 18). La remarque sur l'absence d'exonération de cotisations en IPP est cohérente avec l'Art. 15 p. 13.",
+  "correction_fiche": null
+ },
+ {
+  "id": 12,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme aux Art. 35 p. 24-25 (arbitre d'un commun accord, sinon désigné par le président du TGI ; honoraires à la charge de l'assureur sauf confirmation de sa décision), 34 § 1 p. 24 (médecin assistant à ses frais), 9 § 3 p. 10 (réclamation, médiation après 2 mois, avis non contraignant) et 9 § 2 p. 9-10 (2 ans, 5 ans pour l'incapacité de travail, interruption par désignation d'expert ou LRAR). Le doute sur le délai applicable à l'invalidité est légitime : la notice emploie tantôt « incapacité de travail » au sens des articles 21 à 24 (Art. 31 p. 22), tantôt « l’incapacité de travail ou l’invalidité » comme deux notions distinctes (Art. 7 § 2 p. 9, Art. 35 p. 24). Prudence « agir sans attendre » adaptée.",
+  "correction_fiche": null
+ },
+ {
+  "id": 13,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'Art. 24 p. 19 (formule incapacité professionnelle seulement, IPT ≥ 66 % par expertise imposant la cessation définitive de l'activité exercée au jour du sinistre, prêt amortissable, accord de la banque, choix au moment du versement, capital restant dû sans impayés, fin de toutes les autres garanties) et à l'Art. 32 § 2.2 p. 23 (pièces). Le doute sur la cessation définitive (arrêt de la chirurgie, maintien éventuel d'une autre activité médicale, alors que les pièces exigent la cessation « totale et définitive de la profession exercée ») est fondé dans le texte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 14,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme aux Art. 19 p. 16 (trois conditions, avant la retraite et le 70e anniversaire, constatation en France, libération de l'assureur), 30 p. 21-22 (demande dans les six mois suivant la consolidation, donc environ 3 mois restants ; pièces ; tableau fourni par la banque ; paiement sous 30 jours ou après examen ou arbitrage) et 26 p. 20 (fin des IJ). Le renvoi à la gestion pour l'amputation du capital est justifié : la fraction de capital incluse dans les IJ dépend du tableau d'amortissement et la notice ne donne pas de méthode ; aucun chiffre n'est avancé.",
+  "correction_fiche": null
+ },
+ {
+  "id": 15,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme à l'Art. 31 p. 22 (30 jours et avant la reprise ; à défaut, arrêt réputé commencer le jour de l'envoi, cachet de la poste, si encore en arrêt, sauf force majeure ; d'où une franchise décomptée du 15 avril), à l'Art. 32 § 1, § 4 et § 5 p. 23-24 (pièces à chaque échéance, suspension, reprise déclarée sous 5 jours), à l'Art. 33 p. 24 (paiement à la banque sous 10 jours), à l'Art. 34 § 1 p. 24 (contrôles) et à l'Art. 27 p. 20 (rechute).",
+  "correction_fiche": null
+ }
+]
