@@ -1,0 +1,702 @@
+[
+ {
+  "id": 1,
+  "theme": "Adhésion - limites d'âge",
+  "question": "Un chirurgien-dentiste de 69 ans, toujours en exercice, veut assurer le prêt de rachat de son cabinet en Décès-PTIA + ITT + IPT. C'est possible ? Et jusqu'à quand serait-il couvert ?",
+  "reponse_attendue": "L'assuré doit obligatoirement avoir moins de 67 ans à l'adhésion et exercer régulièrement une activité professionnelle. Cette limite d'âge peut être portée à 75 ans, mais uniquement pour la garantie décès et pour les professions médicales, paramédicales ou libérales : à 69 ans, il ne peut donc pas souscrire l'ITT ni l'IPT ; seule la garantie décès est envisageable (le texte dit « peut être portée », donc sous réserve d'acceptation). Le décès est couvert jusqu'au 80e anniversaire au plus tard (et au plus tard à la dernière échéance du prêt). La PTIA, l'ITT et l'IPT cessent de toute façon à l'entrée en jouissance de la pension vieillesse et au plus tard au 70e anniversaire : la PTIA n'aurait donc qu'une portée très courte.",
+  "points_cles": [
+   "Âge à l'adhésion : moins de 67 ans, obligatoirement",
+   "Dérogation jusqu'à 75 ans pour la seule garantie décès, professions médicales, paramédicales ou libérales",
+   "ITT/IPT impossibles à 69 ans",
+   "Décès couvert jusqu'au 80e anniversaire au plus tard",
+   "PTIA/ITT/IPT : fin à la retraite du régime obligatoire et au plus tard au 70e anniversaire",
+   "Condition d'activité professionnelle régulière au jour de l'adhésion"
+  ],
+  "pieges": [
+   "Croire que les 75 ans valent pour toutes les garanties",
+   "Oublier que la PTIA s'arrête au plus tard au 70e anniversaire, contrairement au décès (80 ans)",
+   "Présenter la dérogation à 75 ans comme automatique (« peut être portée »)"
+  ],
+  "sources": [
+   "Art. 2, p. 3",
+   "Art. 7, p. 8",
+   "Art. 18, p. 15"
+  ]
+ },
+ {
+  "id": 2,
+  "theme": "Garanties - combinaisons et co-assuré sans emploi",
+  "question": "Un couple emprunte pour sa résidence principale : lui est médecin libéral, elle est sans emploi. Ils veulent Décès-PTIA + ITT pour les deux, sans IPT, et l'option IPP pour lui. Qu'est-ce qui est possible ?",
+  "reponse_attendue": "Non, la demande n'est pas recevable telle quelle. 1) Les règles de couplage s'appliquent sans dérogation possible : seules les combinaisons Décès-PTIA/ITT/IPT, Décès-PTIA/IPT et Décès-PTIA seul sont autorisées ; Décès-PTIA/ITT sans IPT est refusé. 2) L'option IPP (25 % ou 33 %) n'est ouverte qu'avec Décès-PTIA/ITT/IPT ou Décès-PTIA/IPT, et elle se souscrit au moment de l'adhésion. 3) Les co-assurés sans emploi au jour de l'adhésion ne peuvent souscrire que Décès-PTIA (ni ITT, ni IPP, ni IPT). Lui peut donc prendre Décès-PTIA/ITT/IPT avec l'option IPP ; elle, Décès-PTIA seulement. Point à faire confirmer à la gestion : la définition de l'assuré (Art. 2) exige une activité professionnelle au jour de l'adhésion, alors que la note de l'Art. 1 admet un co-assuré sans emploi en Décès-PTIA.",
+  "points_cles": [
+   "Couplage obligatoire sans dérogation (tableau Art. 1)",
+   "Décès-PTIA/ITT sans IPT : Non",
+   "IPP uniquement avec une formule incluant l'IPT, à l'adhésion",
+   "Co-assuré sans emploi : Décès-PTIA uniquement",
+   "Décès-PTIA* : ou garantie décès AGMF d'un montant au moins équivalent au capital emprunté"
+  ],
+  "pieges": [
+   "Accepter ITT sans IPT",
+   "Proposer l'ITT au conjoint sans emploi",
+   "Ne pas signaler la tension avec la définition de l'assuré à l'Art. 2"
+  ],
+  "sources": [
+   "Art. 1, p. 2",
+   "Art. 2, p. 3",
+   "Art. 23, p. 18"
+  ]
+ },
+ {
+  "id": 3,
+  "theme": "Décès avant déblocage des fonds",
+  "question": "Mon client, médecin, a une assurance qui a pris effet le 1er juin pour un prêt travaux dont les fonds ne sont débloqués que partiellement. Il décède le 15 juillet. Que se passe-t-il, à qui est versé l'argent, et que doit fournir la famille ?",
+  "reponse_attendue": "Si le décès intervient entre la prise d'effet et le déblocage des fonds, le capital restant dû au jour du décès est versé à la date de déblocage. Le capital est versé à l'établissement prêteur et correspond au capital restant dû figurant au tableau d'amortissement, sans y ajouter les échéances impayées, intérêts ou pénalités de retard, ni les intérêts courus depuis la dernière échéance. Si l'engagement de l'assureur dépasse le capital restant dû parce que le certificat prévoit une prise d'effet avant le déblocage total ou partiel des fonds, l'excédent va, sauf désignation particulière, au conjoint survivant non séparé de corps, à défaut aux enfants, puis aux ascendants, puis aux héritiers. Pièces à fournir : extrait d'acte de décès, certificat médical précisant si la cause est naturelle ou non, tout justificatif demandé ; la banque fournit le tableau d'amortissement arrêté à la date du décès ; les bénéficiaires de l'excédent fournissent les pièces listées (original du certificat d'adhésion, livret de famille ou acte de notoriété, RIB…). Paiement dans les 30 jours suivant la réception de l'intégralité des pièces. Prescription : 10 ans pour le capital décès dû à un bénéficiaire autre que le membre participant.",
+  "points_cles": [
+   "Versement à la date de déblocage des fonds",
+   "Capital restant dû selon le tableau d'amortissement, sans impayés ni intérêts",
+   "Excédent : conjoint, puis enfants, ascendants, héritiers, sauf désignation particulière",
+   "Pièces Art. 29 ; tableau d'amortissement fourni par la banque",
+   "Paiement sous 30 jours après pièces complètes",
+   "Prescription 10 ans si le bénéficiaire n'est pas le membre participant"
+  ],
+  "pieges": [
+   "Dire que le décès n'est pas couvert faute de déblocage",
+   "Ajouter les échéances impayées au capital",
+   "Verser l'excédent à la banque"
+  ],
+  "sources": [
+   "Art. 4, p. 6",
+   "Art. 18, p. 15",
+   "Art. 18, p. 16",
+   "Art. 29, p. 21",
+   "Art. 9, p. 10"
+  ]
+ },
+ {
+  "id": 4,
+  "theme": "Prêts éligibles",
+  "question": "Un kiné libéral a 4 projets : un crédit auto de 25 000 €, un prêt pro sur 6 ans avec 18 mois de différé d'amortissement, un prêt immobilier de 400 000 € plus un prêt pro de 450 000 €, et un prêt en francs suisses auprès d'une banque genevoise. Lesquels peut-on assurer en Couverture de prêt ?",
+  "reponse_attendue": "Crédit auto : non, les prêts à la consommation (et étudiants) ne sont pas garantis. Prêt pro avec différé de 18 mois : en principe non, le contrat vise des prêts ne comportant pas de différé d'amortissement supérieur à un an, sauf stipulation contraire au certificat d'adhésion. Immobilier 400 000 € + pro 450 000 € : l'engagement global par assuré ne doit pas dépasser 800 000 € (sauf stipulation contraire au certificat) ; 850 000 € dépasse ce plafond. Prêt en CHF auprès d'une banque suisse : non, seuls les prêts libellés en euros et souscrits auprès d'un établissement prêteur domicilié en France sont garantis. Chaque prêt donne lieu à une adhésion distincte.",
+  "points_cles": [
+   "Prêts conso et étudiants exclus",
+   "Différé d'amortissement de plus d'un an exclu, sauf stipulation contraire au certificat",
+   "Engagement global plafonné à 800 000 € par assuré, sauf stipulation contraire",
+   "Prêts en euros, auprès d'un prêteur domicilié en France",
+   "Une adhésion distincte par prêt"
+  ],
+  "pieges": [
+   "Oublier la réserve « sauf stipulation contraire au certificat d'adhésion »",
+   "Raisonner prêt par prêt au lieu de l'engagement global par assuré",
+   "Accepter le prêt en devise"
+  ],
+  "sources": [
+   "Art. 1, p. 2",
+   "Art. 4, p. 4"
+  ]
+ },
+ {
+  "id": 5,
+  "theme": "Plafond incapacité des prêts courts (ne dit pas)",
+  "question": "Un dentiste emprunte 500 000 € sur 5 ans pour équiper son cabinet, avec des mensualités d'environ 9 000 €. En cas d'arrêt de travail, l'assurance prendra-t-elle en charge la totalité de la mensualité ?",
+  "reponse_attendue": "Pour la garantie incapacité de travail, l'engagement de l'assureur sur les prêts de 10 ans au plus est limité à des capitaux plafonnés : 410 000 € pour un prêt de 5 ans. La notice ajoute que « le remboursement de l'échéance de prêt ne pas excéder plus de 7 500 € » (phrase incomplète). En revanche, elle ne précise ni comment l'indemnité journalière est réduite quand le capital dépasse le plafond (prorata ou autre), ni si les 7 500 € sont un plafond de prise en charge ou une condition d'éligibilité du prêt. Il faut faire confirmer par la gestion GPM, sans annoncer de montant. Le décès reste soumis au seul plafond global de 800 000 €.",
+  "points_cles": [
+   "Plafond en incapacité : 410 000 € pour un prêt de 5 ans (tableau p. 2)",
+   "Mention d'une échéance qui ne doit pas dépasser 7 500 €",
+   "Mode de réduction de l'IJ non précisé par la notice",
+   "À faire confirmer par la gestion, sans calcul"
+  ],
+  "pieges": [
+   "Calculer un prorata 410/500 qui n'est pas prévu par le texte",
+   "Affirmer que l'IJ est plafonnée à 250 €/jour (7 500/30) : non écrit",
+   "Appliquer le plafond incapacité au décès"
+  ],
+  "sources": [
+   "Art. 1, p. 2"
+  ]
+ },
+ {
+  "id": 6,
+  "theme": "Calcul ITT simple et subrogation",
+  "question": "Une médecin généraliste, assurée à 50 % sur un prêt de 2 400 € par mois avec une franchise de 30 jours, est renversée à vélo par un automobiliste responsable : 75 jours d'arrêt total. Combien l'assurance verse-t-elle, à qui, et que se passe-t-il vis-à-vis du conducteur responsable ?",
+  "reponse_attendue": "IJ = 1/30e de la mensualité dans la limite de la quotité : 2 400 / 30 × 50 % = 40 € par jour (tous les mois comptent 30 jours). Les IJ sont servies à l'issue de la franchise de 30 jours, soit 75 - 30 = 45 jours indemnisés : 45 × 40 = 1 800 €, versés à l'établissement prêteur et non à l'assurée. L'arrêt doit être déclaré dans les 30 jours avec les pièces (arrêt de travail, certificat médical sous pli confidentiel ; la banque fournit un tableau d'amortissement de moins de 6 mois). Pour l'ITT et l'IPT, l'assureur est subrogé de plein droit dans l'action contre le tiers responsable, dans la limite de ses dépenses et de la part d'indemnité réparant l'atteinte à l'intégrité physique ; la part d'indemnité personnelle (souffrances, préjudices esthétique et d'agrément) reste à l'assurée.",
+  "points_cles": [
+   "IJ = mensualité/30 × quotité = 40 €/jour",
+   "Mois de 30 jours",
+   "45 jours indemnisés après franchise = 1 800 €",
+   "Versement à la banque",
+   "Déclaration dans les 30 jours",
+   "Subrogation de l'assureur contre le tiers responsable, hors préjudices personnels"
+  ],
+  "pieges": [
+   "Oublier la quotité (80 €/j)",
+   "Indemniser dès le 1er jour",
+   "Dire que l'IJ est versée à l'assurée",
+   "Croire que l'assureur prend aussi l'indemnité pour souffrances endurées"
+  ],
+  "sources": [
+   "Art. 21, p. 17",
+   "Art. 26, p. 20",
+   "Art. 31, p. 22",
+   "Art. 33, p. 24",
+   "Art. 10, p. 12"
+  ]
+ },
+ {
+  "id": 7,
+  "theme": "Franchise troubles psychopathologiques",
+  "question": "Arrêt de 50 jours pour dépression, mensualité 1 500 €, quotité 100 %. Combien est versé pour : a) un médecin avec une franchise de 14 jours, b) un kinésithérapeute avec une franchise de 14 jours, c) un médecin avec une franchise de 30 jours ?",
+  "reponse_attendue": "IJ = 1 500 / 30 × 100 % = 50 €/jour. Pour des troubles psychopathologiques, les franchises de 14 et 30 jours sont portées à 60 jours ; par exception, pour les professions médicales (médecins, chirurgiens-dentistes, pharmaciens, vétérinaires, sages-femmes), la franchise de 14 jours est portée à 30 jours. a) Médecin, franchise 14 : 30 jours, soit 20 jours × 50 = 1 000 €. b) Kiné (profession paramédicale, pas médicale au sens de la notice) : franchise 60 jours, rien n'est versé pour 50 jours. c) Médecin, franchise 30 : l'exception ne vise que la franchise de 14 jours, donc 60 jours, rien n'est versé.",
+  "points_cles": [
+   "Franchises 14 et 30 portées à 60 jours en psy",
+   "Professions médicales : la franchise de 14 jours passe à 30 jours",
+   "Liste des professions médicales (Art. 2) : kiné exclu",
+   "a) 1 000 € ; b) 0 € ; c) 0 €"
+  ],
+  "pieges": [
+   "Appliquer l'exception médicale au kiné",
+   "Appliquer l'exception médicale à la franchise de 30 jours",
+   "Croire que les troubles psy sont exclus (ils ne le sont pas : seule la franchise change)"
+  ],
+  "sources": [
+   "Art. 26, p. 20",
+   "Art. 2, p. 3",
+   "Art. 21, p. 17"
+  ]
+ },
+ {
+  "id": 8,
+  "theme": "Mi-temps thérapeutique",
+  "question": "Une chirurgienne-dentiste assurée à 100 %, mensualité 3 000 €, franchise 90 jours : 120 jours d'arrêt total puis 180 jours de mi-temps thérapeutique. Combien l'assurance verse-t-elle sur l'ensemble, et quelles sont les limites ?",
+  "reponse_attendue": "ITT : IJ = 3 000 / 30 × 100 % = 100 €/jour ; 120 - 90 = 30 jours indemnisés, soit 3 000 €. Mi-temps thérapeutique : IJ égale à 50 % de la quotité assurée en ITT, soit 50 €/jour ; 180 jours × 50 = 9 000 €. Total : 12 000 €, versés à la banque. Conditions cumulatives : une ITT au moins égale à la franchise souscrite (120 ≥ 90), un mi-temps médicalement justifié, 365 jours consécutifs maximum par mi-temps thérapeutique, et une durée qui s'impute sur la durée d'indemnisation contractuelle de l'IJ (que la notice ne chiffre pas). Pièces : attestation du médecin traitant (début et durée prévisible), avis d'arrêt ou de prolongation mentionnant le mi-temps, attestation sur l'honneur, justificatif du régime obligatoire s'il y a lieu, tableau d'amortissement de moins de 6 mois.",
+  "points_cles": [
+   "ITT 30 jours × 100 € = 3 000 €",
+   "MTT = 50 % de la quotité ITT, soit 50 €/j × 180 = 9 000 €",
+   "ITT au moins égale à la franchise",
+   "365 jours consécutifs maximum",
+   "S'impute sur la durée d'indemnisation contractuelle",
+   "Pièces Art. 32 § 3"
+  ],
+  "pieges": [
+   "Appliquer une nouvelle franchise au mi-temps",
+   "Verser 100 % pendant le mi-temps",
+   "Inventer une durée d'indemnisation contractuelle chiffrée"
+  ],
+  "sources": [
+   "Art. 22, p. 17",
+   "Art. 21, p. 17",
+   "Art. 26, p. 20",
+   "Art. 32, p. 23",
+   "Art. 32, p. 24"
+  ]
+ },
+ {
+  "id": 9,
+  "theme": "Deux têtes - répartition, décès",
+  "question": "Un couple est assuré sur deux têtes à 100 % au total : Dr A à 60 %, son conjoint B à 40 %. B se suicide deux ans après la prise d'effet ; le capital restant dû au tableau d'amortissement est de 250 000 €, avec deux échéances impayées. Que verse l'assureur et que devient l'assurance de A ?",
+  "reponse_attendue": "Le suicide n'est exclu que pendant la première année suivant la prise d'effet : à deux ans, le décès est couvert. En répartition, le décès d'un assuré entraîne le versement d'une fraction du capital restant dû proportionnelle à son taux de garantie : 40 % × 250 000 = 100 000 €, versés à la banque. Les échéances impayées, intérêts et pénalités ne s'ajoutent pas. A reste couvert à hauteur de son propre taux de 60 %.",
+  "points_cles": [
+   "Suicide exclu seulement la 1re année",
+   "Fraction proportionnelle au taux de la tête décédée : 100 000 €",
+   "Impayés non ajoutés",
+   "Le survivant reste couvert à 60 %"
+  ],
+  "pieges": [
+   "Verser 250 000 €",
+   "Exclure le suicide quelle que soit la date",
+   "Mettre fin à l'assurance du survivant"
+  ],
+  "sources": [
+   "Art. 16, p. 13",
+   "Art. 20, p. 16",
+   "Art. 18, p. 15",
+   "Art. 4, p. 4"
+  ]
+ },
+ {
+  "id": 10,
+  "theme": "Deux têtes à 100 % chacune",
+  "question": "Deux associés solidaires d'un prêt de cabinet (mensualité 2 700 €) sont assurés chacun à 100 %. Ils sont en arrêt total en même temps après le même accident. Combien perçoit la banque par jour ? Et si l'un des deux est ensuite reconnu en PTIA ?",
+  "reponse_attendue": "En assurance sur deux têtes à 100 % chacune (possible si la solidarité est stipulée au contrat de prêt, avec une cotisation majorée), l'incapacité d'un seul assuré déclenche l'IJ entière. Mais en cas d'incapacité des deux, le cumul ne peut dépasser par jour le 1/30e de la mensualité : 2 700 / 30 = 90 € par jour au total, et non 180 €. Si l'un est reconnu en PTIA, l'intégralité du capital restant dû est versée, et l'assureur est libéré de toute prestation pour l'autre assuré, dont le contrat prend fin (le capital PTIA est le cas échéant diminué de la fraction de capital incluse dans les IJ qui auraient pu être versées après la constatation de la PTIA).",
+  "points_cles": [
+   "100/100 possible si solidarité au prêt, cotisation majorée",
+   "Une seule tête en arrêt : IJ entière",
+   "Les deux en arrêt : plafond de 90 €/j (1/30e de la mensualité)",
+   "PTIA de l'un : tout le capital restant dû, fin du contrat pour l'autre",
+   "Jamais plus que l'intégralité du capital restant dû"
+  ],
+  "pieges": [
+   "Additionner deux IJ (180 €/j)",
+   "Croire que le survivant reste assuré après le versement du capital"
+  ],
+  "sources": [
+   "Art. 4, p. 5",
+   "Art. 28, p. 20",
+   "Art. 19, p. 16",
+   "Art. 20, p. 16"
+  ]
+ },
+ {
+  "id": 11,
+  "theme": "Invalidité - barème croisé, IPP",
+  "question": "Un kiné libéral a choisi la formule croisée et l'option IPP 33 %, assuré à 100 % sur une mensualité de 1 800 €. Après consolidation, l'expert retient une incapacité professionnelle de 70 % et une incapacité fonctionnelle de 50 %. Que touche-t-il ? Une infirmière salariée aurait-elle pu choisir l'autre formule ?",
+  "reponse_attendue": "Dans le tableau croisé (lignes : incapacité professionnelle, colonnes : incapacité fonctionnelle), 70 % professionnel × 50 % fonctionnel donne un taux de 55,93 %. C'est moins que 66 %, donc pas d'IPT. Le taux est entre 33 % et 65 % : c'est l'option IPP qui joue, avec une IJ de 50 % de l'échéance (assurance à 100 %) : 1 800 / 30 × 50 % = 30 €/jour, versés à la banque (sans IPP, rien ne serait versé). Pour comparaison, 70 % × 70 % donnerait 70,00 %, soit une IPT à 60 €/j. Une infirmière salariée (paramédicale salariée) n'a accès qu'à la formule croisée ; un kiné libéral peut choisir entre les deux formules.",
+  "points_cles": [
+   "Lecture du tableau : 70 professionnel / 50 fonctionnel = 55,93 %",
+   "IPT seulement à partir de 66 %",
+   "IPP 33 % à 65 % : IJ = 50 % de l'échéance si couverture à 100 %, soit 30 €/j",
+   "Paramédicaux salariés : formule croisée seulement ; paramédicaux libéraux : les deux"
+  ],
+  "pieges": [
+   "Inverser lignes et colonnes (50 professionnel / 70 fonctionnel = 62,57 %)",
+   "Prendre le taux professionnel seul (70 %) et conclure à une IPT",
+   "Oublier que l'IPP n'existe qu'en option"
+  ],
+  "sources": [
+   "Art. 23, p. 18",
+   "Art. 24, p. 19",
+   "Art. 25, p. 19"
+  ]
+ },
+ {
+  "id": 12,
+  "theme": "Contestation médicale, réclamation, prescription",
+  "question": "AGMF refuse de reconnaître l'invalidité d'un pharmacien après expertise. Il conteste. Quels recours prévoit la notice, qui paie l'expert et combien de temps a-t-il pour agir ?",
+  "reponse_attendue": "Lors du contrôle médical, il peut se faire assister du médecin de son choix (à ses frais) et opposer les conclusions de son médecin traitant. En cas de contestation sur l'état d'incapacité ou d'invalidité, un médecin-arbitre est désigné d'un commun accord par le médecin-conseil et le médecin traitant ; à défaut d'accord, par le Président du Tribunal de Grande Instance du lieu de résidence, à la demande de la partie la plus diligente. Les honoraires du tiers expert sont à la charge de l'assureur, sauf si l'expert confirme la décision de l'assureur : ils sont alors, avec les frais de nomination, à la charge de l'assuré. Il peut aussi faire une réclamation (Service Réclamation, TSA 74433 - 77213 AVON CEDEX ou reclamation@gpm.fr), puis saisir la Médiation de l'Assurance 2 mois après la première réclamation écrite ; l'avis est rendu dans les 3 mois et ne lie pas les parties. Prescription : 2 ans en principe, portée à 5 ans pour l'incapacité de travail ; elle est notamment interrompue par la désignation d'un expert ou par une lettre recommandée avec accusé de réception de l'assuré concernant le règlement de la prestation.",
+  "points_cles": [
+   "Médecin-arbitre désigné d'un commun accord, sinon par le président du TGI",
+   "Honoraires du tiers expert à la charge de l'assureur, sauf si l'expert confirme la décision",
+   "Réclamation puis médiation 2 mois après ; avis non contraignant",
+   "Prescription 2 ans, 5 ans pour l'incapacité",
+   "Causes d'interruption : désignation d'expert, LRAR"
+  ],
+  "pieges": [
+   "Dire que l'expertise est toujours gratuite pour l'assuré",
+   "Appliquer 2 ans à l'incapacité",
+   "Présenter l'avis du médiateur comme obligatoire"
+  ],
+  "sources": [
+   "Art. 34, p. 24",
+   "Art. 35, p. 24",
+   "Art. 35, p. 25",
+   "Art. 9, p. 9",
+   "Art. 9, p. 10"
+  ]
+ },
+ {
+  "id": 13,
+  "theme": "IPT - option capital",
+  "question": "Un chirurgien orthopédiste de 55 ans, formule incapacité professionnelle, est reconnu en IPT à 70 % après une lésion de la main et doit arrêter définitivement la chirurgie. Peut-il faire rembourser le prêt d'un coup au lieu d'IJ ? À quelles conditions ?",
+  "reponse_attendue": "Oui, c'est possible : avec la formule « incapacité professionnelle », au moment de la reconnaissance d'une IPT d'au moins 66 %, le membre participant peut choisir, sous réserve de l'accord de la banque, entre la poursuite des IJ et le versement du capital restant dû au jour de la constatation de l'IPT (selon le tableau d'amortissement, sans impayés ni intérêts ajoutés). Conditions : IPT d'au moins 66 % déterminée par expertise, qui l'oblige à cesser définitivement l'activité exercée au jour du sinistre ; prêt amortissable. Ce choix n'existe pas en formule croisée. Il se fait au moment du versement des prestations. Pièces : courrier de demande, résultat de l'expertise AGMF, justificatif de cessation définitive (cession de clientèle ou des parts du cabinet, radiation de l'Ordre le cas échéant), titre de rente ou de pension du régime obligatoire. Le versement du capital met fin à toutes les autres garanties souscrites.",
+  "points_cles": [
+   "Formule incapacité professionnelle uniquement",
+   "IPT ≥ 66 % par expertise et cessation définitive",
+   "Accord de la banque",
+   "Prêt amortissable (pas in fine)",
+   "Pièces Art. 32 § 2.2",
+   "Le capital met fin aux autres garanties"
+  ],
+  "pieges": [
+   "Proposer le capital en formule croisée",
+   "Oublier l'accord de la banque",
+   "Oublier que toutes les autres garanties prennent fin"
+  ],
+  "sources": [
+   "Art. 24, p. 19",
+   "Art. 32, p. 23",
+   "Art. 23, p. 17"
+  ]
+ },
+ {
+  "id": 14,
+  "theme": "PTIA - définition et déclaration",
+  "question": "Un médecin de 62 ans, toujours en activité, reste tétraplégique après un AVC et dépend d'une tierce personne. Son état est consolidé depuis 3 mois et il touche des IJ. Peut-il demander le capital PTIA, dans quel délai et avec quelles pièces ?",
+  "reponse_attendue": "La PTIA est assimilée au décès si elle met définitivement l'assuré dans l'incapacité de toute activité rémunératrice, l'oblige à recourir à l'assistance permanente d'une tierce personne pour les actes ordinaires de la vie, et est médicalement constatée sur le sol français avant l'entrée en jouissance de la pension vieillesse et au plus tard avant le 70e anniversaire. La demande doit être faite dans les 6 mois suivant la survenance de cet état (date de consolidation) : il lui reste environ 3 mois. Pièces : certificat du médecin traitant sous pli confidentiel (définition, nature et date d'origine, date de consolidation), titre d'attribution de la Sécurité sociale s'il relève d'un régime prévoyant une prestation PTIA (tierce personne), tout justificatif demandé ; la banque fournit le tableau d'amortissement arrêté à la date de constatation. Paiement à la banque dans les 30 jours après les pièces complètes (ou après l'examen médical ou l'arbitrage). Le capital est diminué de la fraction de capital incluse dans les IJ versées pour la période postérieure à la constatation, les IJ prennent fin, et l'assureur est libéré de toute prestation pour cet assuré.",
+  "points_cles": [
+   "3 conditions cumulatives de la PTIA",
+   "Avant la retraite et au plus tard avant 70 ans, constatée en France",
+   "Déclaration dans les 6 mois suivant la consolidation",
+   "Pièces Art. 30",
+   "Paiement sous 30 jours",
+   "Capital diminué de la fraction incluse dans les IJ postérieures ; fin des IJ"
+  ],
+  "pieges": [
+   "Confondre PTIA et IPT (la tierce personne est indispensable)",
+   "Appliquer la limite de 80 ans du décès",
+   "Ignorer le délai de 6 mois"
+  ],
+  "sources": [
+   "Art. 19, p. 16",
+   "Art. 30, p. 21",
+   "Art. 30, p. 22",
+   "Art. 26, p. 20"
+  ]
+ },
+ {
+  "id": 15,
+  "theme": "Déclaration de sinistre tardive et obligations pendant l'arrêt",
+  "question": "Une sage-femme libérale en arrêt depuis le 1er mars n'envoie sa déclaration que le 15 avril. Quelle conséquence ? Et que doit-elle faire ensuite pendant l'arrêt et à la reprise ?",
+  "reponse_attendue": "La déclaration doit être faite dans les 30 jours suivant l'arrêt, et en tout cas avant la reprise. À défaut, l'assurée est réputée avoir cessé son activité le jour de l'envoi de la déclaration (cachet de la poste), soit le 15 avril, si elle est encore en arrêt, sauf si elle prouve un cas de force majeure. Le point de départ retenu est donc le 15 avril. Pendant l'arrêt, elle doit envoyer pour chaque échéance un certificat médical sous pli confidentiel (date probable de reprise ou de consolidation), une déclaration sur l'honneur de non-exercice et, si elle relève d'un régime obligatoire, les décomptes originaux. Faute de pièces, l'assureur peut suspendre les prestations jusqu'à régularisation. Elle doit déclarer sa reprise par lettre dans les 5 jours. Les IJ sont versées à la banque dans les 10 jours suivant la réception des pièces complètes.",
+  "points_cles": [
+   "Délai de 30 jours, et avant la reprise",
+   "Sanction : arrêt réputé commencer au jour de l'envoi, sauf force majeure",
+   "Pièces à chaque échéance (Art. 32 § 1)",
+   "Suspension possible en cas de pièces manquantes",
+   "Reprise à déclarer sous 5 jours",
+   "Paiement sous 10 jours"
+  ],
+  "pieges": [
+   "Dire que la garantie est perdue (c'est un report du point de départ)",
+   "Oublier l'exception de force majeure",
+   "Oublier la déclaration de reprise"
+  ],
+  "sources": [
+   "Art. 31, p. 22",
+   "Art. 32, p. 23",
+   "Art. 32, p. 24",
+   "Art. 33, p. 24",
+   "Art. 9, p. 9"
+  ]
+ },
+ {
+  "id": 16,
+  "theme": "Rechute et franchise discontinue",
+  "question": "Un médecin a une franchise de 30 jours. a) Il a été indemnisé pour une lombosciatique, a repris le travail le 1er septembre, et rechute pour la même cause 7 mois plus tard. b) Autre cas : arrêt de 12 jours, reprise, puis 3 mois après un arrêt de 25 jours pour la même cause, avec une mensualité de 1 200 € à 100 %. Combien est indemnisé dans chaque cas ?",
+  "reponse_attendue": "a) Une nouvelle interruption après une reprise de moins d'un an, médicalement reconnue comme une rechute (mêmes caractéristiques, même cause), ouvre les droits dès le premier jour du nouvel arrêt, sans nouvelle franchise. Après plus d'un an, ou pour une autre pathologie, la franchise s'applique de nouveau. b) La franchise est calculée à chaque arrêt, mais en cas d'arrêts successifs plus courts que la franchise, liés à la même cause et survenant moins d'un an après la reprise, les périodes sont totalisées : 12 + 25 = 37 jours, donc 7 jours au-delà des 30 jours de franchise. IJ = 1 200 / 30 = 40 € ; 7 × 40 = 280 €. Le texte dit que la franchise « peut être » discontinue : à confirmer en gestion.",
+  "points_cles": [
+   "Rechute de moins d'un an après la reprise : droits dès le 1er jour",
+   "Définition de la rechute (même cause, ouverture préalable des droits, reprise constatée)",
+   "Franchise discontinue : cumul des arrêts courts, même cause, moins d'un an après la reprise",
+   "b) 7 jours × 40 € = 280 €"
+  ],
+  "pieges": [
+   "Réappliquer la franchise sur une rechute de moins d'un an",
+   "Ne pas cumuler les arrêts courts",
+   "Appliquer la rechute à une pathologie différente"
+  ],
+  "sources": [
+   "Art. 27, p. 20",
+   "Art. 26, p. 20",
+   "Art. 21, p. 17"
+  ]
+ },
+ {
+  "id": 17,
+  "theme": "Grossesse",
+  "question": "Une sage-femme adhère avec ITT ; l'adhésion prend effet le 1er février. La date présumée du début de grossesse est le 10 février, et elle est arrêtée pour une grossesse pathologique. Est-elle couverte ? Et pour un arrêt lié à une grossesse normale ?",
+  "reponse_attendue": "L'ITT et l'IPT ne couvrent pas la grossesse et ses suites normales. Les complications (grossesse ou accouchement pathologiques, suites pathologiques) sont traitées comme des maladies et prises en charge seulement si la prise d'effet de l'adhésion précède d'au moins un mois la date présumée du début de la grossesse, et en déduisant une période franche de huit semaines réparties également avant et après la date prévue de l'accouchement. Ici, 9 jours séparent la prise d'effet du début présumé de grossesse : moins d'un mois, donc pas de prise en charge. Un arrêt pour une grossesse normale n'est jamais couvert.",
+  "points_cles": [
+   "Grossesse et suites normales exclues",
+   "Complications couvertes comme maladie si l'adhésion a pris effet au moins 1 mois avant le début présumé de la grossesse",
+   "Période franche de 8 semaines (4 avant, 4 après la date prévue de l'accouchement)",
+   "Cas présenté : non couvert"
+  ],
+  "pieges": [
+   "Croire qu'une grossesse pathologique est toujours couverte",
+   "Oublier la période franche de 8 semaines",
+   "Compter le délai à partir de la date de signature au lieu de la prise d'effet"
+  ],
+  "sources": [
+   "Art. 16, p. 15"
+  ]
+ },
+ {
+  "id": 18,
+  "theme": "Exclusions sportives et rachat",
+  "question": "Un anesthésiste pratique le parapente, la plongée à 45 m, le motocross en amateur et a prévu un saut en base jump. Que couvre le contrat et que peut-on racheter ? Et la plongée à 30 m ?",
+  "reponse_attendue": "Sont exclus pour le décès, la PTIA, l'ITT et l'IPT les sinistres résultant notamment de la plongée au-delà de 40 m (9°), des sports aériens dont le parapente (10°), des sports avec engin à moteur, même en amateur (11°), du base jumping et du wingsuit (13°). Les sports 8° à 12° ne sont pas exclus lors d'un baptême ou d'une initiation encadrés par un professionnel agréé, sur facture ou certificat. Ils peuvent aussi être rachetés en pratique non professionnelle, sur demande expresse circonstanciée et signée (lieu, fréquence, période), avec une cotisation annuelle supplémentaire et sous réserve d'acceptation ; l'exclusion levée figure au certificat. Le base jump (13°) n'entre pas dans les points 8° à 12° : ni l'exception baptême ni le rachat ne s'appliquent. La plongée à 30 m n'est pas exclue (le seuil est de 40 m).",
+  "points_cles": [
+   "Exclusions 9°, 10°, 11°, 13° de l'Art. 16 § 2",
+   "Exception baptême/initiation pour 8° à 12° avec justificatif",
+   "Rachat possible pour 8° à 12° en amateur : demande circonstanciée et surprime",
+   "Base jump / wingsuit : pas rachetable",
+   "Plongée jusqu'à 40 m : pas exclue"
+  ],
+  "pieges": [
+   "Proposer le rachat du base jump",
+   "Croire que l'exclusion vise seulement l'ITT (elle vise aussi le décès)",
+   "Croire que le motocross amateur est couvert"
+  ],
+  "sources": [
+   "Art. 16, p. 14"
+  ]
+ },
+ {
+  "id": 19,
+  "theme": "Exclusions ITT spécifiques",
+  "question": "Trois dossiers d'arrêt chez une kiné : a) un accident de voiture avec une alcoolémie au-dessus du taux légal, b) une cure thermale prescrite après 20 jours d'arrêt, c) des complications d'une rhinoplastie esthétique. Lesquels sont pris en charge ?",
+  "reponse_attendue": "a) Non : sont exclus (décès, PTIA, ITT, IPT) les sinistres liés à un accident de la circulation dû à l'ivresse avec une alcoolémie au moins égale au taux réglementaire, ou à l'usage de drogues non prescrites. b) Non : les séjours en cure ou en maison de repos sont exclus, sauf s'ils sont prescrits médicalement et font suite sans interruption à un arrêt d'au moins 30 jours ; 20 jours ne suffisent pas. c) Non : les actes, suites ou complications d'une chirurgie esthétique sont exclus, sauf intervention consécutive à un préjudice corporel et prise en charge par le régime obligatoire. Aucune prestation ni aucun remboursement de cotisation n'est dû pour un risque exclu.",
+  "points_cles": [
+   "Alcoolémie au moins égale au taux réglementaire ou stupéfiants non prescrits : exclusion",
+   "Cure : couverte seulement si prescrite et à la suite d'un arrêt ininterrompu d'au moins 30 jours",
+   "Esthétique : exclue, sauf suite à un préjudice corporel pris en charge par le régime obligatoire",
+   "Pas de remboursement de cotisation"
+  ],
+  "pieges": [
+   "Couvrir la cure après 20 jours",
+   "Limiter l'exclusion alcool à l'ITT",
+   "Oublier l'exception du préjudice corporel"
+  ],
+  "sources": [
+   "Art. 16, p. 14",
+   "Art. 16, p. 15"
+  ]
+ },
+ {
+  "id": 20,
+  "theme": "Formalités médicales, antécédents, réserves (ne dit pas)",
+  "question": "Une kiné de 38 ans emprunte 150 000 € pour son cabinet et a des antécédents de lombalgie. Sera-t-elle dispensée de questionnaire médical ? Sinon, ses antécédents seront-ils exclus, et comment se passe une acceptation avec réserves ?",
+  "reponse_attendue": "La notice mentionne des « adhésions dispensées de formalités médicales relevant du champ de la loi n° 2022-270 du 28 février 2022 », mais elle n'en donne aucun critère (montant, âge, type de prêt, date de fin). L'éligibilité de ce dossier n'est donc pas déterminable avec la notice : à faire confirmer par la gestion GPM. Ce que dit la notice : l'exclusion des états pathologiques antérieurs ou déjà indemnisés ne vise que les adhérents qui ont fait l'objet d'une sélection médicale (sous réserve du droit à l'oubli prévu par la convention AERAS, qu'AGMF s'engage à respecter). En cas de sélection médicale, l'acceptation peut être assortie de réserves (exclusion des suites d'affections antérieures, limitation ou exclusion d'une garantie), notifiées par lettre recommandée confidentielle : l'assurée doit renvoyer un exemplaire signé « bon pour accord » dans les 15 jours, ou signer électroniquement dans les 30 jours en cas de sélection dématérialisée. Sinon, pas d'adhésion et cotisation remboursée. Le refus ou l'ajournement n'est susceptible d'aucun recours.",
+  "points_cles": [
+   "Critères de dispense non précisés par la notice : renvoi à la gestion",
+   "Exclusion des antécédents réservée aux adhésions avec sélection médicale",
+   "Réserve du droit à l'oubli AERAS",
+   "Réserves : 15 jours sur papier, 30 jours en dématérialisé",
+   "Refus ou ajournement sans recours"
+  ],
+  "pieges": [
+   "Annoncer des seuils (200 000 €, 60 ans...) absents de la notice",
+   "Dire que les antécédents sont toujours exclus",
+   "Inventer une exclusion générale des pathologies du dos"
+  ],
+  "sources": [
+   "Art. 3, p. 4",
+   "Art. 4, p. 4",
+   "Art. 16, p. 15",
+   "Art. 6, p. 8",
+   "Art. 5, p. 7",
+   "Art. 1, p. 3"
+  ]
+ },
+ {
+  "id": 21,
+  "theme": "Durée maximale d'indemnisation et option perte d'emploi (ne dit pas)",
+  "question": "Combien de temps au maximum l'ITT peut-elle payer pour un même arrêt ? Et un client me parle d'une option perte d'emploi : quelles sont ses conditions ?",
+  "reponse_attendue": "La notice ne donne pas de durée maximale chiffrée : l'Art. 22 parle d'une « durée d'indemnisation contractuelle de l'indemnité journalière garantie » sans la chiffrer (voir certificat d'adhésion ou gestion GPM). Elle liste seulement les causes de fin des IJ : reprise du travail ou aptitude constatée, reprise de la profession ou spécialité (formule professionnelle), dernière échéance du prêt, entrée en jouissance de la pension de vieillesse et au plus tard 70e anniversaire, conditions de santé plus remplies, constatation d'une PTIA. Pour l'option perte d'emploi, la notice n'en parle que dans la lettre-type de renonciation (« option perte d'emploi assurée par PANACEA ») : elle n'en donne aucune condition, il faut se reporter à la documentation de cette option ou à la gestion.",
+  "points_cles": [
+   "Pas de durée maximale chiffrée dans la notice",
+   "Causes de fin des IJ (Art. 26)",
+   "Option perte d'emploi : seulement citée dans la lettre-type, assureur PANACEA, sans conditions",
+   "Renvoi au certificat d'adhésion ou à la gestion"
+  ],
+  "pieges": [
+   "Inventer une durée (1 095 jours ou autre)",
+   "Décrire des conditions de perte d'emploi"
+  ],
+  "sources": [
+   "Art. 22, p. 17",
+   "Art. 26, p. 20",
+   "Modèle de lettre de renonciation, p. 25"
+  ]
+ },
+ {
+  "id": 22,
+  "theme": "Résiliation, substitution d'assurance",
+  "question": "Un médecin assuré depuis 3 ans veut passer à une assurance concurrente moins chère. Peut-il résilier, comment, quand la résiliation prend-elle effet, et y a-t-il des frais ? Et si l'association souscriptrice résiliait le contrat collectif ?",
+  "reponse_attendue": "Oui : il peut résilier à tout moment à compter de la signature de l'offre de prêt, par lettre ou tout autre support durable. Il doit ensuite notifier à AGMF, par lettre recommandée ou envoi recommandé électronique, la décision de la banque d'accepter ou non le nouveau contrat et la date d'effet de ce contrat. Si la banque accepte, la résiliation prend effet 10 jours après la réception de son accord par AGMF, ou à la date d'effet du nouveau contrat si elle est postérieure. Si la banque refuse, le contrat n'est pas résilié. La résiliation met fin définitivement à la garantie pour les sinistres constatés après, sans remboursement de cotisation pour les périodes antérieures. La notice ne parle ni de frais de résiliation ni du délai de réponse de la banque : à faire confirmer. Si A.L.I.P.E.R. résiliait le contrat collectif (avant le 31 octobre, effet au 31 décembre), les garanties en cours seraient maintenues sans réduction jusqu'à leur terme, sous réserve du paiement des cotisations ; seules les nouvelles adhésions seraient refusées.",
+  "points_cles": [
+   "Résiliation à tout moment depuis la signature de l'offre de prêt",
+   "Notification de la décision de la banque en LRAR ou recommandé électronique",
+   "Effet : 10 jours après l'accord de la banque ou à la date du nouveau contrat si elle est postérieure",
+   "Refus de la banque : pas de résiliation",
+   "Frais et délai de la banque : non mentionnés",
+   "Résiliation du contrat collectif : garanties maintenues"
+  ],
+  "pieges": [
+   "Imposer une date anniversaire",
+   "Résilier avant l'accord de la banque",
+   "Affirmer qu'il n'y a pas de frais (la notice ne dit rien)"
+  ],
+  "sources": [
+   "Art. 7, p. 8",
+   "Art. 7, p. 9"
+  ]
+ },
+ {
+  "id": 23,
+  "theme": "Remboursement anticipé, renégociation, rachat de prêt (ne dit pas en partie)",
+  "question": "Une pharmacienne rembourse 50 000 € par anticipation, puis sa banque concurrente rachète le prêt. Que doit-elle faire vis-à-vis d'AGMF ? Sa cotisation baisse-t-elle, et son assurance suit-elle automatiquement le nouveau prêt ?",
+  "reponse_attendue": "Elle doit déclarer par lettre recommandée avec accusé de réception, dans le mois qui suit, tout remboursement anticipé total ou partiel, toute renégociation ou tout rachat du prêt par une autre banque. Un remboursement anticipé total résilie le contrat de plein droit. La notice ne dit pas comment la cotisation est ajustée après un remboursement partiel (elle indique seulement que la cotisation est proportionnelle au montant de l'emprunt et fixée au certificat). Elle ne dit pas non plus que l'assurance se transfère au prêt de rachat : les garanties ne jouent que pour le prêt indiqué au certificat et chaque prêt donne lieu à une adhésion distincte. Le sort de la couverture et de la cotisation est donc à faire confirmer par la gestion GPM.",
+  "points_cles": [
+   "Déclaration en LRAR dans le mois (Art. 3 § 2)",
+   "Remboursement total : résiliation de plein droit",
+   "Ajustement de cotisation après remboursement partiel : non précisé",
+   "Garanties limitées au prêt du certificat ; une adhésion par prêt",
+   "Renvoi à la gestion"
+  ],
+  "pieges": [
+   "Affirmer une baisse automatique de la cotisation",
+   "Affirmer un transfert automatique sur le nouveau prêt",
+   "Oublier le délai d'un mois"
+  ],
+  "sources": [
+   "Art. 3, p. 4",
+   "Art. 7, p. 8",
+   "Art. 4, p. 4",
+   "Art. 12, p. 12"
+  ]
+ },
+ {
+  "id": 24,
+  "theme": "Renonciation",
+  "question": "Un vétérinaire a signé il y a 3 semaines en face à face avec un conseiller ; il a trouvé moins cher et veut renoncer. Est-ce encore possible, comment, et que récupère-t-il ? Et s'il avait souscrit à distance avec exécution immédiate ?",
+  "reponse_attendue": "Le délai de renonciation est de 30 jours calendaires révolus à compter du jour où il est informé de la prise d'effet de l'adhésion, sans motif ni pénalité. Le délai expire le dernier jour à 24 h et n'est pas prolongé s'il tombe un samedi, un dimanche ou un jour férié. La renonciation se fait obligatoirement par lettre recommandée ou envoi recommandé électronique avec avis de réception, selon le modèle de la notice (AGMF-Prévoyance, TSA 74433 - 77213 AVON CEDEX). En face à face (4.2), elle résilie l'adhésion à la réception du courrier et AGMF restitue l'intégralité des sommes versées sous 30 jours (au-delà, intérêts au taux légal majoré). En vente à distance avec exécution immédiate demandée (4.1), il est mis fin rétroactivement à l'adhésion à la réception de la lettre : AGMF garde la part de cotisation correspondant à la période couverte, rembourse le reste sous 30 jours, et l'adhérent doit restituer les prestations perçues sous 30 jours.",
+  "points_cles": [
+   "30 jours calendaires à compter de l'information de la prise d'effet",
+   "Pas de report si le délai finit un week-end ou un jour férié",
+   "LRAR ou recommandé électronique, modèle p. 25",
+   "Face à face : remboursement intégral sous 30 jours",
+   "À distance avec exécution immédiate : prorata conservé, prestations à restituer"
+  ],
+  "pieges": [
+   "Compter 14 jours",
+   "Dire que la renonciation n'existe pas en face à face",
+   "Accepter un simple e-mail"
+  ],
+  "sources": [
+   "Art. 4, p. 5",
+   "Art. 4, p. 6",
+   "Modèle de lettre de renonciation, p. 25"
+  ]
+ },
+ {
+  "id": 25,
+  "theme": "Cotisations impayées",
+  "question": "Un dentiste a un prélèvement de cotisation rejeté. Que risque-t-il, dans quels délais, et que se passe-t-il s'il est en procédure de surendettement ?",
+  "reponse_attendue": "À défaut de paiement dans les 10 jours de l'échéance, il peut être exclu. L'exclusion intervient 40 jours après la notification de la mise en demeure, qui l'informe de ce risque. L'exclusion ne remet pas en cause les prestations acquises en contrepartie des cotisations déjà versées, et la banque est informée par lettre recommandée. En cas de surendettement, le texte dit que le « délai de 30 jours » est porté à 120 jours à compter de la décision de recevabilité de la commission, et que le contrat ne peut pas être résilié pendant la période de suspension des procédures d'exécution. Ce « 30 jours » ne correspond pas aux 40 jours mentionnés plus haut : incohérence à signaler et à faire confirmer par la gestion. Pour la toute première cotisation : faute de paiement dans les 30 jours suivant son émission ou en cas de chèque rejeté, l'acceptation de l'adhésion est caduque.",
+  "points_cles": [
+   "10 jours après l'échéance",
+   "Exclusion 40 jours après la mise en demeure",
+   "Prestations acquises préservées ; banque informée en LRAR",
+   "Surendettement : 120 jours et pas de résiliation pendant la suspension",
+   "Incohérence 30/40 jours à signaler",
+   "Première cotisation impayée sous 30 jours : adhésion caduque"
+  ],
+  "pieges": [
+   "Annoncer une résiliation immédiate",
+   "Ne pas relever l'incohérence 30/40 jours"
+  ],
+  "sources": [
+   "Art. 14, p. 13",
+   "Art. 4, p. 5",
+   "Art. 7, p. 8"
+  ]
+ },
+ {
+  "id": 26,
+  "theme": "Exonération des cotisations et prêt in fine",
+  "question": "Un pharmacien a deux prêts pour son officine : un amortissable et un in fine. Il veut l'option exonération des cotisations sur les deux. Comment fonctionne-t-elle, et que verserait l'ITT sur le prêt in fine ?",
+  "reponse_attendue": "L'option exonération ne peut pas être souscrite pour les prêts in fine ni pour les prêts relais : elle n'est possible que sur le prêt amortissable (chaque prêt fait l'objet d'une adhésion distincte). Elle doit être souscrite à l'adhésion. En ITT ou en IPT, l'assuré est exonéré pendant toute la durée de versement des prestations, à partir du premier jour d'indemnisation, après la franchise. Pendant l'incapacité, il continue de payer et la part exonérée lui est remboursée à chaque versement de prestations ; il cesse de payer à la reconnaissance de l'invalidité. En IPT, l'exonération exige un taux d'au moins 66 %. Avec un co-emprunteur, seule la cotisation de l'assuré en incapacité est exonérée. Sur le prêt in fine, la mensualité garantie se limite aux intérêts courus sur la période, sans remboursement de capital.",
+  "points_cles": [
+   "Option exclue pour les prêts in fine et relais",
+   "À souscrire à l'adhésion",
+   "Exonération à partir du 1er jour indemnisé, après franchise",
+   "Paiement puis remboursement pendant l'ITT ; arrêt des paiements à la reconnaissance de l'invalidité",
+   "IPT : taux d'au moins 66 %",
+   "Co-emprunteur : seule la tête en incapacité",
+   "In fine : IJ calculée sur les seuls intérêts"
+  ],
+  "pieges": [
+   "Accepter l'option sur l'in fine",
+   "Exonérer dès le premier jour d'arrêt",
+   "Couvrir le capital in fine en ITT"
+  ],
+  "sources": [
+   "Art. 15, p. 13",
+   "Art. 21, p. 17",
+   "Art. 23, p. 19",
+   "Art. 4, p. 4"
+  ]
+ },
+ {
+  "id": 27,
+  "theme": "Expatriation et territorialité (ne dit pas en partie)",
+  "question": "Une médecin assurée part exercer deux ans en Suisse. Sa couverture est-elle maintenue ? Et si elle tombe malade là-bas ?",
+  "reponse_attendue": "Elle doit informer l'assureur au moins un mois avant le déménagement, « afin qu'un conseil adapté à sa situation lui soit apporté ». La notice interdit d'adhérer depuis l'étranger, mais elle ne dit pas si une adhésion en cours est maintenue, modifiée ou résiliée après le départ : à faire confirmer par la gestion GPM. Les garanties s'exercent dans le monde entier, à condition que la constatation médicale de l'état de santé soit faite sur le sol français. En cas de sinistre à l'étranger, les examens de contrôle doivent avoir lieu en France, sous peine de suspension ou de perte des droits. Les frais de déplacement pour la convocation restent à sa charge ; les honoraires du médecin désigné par l'assureur sont payés par l'assureur.",
+  "points_cles": [
+   "Informer l'assureur un mois avant le départ",
+   "Maintien de l'adhésion après l'expatriation : non précisé, à confirmer",
+   "Garanties mondiales, constatation médicale en France",
+   "Contrôle médical en France, déplacement à la charge de l'assurée",
+   "Souscription impossible pour les résidents à l'étranger"
+  ],
+  "pieges": [
+   "Affirmer que le contrat est résilié automatiquement",
+   "Affirmer qu'il est maintenu sans condition",
+   "Oublier la constatation sur le sol français"
+  ],
+  "sources": [
+   "Art. 3, p. 4",
+   "Art. 2, p. 3",
+   "Art. 17, p. 15",
+   "Art. 34, p. 24",
+   "Art. 21, p. 17"
+  ]
+ },
+ {
+  "id": 28,
+  "theme": "Fausse déclaration",
+  "question": "Après le décès d'un assuré, on découvre qu'il avait omis, sans mauvaise foi prouvée, de déclarer un traitement. Avec une déclaration complète, son taux de cotisation aurait été de 0,40 % au lieu des 0,30 % payés. Le capital restant dû est de 120 000 €. Que verse l'assureur ? Et si l'omission était intentionnelle ?",
+  "reponse_attendue": "Une omission ou déclaration inexacte sans mauvaise foi établie n'entraîne pas la nullité. Constatée après le sinistre, elle réduit la prestation en proportion du taux de cotisation payé par rapport au taux qui aurait été dû : 120 000 × 0,30 / 0,40 = 90 000 €. Si la réticence ou fausse déclaration est intentionnelle et change l'objet du risque ou en diminue l'opinion pour l'assureur, les garanties sont nulles, même si le risque omis n'a eu aucun rôle dans le sinistre. Aucune prestation et aucun remboursement de cotisation ne sont dus, et les prestations déjà versées sont réclamées. Constatée avant tout sinistre, l'omission de bonne foi permet de maintenir l'adhésion avec une cotisation augmentée acceptée ; à défaut, les garanties prennent fin 10 jours après la notification en recommandé.",
+  "points_cles": [
+   "Bonne foi : réduction proportionnelle, 90 000 €",
+   "Mauvaise foi : nullité, même sans lien avec le sinistre, et cotisations conservées",
+   "Avant sinistre : surprime ou fin 10 jours après la notification",
+   "Recouvrement des prestations indûment versées"
+  ],
+  "pieges": [
+   "Annuler le contrat alors que la mauvaise foi n'est pas établie",
+   "Exiger un lien entre le risque omis et le sinistre pour appliquer la nullité"
+  ],
+  "sources": [
+   "Art. 8, p. 9"
+  ]
+ },
+ {
+  "id": 29,
+  "theme": "Assuré inactif au jour du sinistre",
+  "question": "Un médecin assuré en ITT (franchise 30 jours, quotité 100 %, mensualité 1 500 €) a cessé toute activité pour un congé sabbatique non rémunéré ; il n'est pas au chômage. Il est hospitalisé puis contraint à un repos complet pendant 150 jours. Est-il indemnisé, et combien ?",
+  "reponse_attendue": "Oui : l'assuré inactif (ni en emploi, ni au chômage) est considéré en ITT s'il est temporairement contraint, sur prescription médicale, à un repos complet (hospitalisation ou obligation de garder la chambre) qui l'oblige à interrompre toutes ses occupations de la vie quotidienne. L'incapacité doit être constatée en France. L'indemnité est égale à 100 % de la quotité assurée, après une franchise minimum de 90 jours à compter du premier jour de repos total (si la franchise choisie est de 120 ou 180 jours, c'est elle qui s'applique). Sa franchise de 30 jours est donc remplacée par 90 jours. IJ = 1 500 / 30 = 50 € ; 150 - 90 = 60 jours, soit 3 000 €, versés à la banque. Aucune prestation si le certificat prévoit des autorisations de sortie (elles ne sont pas admises pour cette garantie). Le certificat médical doit indiquer la cause, la date de la maladie ou de l'accident, le traitement et la durée probable du repos complet.",
+  "points_cles": [
+   "Définition de l'inactif : ni en emploi, ni au chômage",
+   "Repos complet prescrit (hospitalisation ou chambre)",
+   "Franchise minimum de 90 jours (ou 120/180 si choisie)",
+   "60 jours × 50 € = 3 000 €",
+   "Aucune autorisation de sortie"
+  ],
+  "pieges": [
+   "Appliquer la franchise de 30 jours",
+   "Indemniser malgré des autorisations de sortie",
+   "Confondre inactif et chômeur"
+  ],
+  "sources": [
+   "Art. 21, p. 17",
+   "Art. 31, p. 22",
+   "Art. 34, p. 24"
+  ]
+ },
+ {
+  "id": 30,
+  "theme": "Tarif, fiscalité, participation aux excédents (ne dit pas)",
+  "question": "Un jeune chirurgien-dentiste me demande combien coûtera l'assurance de son prêt de 300 000 €, si les cotisations sont déductibles en Madelin, et si les excédents de la mutuelle lui seront reversés.",
+  "reponse_attendue": "La notice ne donne aucun taux de cotisation : la cotisation annuelle est proportionnelle au montant de l'emprunt, fixée au certificat d'adhésion, et dépend du nombre de têtes et de la répartition des garanties. La première cotisation couvre la période allant de la prise d'effet au 31 décembre ; elle est payable d'avance, fractionnable (semestriel, trimestriel ou mensuel) si le paiement est par prélèvement. La cotisation ITT/IPT cesse à la retraite du régime obligatoire et au plus tard à 70 ans. La notice ne traite pas de la déductibilité fiscale (Madelin ou autre) : elle ne cite l'article 998-1° du CGI qu'à propos des groupements souscripteurs, ce point est donc à faire confirmer. Participation aux excédents : elle peut être mise en provision ou distribuée, sur décision annuelle du Conseil d'administration (baisse des tarifs décès, revalorisation des prestations, amélioration de la couverture décès). Rien n'est garanti à l'adhérent.",
+  "points_cles": [
+   "Aucun tarif dans la notice : certificat d'adhésion ou devis",
+   "Cotisation proportionnelle à l'emprunt, selon le nombre de têtes et la répartition",
+   "Première cotisation au prorata jusqu'au 31/12 ; fractionnement si prélèvement",
+   "Fiscalité non traitée par la notice",
+   "Excédents : décision du Conseil d'administration, non garantis"
+  ],
+  "pieges": [
+   "Donner un taux ou un montant",
+   "Affirmer la déductibilité Madelin",
+   "Promettre un reversement des excédents"
+  ],
+  "sources": [
+   "Art. 12, p. 12",
+   "Art. 13, p. 12",
+   "Art. 13, p. 13",
+   "Art. 11, p. 12",
+   "Art. 2, p. 3"
+  ]
+ }
+]

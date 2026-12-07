@@ -5,3 +5,8 @@ Fiches : CRM GPM/Métier/Produits GPM/Fiches CG/Couverture de prêt/Couverture d
 Découpage : A fiches 1-2 (Art 1-6, p.1-8) ; B fiches 3-4 (Art 7-15, p.8-13) ; C fiches 5-8 (Art 16-25, p.13-20) ; D fiches 9-11 (Art 26-35, p.20-25).
 Étapes : 1 rédaction → 2 check → 3 relecture sens → 4 corrections → 5 tests aveugles → 6 corrections/retest → 7 import Validé + index → 8 rapport.
 - 2026-12-07 : outils prêts, rédacteurs lancés.
+- B fait : fiches 3-4, 84 citations, 2/2. Ambigus clés : délai 30 j vs 40 j (Art. 14), base cotisation, prescription invalidité/PTIA.
+- D fait : fiches 9-11, 75 citations, 3/3. Ambigus : renvoi circulaire délai déclaration décès (Art 29/9), franchise psy médecin franchise 30 j, TGI/tribunal d'instance.
+- A fait : fiches 1-2, 95 citations, 2/2. Ambigus : Décès+ITT sans IPT (Non), IPP 50% vs option 25/33%, âge 67→75 'peut', conjoint caution sans emploi, plafonds 7500/800000.
+- C fait : fiches 5-8, 126 citations. Étape 1-2 : check w_all fait. Étape 3 relecture lancée.
+- Tests prêts : tests.json (30), questions_1/2. Références non relues (le noteur tranchera, le texte prime).
