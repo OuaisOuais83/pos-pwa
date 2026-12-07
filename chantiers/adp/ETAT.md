@@ -18,3 +18,5 @@ Découpage : A fiches 1-2 (Art 1-6, p.1-8) ; B fiches 3-4 (Art 7-15, p.8-13) ; C
 - Notation lot 1 : 10 J, 3 I (q4,q7,q8 cause a), 2 F (q1,q6 cause b). Lot 2 : 10 J, 4 I (Q20 b, Q21 a, Q26 a, Q29 a), 1 F (Q23 b). Corrections envoyées A (1-2), B (3-4), C (7), D (9).
 - Corrections tests faites (A,B,C,D). Retest 1,4,6,7,8,20,21,23,26,29 sur test_fiches2.
 - Retest : 8 J, q1 I (fiche 6 PTIA retraite), q7 F (fiche 9 qualification psy). Corrections envoyées C et D, puis retest q1,q7.
+- q1 I (cause b), q7 J. Paraphrases 'retraite' remplacées par 'entrée en jouissance de la pension'. Étape 6 faite → import.
+- Étape 7 faite : 11 fiches + index importés « Fiches CG/Couverture de prêt/ », verifier prod 11/11, 450 citations, 0 avertissement, Validé. imports/ vidé. CHANTIER TERMINÉ.
