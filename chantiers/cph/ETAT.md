@@ -51,3 +51,5 @@ Outils : cph/cg.txt, pages.py, page.sh, gen.py, check.sh <dossier> <specs...>.
 - A fiche 1 corrigée lot 2 (Art. 4 § 5, 8 § 4), 2/2, 103 citations.
 - Lot 2 corrigé partout (A 103, B 176, C 159). check w_all 11/11, 540 citations. Retest Q1,3,4,5,6,7,15,29,33,34 sur test_fiches2.
 - Retest : 9 JUSTE, 1 INCOMPLETE (Q7, fiche 5 exclusion rachidienne trop prudente). Correction envoyée à B. Puis retest Q7.
+- Fiche 5 renforcée (état antérieur 2 volets), Q7 retest : INCOMPLETE cause b, fiche correcte. check 11/11, 541.
+- Étape 7 faite : 11 fiches + index importés dans « CRM GPM/Métier/Produits GPM/Fiches CG/Contrat Praticien Hospitalier/ », verifier prod 11/11 conformes, 0 avertissement, Validé. imports/ vidé. CHANTIER TERMINÉ (reste rapport points ambigus).
