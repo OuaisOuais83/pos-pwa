@@ -10,3 +10,4 @@ Découpage : A fiches 1-2 (Art 1-6, p.1-8) ; B fiches 3-4 (Art 7-15, p.8-13) ; C
 - A fait : fiches 1-2, 95 citations, 2/2. Ambigus : Décès+ITT sans IPT (Non), IPP 50% vs option 25/33%, âge 67→75 'peut', conjoint caution sans emploi, plafonds 7500/800000.
 - C fait : fiches 5-8, 126 citations. Étape 1-2 : check w_all fait. Étape 3 relecture lancée.
 - Tests prêts : tests.json (30), questions_1/2. Références non relues (le noteur tranchera, le texte prime).
+- Relecture : R1 2 bloq/17 min, R2 3/14, R3 3/16. Corrections envoyées à A, B, C, D.
