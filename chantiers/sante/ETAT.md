@@ -18,3 +18,7 @@ C fiches 10-12 (annexe art 3 I-II, p.18-24) ; D fiches 13-17 (tableau p.25-27 + 
 - A corrigé (1-5, 138 cit., 5/5). Attente B, C.
 - B corrigé (6-9, 128 cit., 4/4). Pharmacie Référence autres taux : ambigu (tableau muet). Attente C.
 - C corrigé (10-12, 151 cit.). Étape 4 faite : w_all 21/21. Tests lancés sur test_fiches (copie figée).
+- Notation lot 1 : 13 J, 1 I (Q15 cause b), 1 F (Q5 cause a fiche 7 âge ayants droit). Corrections envoyées B (fiche 7) et A (fiche 4 renvois).
+- Notation lot 2 : 14 J, 1 I (Q30 cause b), 0 F. Q24 : délai optique tranché (dernière facturation, p. 22) → correction fiche 12 envoyée à C. Puis retest Q5, Q15, Q24, Q30.
+- Retest : Q5 J, Q24 J, Q15 I (a → fiche 4 forfait prévention art. 4/6 ajouté, fait), Q30 I (b). Étape 6 faite → import.
+- Étape 7 faite : 21 fiches + index importés « Fiches CG/Santé/ », verifier prod 21/21 conformes, 884 citations, 0 avertissement, Validé. imports/ vidé. CHANTIER TERMINÉ.

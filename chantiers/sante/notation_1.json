@@ -1,0 +1,113 @@
+[
+ {
+  "id": 1,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Vérifié sur l'image p. 27 : Implantologie « - » en Référence et Variance, 200/400/600 €, 3 implants toutes les deux années civiles ; prothèses acceptées 150 % → 200 % BRSS et non acceptées 50 € → 100 € en passant au niveau Variance +. Substitution du renfort, conditions d'augmentation (art. 8.4 p. 10), carences sur le complément et frais réels : conformes. Le doute sur la répartition des deux renforts entre les quatre postes est fondé (p. 24 : « Ces deux renforts visent » quatre postes, texte ambigu).",
+  "correction_fiche": null
+ },
+ {
+  "id": 2,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Montants Excellence vérifiés sur l'image p. 27 (500 € complexes, 550 € hypercomplexes, monture 100 €), règle des verres hybrides, adaptation et filtre hors plafond (p. 23), renouvellement 2 ans / 1 an par dérogation (p. 22). L'ambiguïté signalée sur le point de départ du délai est réelle (p. 22 : « dernière prise en charge d'un équipement » vs « dernière facturation … prise en charge par l'assurance maladie obligatoire »). Seule omission mineure : validation de la facture au regard du degré de correction.",
+  "correction_fiche": null
+ },
+ {
+  "id": 3,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Vérifié p. 25 (image) : chambre particulière 40 € Variance / 60 € Variance + ; maternité 40 € ; allocation 200 € en Variance ; renfort Hospitalisation hors catégorie « Maternité » (p. 24). L'ambiguïté signalée sur la portée de la phrase des 90 jours (p. 19) est réelle ; elle est sans effet sur 12 jours. Conforme à la référence.",
+  "correction_fiche": null
+ },
+ {
+  "id": 4,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "« - » en Référence et Variance, 25 € en Variance +, 3 séances par année civile : exact (image p. 26). Réserve de prudence sur le périmètre du renfort : sur l'image p. 26 le cadre orange du renfort englobe bien la ligne ostéopathie (mais aussi les cures thermales, que le texte p. 24 exclut), donc la réserve est défendable ; le montant donné avec renfort est le bon.",
+  "correction_fiche": null
+ },
+ {
+  "id": 5,
+  "note": "FAUSSE",
+  "cause": "a",
+  "explication": "Montants et règles aides auditives exacts (1 700 €, plafond incluant SS et ticket modérateur p. 24, 4 ans par oreille, consommables 400 % BRSS). Mais la réponse affirme que « le texte ne dit pas » si la limite d'âge d'Excellence + s'applique aux ayants droit et laisse en suspens l'affiliation du père de 79 ans, alors que la notice tranche : les conditions d'âge « concernent le membre participant » (Art. 2 § 2.2, p. 3). La fiche 7 crée cette fausse ambiguïté (point ambigu « Âge limite Excellence … il ne dit pas si la limite s'applique aussi au conjoint ou aux ayants droit »), en contradiction avec la fiche 1 qui cite correctement p. 3.",
+  "correction_fiche": {
+   "fiche": "Santé 7 Adhésion à la Nouvelle Offre et cotisations",
+   "item": "Points ambigus, puce « Âge limite Excellence » : supprimer « il ne dit pas si la limite s'applique aussi au conjoint ou aux ayants droit » et ajouter dans « Ce que disent les CG » : « La limite d'âge vise uniquement le membre participant : un ayant droit (conjoint, enfant, ascendant) peut être affilié en Excellence ou Excellence + quel que soit son âge. »",
+   "citation": "« Le cas échéant, des conditions d’âge à l’adhésion sont applicables pour certaines Formules de garanties. Elles concernent le membre participant et sont précisées dans l’annexe y afférente. »",
+   "page": 3,
+   "article": "Art. 2 § 2.2 Définitions"
+  }
+ },
+ {
+  "id": 6,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "200 % BRSS en Variance, 300 % avec renfort Dentaire, 6 semestres, montant en euros non calculable faute de BRSS : conforme (image p. 27, p. 24). Absence de carence pour l'orthodontie acceptée exacte (p. 18). Omet seulement la mention informative de l'orthodontie non acceptée (non couverte en Variance).",
+  "correction_fiche": null
+ },
+ {
+  "id": 7,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Liste des exclusions contrat responsable conforme et plus précise que la référence (exceptions hospitalisation / transports d'urgence, participation « acte lourd » prise en charge : annexe art. préliminaire p. 17). Principe art. 3 p. 4 et soins à l'étranger conformes ; silence du texte sur la base de calcul à l'étranger correctement signalé. Détails Filassistance vérifiés (p. 32, 46-47 et délai de 5 jours calendaires / accord préalable) ; contrôle médical en France (art. 18 p. 14) exact.",
+  "correction_fiche": null
+ },
+ {
+  "id": 8,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Vérifié sur l'image etu p. 2 : 110 € dont 75 € monture en Variance Étudiants, classe A à 100 % des frais réels dans la limite des PLV, un équipement tous les 2 ans, chirurgie réfractive « - » sauf 300 € en Variance + Étudiants. Réserves sur la transposition de la notice Madelin pertinentes.",
+  "correction_fiche": null
+ },
+ {
+  "id": 9,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "400 / 500 / 600 € vérifiés sur l'image etu p. 1, règle 4 ans par oreille, classe I à 100 % des frais réels dans la limite des PLV, mise en garde contre la confusion avec la notice : conforme à la référence.",
+  "correction_fiche": null
+ },
+ {
+  "id": 10,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Conforme : conditions Étudiants absentes des documents, renvoi à la gestion ; conditions Madelin (TNS non agricole, ARPAG, à jour des cotisations) et limites d'âge (aucune pour Référence/Variance/Variance +, < 67 ans pour Excellence/Excellence +, p. 17) exactes ; statut de l'interne à vérifier.",
+  "correction_fiche": null
+ },
+ {
+  "id": 11,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Ayants droit, conditions du conjoint (régime en propre, NIR, pas AME/C2S), livret de famille, même niveau de couverture, justification fiscale annuelle, 2 cotisations pleines + 1 demi + 4e gratuit : conforme (p. 3-4, p. 17). Les ambiguïtés signalées (condition « tous les enfants », ordre de comptage) sont réelles.",
+  "correction_fiche": null
+ },
+ {
+  "id": 12,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Trois carences de 12 mois (p. 18), principe des soins prescrits et réalisés après la date d'effet, conditions de suppression et justificatifs (art. 5 § 3 C p. 7) : conforme. Omission mineure : date des soins = décompte SS ou facture.",
+  "correction_fiche": null
+ },
+ {
+  "id": 13,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Refus d'Excellence à 68 ans (art. 8.4 p. 10 + annexe art. 1 p. 17), options Variance + ou renforts au niveau Variance +, ambiguïté réelle sur la limite d'âge appliquée aux renforts niveau Excellence, demande écrite et carences sur le complément : conforme à la référence.",
+  "correction_fiche": null
+ },
+ {
+  "id": 14,
+  "note": "JUSTE",
+  "cause": null,
+  "explication": "Règle générale (1er janvier 2028) et exception divorce (31 décembre 2026) conformes à l'annexe art. 3.3 p. 18 ; écart « 1er janvier » (art. 8.4) / « 31 décembre » (annexe) correctement signalé comme à confirmer. Obligation de déclarer la modification de la composition familiale dans le mois (art. 4 p. 4) exacte.",
+  "correction_fiche": null
+ },
+ {
+  "id": 15,
+  "note": "INCOMPLETE",
+  "cause": "b",
+  "explication": "Modalités et effets de la dénonciation infra-annuelle exacts (art. 7.2 et 7.3.1 p. 8). Manquent deux éléments utiles de la référence : l'obligation de cesser d'utiliser et de restituer la carte de tiers payant (art. 14 p. 13) et la cotisation prévention non proratisable, donc non remboursée au prorata (Règlement prévention art. 6 p. 30) — ce qui nuance « le solde est remboursé ». Ces informations figurent dans les fiches 8 et 18 (avec questions couvertes dédiées) : défaut de l'assistant. Amélioration conseillée sans être une erreur de fiche : un renvoi vers les fiches 8 et 18 dans la section effets de la dénonciation de la fiche 4.",
+  "correction_fiche": null
+ }
+]
