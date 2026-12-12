@@ -19,11 +19,11 @@ for f in F:
         if k not in used: used.append(k)
     src = ", ".join(f'"[[{PDFS[k][0]}]]"' for k in used)
     L = ["---","type: Fiche CG","theme: Santé",'produit: ["AGMF/GPM Santé Nouvelle Offre"]',
-         'contrat: "Notice d\'information AGMF/GPM Santé « Madelin » Nouvelle Offre (A.NOSM26.2), contrat collectif AGMF/GPM SANTÉ souscrit par l\'ARPAG"',
+         'contrat: "' + f.get("contrat", "Notice d'information AGMF/GPM Santé « Madelin » Nouvelle Offre (A.NOSM26.2), contrat collectif AGMF/GPM SANTÉ souscrit par l'ARPAG").replace('"', "'") + '"',
          f"source: [{src}]",'edition: "A.NOSM26.2, applicable à compter du 1er avril 2026 ; tableau des garanties GPM Étudiants 04/26"',"statut: brouillon","empreintes:"]
     L += [f'  "{PDFS[k][0]}": {PDFS[k][1]}' for k in used]
     L += ["date: 2026-12-12","maturite: Brouillon","tags:","  - savoir","  - fiche-cg","---",f"# {f['titre']}","",
-         "> Fiche tirée de la notice d'information AGMF/GPM Santé « Madelin » Nouvelle Offre (pages 1 à 54 du PDF ; les statuts, p. 55 et suivantes, sont hors périmètre) et, quand c'est indiqué, du tableau des garanties GPM Étudiants. La version non Madelin (règlement mutualiste et annexe Nouvelle Offre) n'a pas été vérifiée : ne pas transposer sans contrôle. Toujours consulter le certificat d'adhésion de l'adhérent : il fixe la formule, les renforts, les ayants droit et la date d'effet. Chaque affirmation est suivie du texte exact ; en cas de doute, ouvrir le lien.","",
+         f.get("bandeau") or "> Fiche tirée de la notice d'information AGMF/GPM Santé « Madelin » Nouvelle Offre (pages 1 à 54 du PDF ; les statuts, p. 55 et suivantes, sont hors périmètre) et, quand c'est indiqué, du tableau des garanties GPM Étudiants. La version non Madelin (règlement mutualiste et annexe Nouvelle Offre) n'a pas été vérifiée : ne pas transposer sans contrôle. Toujours consulter le certificat d'adhésion de l'adhérent : il fixe la formule, les renforts, les ayants droit et la date d'effet. Chaque affirmation est suivie du texte exact ; en cas de doute, ouvrir le lien.","",
          "## Questions couvertes"] + [f"- {q}" for q in f["questions"]] + ["","## Ce que disent les CG",""]
     for it in f["items"]:
         t, page, label, quote = it[:4]; k = it[4] if len(it) > 4 else "cg"

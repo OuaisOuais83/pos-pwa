@@ -13,3 +13,8 @@ C fiches 10-12 (annexe art 3 I-II, p.18-24) ; D fiches 13-17 (tableau p.25-27 + 
 - D fait : fiches 13-17, 163 citations, 5/5. Ambigus : lentilles cellule fusionnée, Renfort 1/2 colonnes, aide auditive classe II Étudiants 400/500/600 vs notice, lignes absentes Étudiants.
 - Tests prêts : tests.json (30, 226 citations vérifiées), questions_1/2. Pièges : 3, 6, 10, 23. Ambigus assistance : secours montagne exclu p35 vs 160 € p47 ; tableau p38 vs détail (transfert, 250 €, 30 j ouvrés).
 - E fait : fiches 18-21, 258 citations, 4/4. PJ : bénéficiaires 'contrat complémentaire santé ou prévoyance AGMF', concubin non. Étape 1-2 : w_all. Relecture lancée (R1 1-9, R2 10-12, R3 13-17, R4 18-21).
+- Relecture : R1 (1-9) 4 bloq/17 min, R2 (10-12) 5/17, R3 (13-17) 3/14, R4 (18-21) 2/11. Renforts tranchés (2 niveaux/poste = formule directement supérieure, pas de cumul). Corrections envoyées A, B, C, D, E.
+- D corrigé (13-17, 182 cit., 5/5) ; gen.py accepte contrat/bandeau par fiche (fiche 17 rattachée au tableau Étudiants). E corrigé (18-21, 278 cit., 4/4). Attente A, B, C.
+- A corrigé (1-5, 138 cit., 5/5). Attente B, C.
+- B corrigé (6-9, 128 cit., 4/4). Pharmacie Référence autres taux : ambigu (tableau muet). Attente C.
+- C corrigé (10-12, 151 cit.). Étape 4 faite : w_all 21/21. Tests lancés sur test_fiches (copie figée).
