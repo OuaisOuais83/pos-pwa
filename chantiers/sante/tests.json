@@ -1,0 +1,1372 @@
+[
+ {
+  "id": 1,
+  "theme": "Tableau des garanties - dentaire (implants)",
+  "question": "Mon client est médecin libéral, en GPM Variance. Son dentiste lui propose deux implants. Qu'est-ce que le contrat lui rembourse, et que se passe-t-il s'il ajoute un renfort ?",
+  "reponse_reference": "En GPM Variance seule, la ligne « Implantologie » ne prévoit rien (« - »). Le forfait existe seulement à partir de GPM Variance + : 200 € par implant en Variance +, 400 € en Excellence, 600 € en Excellence +, limité à 3 implants toutes les deux années civiles et par assuré (Référence et Variance : « - »). Un adhérent en Variance peut souscrire les renforts correspondant à GPM Variance + ; le renfort Dentaire vise toutes les prestations dentaires et ses montants se substituent à ceux de la formule (ils ne s'ajoutent pas) : avec ce renfort, il aurait donc 200 € par implant, dans la limite de 3 implants sur deux années civiles. La souscription d'un renfort est possible à tout moment mais soumise aux mêmes conditions d'acceptation (et de limite d'âge s'il y a lieu) qu'une adhésion nouvelle, et les règles de prise d'effet et délais de carence de l'article 5 § 3-B s'appliquent sur le complément. Le remboursement reste dans la limite des frais réels restant à charge. Vérifier sur le certificat d'adhésion la formule et les renforts réellement souscrits.",
+  "sources": [
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Implantologie - Par implant - Limité à 3 implants toutes les deux années civiles et par assuré - - 200 € 400 € 600 €"
+   },
+   {
+    "page": 23,
+    "doc": "cg",
+    "citation": "Implantologie : pour GPM VARIANCE +, GPM EXCELLENCE et GPM EXCELLENCE+, les prestations relatives à l’implantologie sont exprimées par implant et limitées à trois implants toutes les deux années civiles par assuré."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Deux renforts correspondant à GPM VARIANCE + peuvent donc être souscrits en complément de GPM VARIANCE"
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "En cas de souscription de renforts, les prestations de ces derniers se substituent à celles de la Formule souscrite et ne s’y ajoutent pas."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Pour le Dentaire : toutes les prestations."
+   },
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "Une demande d’augmentation de garantie (passage à une garantie supérieure ou, le cas échéant, souscription d’un renfort - y compris en cas de remplacement d’un renfort par un autre) est possible à tout moment ; elle est toutefois soumise aux mêmes conditions de limite d’âge (si tel est le cas) et d’acceptation qu’une adhésion nouvelle. Les règles de prise d’effet des garanties, et notamment les délais de carence, visés à l’article 5 § 3-B sont applicables sur le complément."
+   },
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "s’entendent dans la limite des frais réels restant à la charge de l’assuré"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "theme": "Tableau des garanties - optique adulte",
+  "question": "Adhérent en GPM Excellence, 52 ans, il veut des verres progressifs (hors 100 % Santé) avec une monture à 250 €. Combien peut-il être remboursé et quand pourra-t-il renouveler ?",
+  "reponse_reference": "En classe B (tarif libre), le remboursement est un forfait par équipement (deux verres + une monture) incluant le remboursement de la Sécurité sociale. En GPM Excellence : 300 € pour un équipement à verres simples, 500 € à verres complexes, 550 € à verres hypercomplexes, dont 100 € maximum pour la monture. Des verres progressifs sont « complexes » ou « hyper-complexes » selon la correction : par exemple, progressifs sphériques dont la sphère est comprise entre - 4,00 et + 4,00 dioptries = complexes ; hors de cette zone = hyper-complexes (voir les définitions de l'annexe). La prise en charge est conditionnée à la validation de la facture au regard du degré de correction. La monture n'est donc remboursée que dans la limite de 100 € à l'intérieur du forfait global. Si les deux verres sont de complexité différente dans la même classe (ex. un verre complexe + un verre hypercomplexe, « verres hybrides »), le forfait est la somme des deux forfaits correspondants divisée par deux. Les prestations d'adaptation et le supplément filtre ne sont pas inclus dans le plafond. Renouvellement : pour un adulte, au terme d'une période minimale de deux ans après la dernière prise en charge d'un équipement ; par dérogation, un an en cas de dégradation des performances oculaires dans les cas listés (variation de sphère ou cylindre d'au moins 0,5 dioptrie d'un verre, etc.). Le montant net versé par AGMF ne peut pas être chiffré sans connaître la part Sécurité sociale (le forfait l'inclut).",
+  "sources": [
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Équipement verres simples (forfait par équipement incluant le remboursement de la Sécurité sociale) 100 % BRSS 110 € 200 € 300 € 420 €"
+   },
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Équipement verres complexes (forfait par équipement incluant le remboursement de la Sécurité sociale) 100 % BRSS 210 € 350 € 500 € 700 €"
+   },
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Équipement verres hypercomplexes (forfait par équipement incluant le remboursement de la Sécurité sociale) 100 % BRSS 260 € 400 € 550 € 800 €"
+   },
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Dont forfait maximum pour la monture 100 % BRSS 75 € 100 € 100 € 100 €"
+   },
+   {
+    "page": 21,
+    "doc": "cg",
+    "citation": "Verres multifocaux ou progressifs sphériques dont la sphère est comprise entre - 4,00 et + 4,00 dioptries ;"
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Verres multifocaux ou progressifs sphériques dont la sphère est hors zone de-4,00 à + 4,00 dioptries ;"
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "La prise en charge est conditionnée par une validation de la facture au regard du degré de correction et des caractéristiques des verres."
+   },
+   {
+    "page": 23,
+    "doc": "cg",
+    "citation": "Les plafonds intègrent la prise en charge des montures au sein du remboursement de l’équipement global, dans la limite de 100% de la BRSS pour GPM REFERENCE, de 75 € pour GPM VARIANCE, et de 100 € pour GPM VARIANCE +, GPM EXCELLENCE et GPM EXCELLENCE +."
+   },
+   {
+    "page": 23,
+    "doc": "cg",
+    "citation": "Les plafonds n’incluent pas les tarifs de responsabilité de la prestation d’appairage pour des verres de classe A d’indice de réfraction différents ainsi que le supplément pour les verres avec filtre et de la prestation d’adaptation de l’ordonnance médicale de verre correcteur réalisée par l’opticien."
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Pour les adultes et pour les enfants de 16 ans et plus, le renouvellement de la prise en charge d’un équipement (respectivement d’une monture et deux verres) est possible au terme d’une période minimale de deux ans après la dernière prise en charge d’un équipement."
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Par dérogation, le renouvellement anticipé de la prise en charge pour raison médicale d’un équipement est permis au terme d’une période minimale d’un an lorsqu’intervient une dégradation des performances oculaires dans au moins l’une des situations suivantes :"
+   },
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Le forfait est calculé sur la base de la somme des deux équipements correspondant aux deux verres divisés par deux."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "theme": "Tableau des garanties - chambre particulière (piège : dépend du renfort)",
+  "question": "Mon client est en GPM Variance « avec un renfort », m'a-t-il dit. Il va être hospitalisé 12 jours en clinique en chambre particulière. Combien par jour ? Et si c'était pour un accouchement de sa femme ?",
+  "reponse_reference": "Cela dépend du renfort réellement souscrit : à vérifier sur le certificat d'adhésion. Chambre particulière, par jour : GPM Variance 40 €, Variance + 60 €, Excellence 75 €, Excellence + 120 € (Référence : rien). Un adhérent en Variance ne peut souscrire que les renforts correspondant à Variance + (pas ceux d'Excellence). Si son renfort est le renfort Hospitalisation, la chambre particulière passe au montant Variance +, soit 60 € par jour ; si son renfort porte sur un autre poste (soins courants, optique, dentaire), il reste à 40 €. Limite : 90 jours par année civile et par assuré ; exclue en établissement de soins de longue durée et ex-section de cure médicale. Pour la chambre particulière maternité, les montants sont les mêmes par formule (40 € en Variance), avec la même limite de 90 jours, MAIS le renfort Hospitalisation ne vise pas la catégorie « Maternité » : en Variance + renfort, la chambre maternité reste à 40 €. Toujours dans la limite des frais réels.",
+  "sources": [
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "Chambre particulière - Par jour - Max 90 jours par année civile et par assuré, pour les hospitalisations ou séjours en établissements ou unités de soins de suite et de réadaptation, établissements thermaux, établissements ou unités psychiatriques, de lutte contre les maladies mentales et contre l’alcoolisme (sauf hébergement en établissement de soins de longue durée y compris en ex-section de cure médicale non pris en charge) - 40 € 60 € 75 € 120 €"
+   },
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "Chambre particulière maternité - Par jour - Max 90 jours par année civile et par assuré - 40 € 60 € 75 € 120 €"
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Le membre participant peut uniquement souscrire deux renforts correspondant à la Formule directement supérieure à sa Formule de base."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Ceux-ci correspondent respectivement aux montants prévus par GPM VARIANCE + et GPM EXCELLENCE."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Pour l’Hospitalisation : toutes les prestations sauf celles de la catégorie « Maternité »."
+   },
+   {
+    "page": 19,
+    "doc": "cg",
+    "citation": "Prise en charge de la chambre particulière : limitée à 90 jours par année civile et par assuré"
+   },
+   {
+    "page": 19,
+    "doc": "cg",
+    "citation": "Ces limites s’appliquent également pour la catégorie « chambre particulière maternité »."
+   },
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "la nature et le montant ou niveau des Formules de garanties et options souscrites,"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "theme": "Tableau des garanties - ostéopathie",
+  "question": "Un adhérent en GPM Variance a fait 5 séances d'ostéopathe cette année. Combien va-t-il toucher ?",
+  "reponse_reference": "Rien en GPM Variance : la ligne « Actes d'ostéopathie, de chiropraxie et de podologie non acceptés par la Sécurité Sociale » est à « - » pour Référence et Variance. Montants par séance : Variance + 25 €, Excellence 45 €, Excellence + 60 €. Limite : 3 séances par année civile et par assuré ; sur 5 séances, 3 au maximum peuvent être prises en charge (dans une formule qui couvre l'ostéopathie). Si l'adhérent a souscrit le renfort Soins courants correspondant à Variance +, ce renfort vise toutes les prestations de frais médicaux courants sauf cures thermales, dépistage et prévention et forfait maladie grave/coup dur : il aurait alors 25 € par séance, 3 séances maximum. Toujours dans la limite des frais réels. Vérifier formule et renfort sur le certificat.",
+  "sources": [
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Actes d’ostéopathie, de chiropraxie et de podologie non acceptés par la Sécurité Sociale - Par séance - Limité à 3 séances par année civile et par assuré - - 25 € 45 € 60 €"
+   },
+   {
+    "page": 19,
+    "doc": "cg",
+    "citation": "Pour la catégorie « actes d’ostéopathie, de chiropractie et de podologie non acceptés par la Sécurité Sociale » : le forfait est exprimé par séance dans la limite de trois séances par année civile et par assuré."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Pour les Frais médicaux courants : toutes les prestations sauf la catégorie « Cures thermales », « Dépistage et Prévention » et « Forfait Maladie Grave/coup dur »."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "En cas de souscription de renforts, les prestations de ces derniers se substituent à celles de la Formule souscrite et ne s’y ajoutent pas."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "theme": "Tableau des garanties - aides auditives (ayant droit ascendant)",
+  "question": "Médecin libéral de 50 ans en GPM Excellence +. Son père, 79 ans, vit chez lui. Peut-il l'assurer et combien seraient remboursés des appareils auditifs classe II ?",
+  "reponse_reference": "Oui sous conditions : peut être ayant droit l'ascendant du membre participant dont la résidence fiscale est celle du membre participant ; il doit aussi relever d'un régime obligatoire français et disposer d'un NIR définitif (ou être ayant droit d'un assuré social), et ne pas bénéficier de l'AME ou de la C2S. L'ayant droit a le même niveau de couverture que le membre participant. La limite d'âge (moins de 67 ans pour Excellence et Excellence +) concerne le membre participant, pas l'ayant droit. Aides auditives classe II (tarif libre), en Excellence + : 1 700 € par aide auditive, forfait incluant le remboursement de la Sécurité sociale (Référence 100 % BRSS, Variance 600 €, Variance + 800 €, Excellence 1 200 €). Une aide auditive par oreille par période de 4 ans (date de facturation), le délai courant séparément pour chaque oreille. Le plafond n'inclut pas le ticket modérateur des consommables, piles ou accessoires ; les consommables acceptés par la Sécurité sociale sont à 400 % BRSS en Excellence +. Classe I (100 % Santé) : 100 % des frais réels dans la limite des prix limites de vente.",
+  "sources": [
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "et l’ascendant, le descendant, le collatéral jusqu’au 3ème degré ou l’allié au même degré du membre participant, dont la résidence fiscale est celle du membre participant."
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "L’affiliation des ayants droit leur ouvre droit au même niveau de couverture que celle à laquelle adhère le membre participant."
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "soit relever, à titre personnel, d’un régime obligatoire d’assurance- maladie français et disposer d’un numéro de Sécurité sociale (NIR) définitif,"
+   },
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "Le cas échéant, des conditions d’âge à l’adhésion sont applicables pour certaines Formules de garanties. Elles concernent le membre participant et sont précisées dans l’annexe y afférente."
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "âgés de moins de 67 ans au jour de l’adhésion pour les Formules GPM EXCELLENCE et GPM EXCELLENCE +."
+   },
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Une aide auditive par oreille par période de 4 ans (date de facturation). Forfait incluant le remboursement de la sécurité sociale."
+   },
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Aides auditives - classe II Tarif libre 100% BRSS 600 € 800 € 1 200 € 1 700 €"
+   },
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Consommables acceptés par la Sécurité Sociale 100% BRSS 150% BRSS 200% BRSS 300% BRSS 400% BRSS"
+   },
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Aides auditives - classe I Équipements 100 % santé* 100% des frais réels dans la limite des prix limites de vente"
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Le plafond n’inclut pas les prestations annexes à l’aide auditive telles que le ticket modérateur des consommables, des piles ou des accessoires."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Le délai tient compte des quatre années antérieures et court séparément pour chacun des équipements correspondant à chaque oreille."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "theme": "Tableau des garanties - orthodontie (piège : montant non calculable)",
+  "question": "Sa fille de 12 ans commence un traitement d'orthodontie accepté par la Sécurité sociale. Il est en GPM Variance. Combien va-t-il toucher en euros par semestre ?",
+  "reponse_reference": "Le montant en euros ne peut pas être calculé avec la notice : la garantie est exprimée en pourcentage de la BRSS (base de remboursement de la Sécurité sociale), remboursement de la Sécurité sociale inclus, dans la limite des frais réels, et la notice ne donne pas la BRSS de l'acte. Taux pour l'orthodontie acceptée par la Sécurité sociale : Variance 200 % BRSS (Référence 100 %, Variance + 300 %, Excellence 400 %, Excellence + 500 %), dans la limite de 6 semestres par assuré pour l'ensemble des traitements. Avec un renfort Dentaire (montants Variance +), ce serait 300 % BRSS. Pour information, l'orthodontie NON acceptée par la Sécurité sociale n'est pas couverte en Variance (« - ») ; à partir de Variance + c'est un forfait par semestre (300 € / 600 € / 1 000 €), limité à 2 semestres et une fois par assuré dans la vie du contrat, versé après un délai de 12 mois suivant la prise d'effet de l'adhésion.",
+  "sources": [
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "Garanties exprimées en pourcentage de la base de remboursement de la Sécurité Sociale (BRSS) incluant le remboursement de celle-ci dans la limite des frais réels."
+   },
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Orthodontie acceptée par la Sécurité Sociale dans la limite de 6 semestres par assuré pour l’ensemble des traitements 100 % BRSS 200 % BRSS 300 % BRSS 400 % BRSS 500 % BRSS"
+   },
+   {
+    "page": 27,
+    "doc": "cg",
+    "citation": "Orthodontie non acceptée par la Sécurité Sociale - Par semestre - Dans la limite de 2 semestres par assuré pour l’ensemble des traitements - Une fois par assuré dans la vie du contrat - - 300 € 600 € 1 000 €"
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Orthodontie non acceptée par la Sécurité sociale : le forfait est versé après un délai de 12 mois suivant la prise d’effet de l’adhésion."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "theme": "Tableau des garanties - ce qui n'est jamais remboursé",
+  "question": "Un prospect me demande ce que la complémentaire ne lui remboursera jamais, quelle que soit la formule. Et ses soins faits à l'étranger pendant ses vacances ?",
+  "reponse_reference": "Au titre du contrat responsable, le contrat ne prend jamais en charge : les participations forfaitaires, les franchises médicales (sur les médicaments, les actes d'auxiliaires médicaux et les transports), la minoration liée au refus du transport partagé (art. L322-5), la modulation de participation en cas de refus d'accès au dossier médical personnel, la majoration du ticket modérateur hors parcours de soins et les dépassements d'honoraires autorisés hors parcours de soins. Plus largement, sauf disposition contraire de l'annexe (forfaits prévus au tableau pour des actes non remboursés : ostéopathie, implants, lentilles, etc.), sont exclus tous les actes non pris en charge par les régimes obligatoires. Les sommes obligatoirement laissées à la charge de l'assuré au titre du contrat responsable ne sont pas remboursées, et les prestations ne peuvent dépasser les frais réels restant à charge. Soins à l'étranger : pris en charge à condition que le régime obligatoire français de l'assuré les prenne en charge. (Les frais médicaux à l'étranger relevant de l'assistance Filassistance obéissent à leurs propres règles.)",
+  "sources": [
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "À ce titre, le contrat ne prend pas en charge les participations forfaitaires, les franchises médicales (sur les médicaments, les actes effectués par un auxiliaire médical et sur les transports), la minoration prévue au deuxième alinéa de l’article L322-5 du Code de la Sécurité sociale, la modulation de participation applicable en cas de refus d’autorisation du patient au professionnel de santé d’accéder à son dossier médical personnel ou de le compléter, la majoration du ticket modérateur hors parcours de soins ainsi que les dépassements d’honoraires autorisés hors parcours de soins."
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "Sauf dispositions expresses contraires stipulées dans l’annexe afférente à la Formule de garanties, sont exclus de la garantie tous les actes non pris en charge par les régimes obligatoires d’assurance- maladie français."
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "AGMF Prévoyance prend en charge les actes et soins de santé engagés à l’étranger, à condition que le régime d’assurance maladie obligatoire français du membre participant ou de son ayant droit les prenne en charge."
+   },
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "Toutefois, les sommes obligatoirement laissées à sa charge, conformément aux règles du « contrat responsable », ne lui sont pas remboursées."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "theme": "Tableau Étudiants - optique et chirurgie réfractive",
+  "question": "Étudiante en pharmacie, en GPM Variance Étudiants. Elle veut changer ses lunettes (verres simples) et envisage une chirurgie de la myopie. Qu'est-ce qui est prévu ?",
+  "reponse_reference": "Lunettes (classe B, tarif libre), verres simples : en Variance Étudiants, forfait de 110 € par équipement incluant le remboursement de la Sécurité sociale, dont 75 € maximum pour la monture (Référence Étudiants : 100 % BRSS ; Variance + Étudiants : 200 € dont 100 € de monture). Un équipement (verres + monture) tous les 2 ans par assuré, sauf enfants de moins de 16 ans et cas d'évolution de la vue. Équipements 100 % Santé (classe A) : 100 % des frais réels dans la limite des prix limites de vente. Chirurgie réfractive : rien en Variance Étudiants (« - »), ni en Référence Étudiants. Seule GPM Variance + Étudiants prévoit 300 € par œil, par année civile et par assuré. Le tableau Étudiants n'indique ni conditions de changement de formule ni délai de carence pour ce poste : à vérifier auprès de la gestion avant de conseiller un changement.",
+  "sources": [
+   {
+    "page": 2,
+    "doc": "etu",
+    "citation": "Équipement verres simples (forfait par équipement incluant le remboursement de la Sécurité Sociale) 100 % BRSS 110 € 200 €"
+   },
+   {
+    "page": 2,
+    "doc": "etu",
+    "citation": "Dont forfait maximum pour la monture 100 % BRSS 75 € 100 €"
+   },
+   {
+    "page": 2,
+    "doc": "etu",
+    "citation": "Un équipement (verres + monture) tous les 2 ans par assuré (sauf pour les enfants de moins de 16 ans et les cas d’évolution de la vue)"
+   },
+   {
+    "page": 2,
+    "doc": "etu",
+    "citation": "Équipements 100 % santé* - classe A : 100% des frais réels dans la limite des prix limites de vente"
+   },
+   {
+    "page": 2,
+    "doc": "etu",
+    "citation": "Chirurgie réfractive - Par oeil, par année civile et par assuré - - 300 €"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "theme": "Tableau Étudiants - aides auditives",
+  "question": "Un étudiant en médecine malentendant hésite entre les trois formules Étudiants. Combien pour une aide auditive classe II dans chacune ?",
+  "reponse_reference": "Aides auditives classe II (tarif libre), forfait incluant le remboursement de la Sécurité sociale : GPM Référence Étudiants 400 €, GPM Variance Étudiants 500 €, GPM Variance + Étudiants 600 €. Une aide auditive par oreille par période de 4 ans (date de facturation). Classe I (100 % Santé) : 100 % des frais réels dans la limite des prix limites de vente, dans les trois formules. Attention à ne pas confondre avec la Nouvelle Offre Madelin, où GPM Référence est à 100 % BRSS pour la classe II. Le tableau Étudiants ne contient pas de ligne « consommables ».",
+  "sources": [
+   {
+    "page": 1,
+    "doc": "etu",
+    "citation": "Aides auditives - classe II Tarif libre 400 € 500 € 600 €"
+   },
+   {
+    "page": 1,
+    "doc": "etu",
+    "citation": "Une aide auditive par oreille par période de 4 ans (date de facturation). Forfait incluant le remboursement de la sécurité sociale."
+   },
+   {
+    "page": 1,
+    "doc": "etu",
+    "citation": "Aides auditives - classe I Équipements 100 % santé* 100% des frais réels dans la limite des prix limites de vente"
+   },
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Aides auditives - classe II Tarif libre 100% BRSS 600 € 800 € 1 200 € 1 700 €"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "theme": "Tableau Étudiants - éligibilité d'un interne (piège : non dit)",
+  "question": "J'ai un interne de 28 ans. Peut-il prendre une formule GPM Étudiants, ou doit-il aller sur la Nouvelle Offre Madelin ? Y a-t-il une limite d'âge pour les Étudiants ?",
+  "reponse_reference": "Les documents ne le disent pas. Le tableau des garanties GPM Étudiants ne contient que des niveaux de prestations : aucune condition d'adhésion (âge, statut d'étudiant ou d'interne, durée) n'y figure, et la notice Madelin ne traite pas des formules Étudiants. Il faut vérifier les conditions d'adhésion de la gamme Étudiants auprès de GPM. Pour la Nouvelle Offre Madelin : l'adhésion est réservée aux travailleurs non salariés non agricoles membres de l'ARPAG, affiliés à un régime obligatoire français de TNS, disposant d'un NIR définitif, à jour de leurs cotisations, résidant en France métropolitaine, DOM, Saint-Martin ou Saint-Barthélemy. Pas de limite d'âge pour Référence, Variance et Variance + ; moins de 67 ans au jour de l'adhésion pour Excellence et Excellence +. La notice ne dit pas si un interne remplit la condition de TNS : à vérifier selon son statut réel.",
+  "sources": [
+   {
+    "page": 1,
+    "doc": "etu",
+    "citation": "On entend par assuré : membre participant et ses ayants droit assurés au contrat."
+   },
+   {
+    "page": 2,
+    "doc": "cg",
+    "citation": "L’adhésion au contrat de prévoyance collective à adhésion facultative AGMF/GPM SANTÉ « Madelin » conclu entre l’Association souscriptrice « ARPAG » et, l’organisme assureur « AGMF Prévoyance », est réservée aux travailleurs non-salariés non agricoles."
+   },
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "affiliées à un régime obligatoire français de travailleurs non-salariés non agricoles de Sécurité Sociale et disposant d’un numéro de Sécurité sociale (NIR) définitif,"
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "sans limitation d’âge pour les Formules GPM RÉFÉRENCE, GPM VARIANCE et GPM VARIANCE + ;"
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "âgés de moins de 67 ans au jour de l’adhésion pour les Formules GPM EXCELLENCE et GPM EXCELLENCE +."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "theme": "Adhésion - ayants droit et cotisation enfants",
+  "question": "Médecin généraliste libéral (TNS), marié, sa femme a sa propre Sécurité sociale, ils ont 4 enfants fiscalement à charge. Qui peut-il assurer, avec quels justificatifs, et combien de cotisations enfants paiera-t-il ?",
+  "reponse_reference": "Peuvent être ayants droit : le conjoint (à défaut concubin ou partenaire de PACS) ressortissant en propre d'un régime obligatoire français avec NIR définitif ; les enfants à charge au sens fiscal (ou ceux du conjoint à sa charge au sens fiscal) ; et certains ascendants, descendants, collatéraux ou alliés jusqu'au 3e degré ayant la même résidence fiscale. Les bénéficiaires de l'AME ou de la C2S ne peuvent pas adhérer. Le conjoint justifie de sa qualité par copie du livret de famille (ou attestation de concubinage, ou justificatif de PACS). Tous les ayants droit ont le même niveau de couverture que le membre participant. Cotisations : si le membre participant assure tous les enfants, la cotisation du troisième enfant est réduite de moitié et les enfants à partir du quatrième sont dispensés de cotisation. Il doit justifier chaque année de la situation fiscale de ses enfants. Le montant des cotisations lui-même n'est pas dans la notice (il figure sur le certificat d'adhésion / l'appel de cotisation).",
+  "sources": [
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "son conjoint, à défaut son concubin ou son partenaire lié par un pacte civil de solidarité (PACS), qui est ressortissant en propre d’un régime obligatoire français de Sécurité Sociale et disposant d’un numéro de Sécurité sociale (NIR) définitif."
+   },
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "Il doit justifier de sa qualité en produisant, selon le cas, une copie de son livret de famille"
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "ses enfants à charge au sens fiscal ou les enfants de son conjoint, concubin ou partenaire de PACS à la charge de ce dernier au sens fiscal (articles 196 et 196 B du Code Général des Impôts),"
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "L’affiliation des ayants droit leur ouvre droit au même niveau de couverture que celle à laquelle adhère le membre participant."
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "Si le membre participant assure tous les enfants tels que définis à l’article 2 de la notice d’information « Madelin » Nouvelle Offre, la cotisation pour le troisième enfant est réduite de moitié. Les enfants à partir du quatrième sont dispensés du paiement des cotisations."
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "Le membre participant doit justifier chaque année de la situation fiscale de ses enfants."
+   },
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "Ne peuvent adhérer au présent contrat, les personnes bénéficiaires de l'Aide Médicale de l’Etat (AME) et de la Complémentaire Santé Solidaire (C2S)."
+   },
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "le taux, l’assiette ou le montant des cotisations incluant, s’il y a lieu, les taxes, conformément à la réglementation en vigueur, ainsi que leur périodicité de paiement,"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "theme": "Adhésion - délais de carence",
+  "question": "Mon client quitte sa mutuelle actuelle pour la Nouvelle Offre. Y a-t-il des délais de carence, et peut-on les supprimer ?",
+  "reponse_reference": "Principe : sont pris en charge, dès la date d'effet de l'adhésion indiquée sur le certificat (sous réserve du délai de renonciation), les soins prescrits ET réalisés à compter de cette date ; la date des soins est celle du décompte Sécurité sociale ou, à défaut, de la facture. Carences prévues par l'annexe : 12 mois après la prise d'effet de l'adhésion pour l'allocation naissance ou adoption, pour le forfait implants oculaires non pris en charge par la Sécurité sociale et pour le forfait orthodontie non acceptée par la Sécurité sociale. Suppression possible : pour tout assuré justifiant d'une affiliation à une complémentaire santé résiliée de son fait moins de trente jours avant sa demande d'adhésion, offrant une garantie équivalente ou supérieure sur ce poste. Il fournit un certificat de l'ancien assureur précisant la date de radiation volontaire et le tableau de garanties. La non-application de la carence est indiquée sur le certificat d'adhésion. En cas d'augmentation de garantie ultérieure, les carences s'appliquent sur le complément.",
+  "sources": [
+   {
+    "page": 7,
+    "doc": "cg",
+    "citation": "A/ Sont seuls pris en charge, sous réserve du délai de renonciation prévu à l’article 2.3, dès la date de prise d’effet de l’adhésion mentionnée dans le certificat d’adhésion, les soins prescrits et réalisés à compter de cette date."
+   },
+   {
+    "page": 7,
+    "doc": "cg",
+    "citation": "La date des soins est celle figurant sur le décompte de la Sécurité Sociale, ou, à défaut, sur la facture du praticien de santé."
+   },
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "l’allocation naissance ou adoption est versée pour tout évènement assuré intervenant après un délai de douze mois suivant la prise d’effet de l’adhésion,"
+   },
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "s’agissant des implants oculaires non pris en charge par la Sécurité sociale le forfait est versé après un délai de 12 mois suivant la prise d’effet de l’adhésion,"
+   },
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "s’agissant de l’orthodontie non acceptée par la Sécurité sociale le forfait est versé après un délai de 12 mois suivant la prise d’effet de l’adhésion."
+   },
+   {
+    "page": 7,
+    "doc": "cg",
+    "citation": "C/ Le(s) délai(s) de carence prévu(s) dans l’annexe propre à la Formule de garanties peu(ven)t être supprimé(s) pour tout assuré pouvant justifier d’une affiliation résiliée de son fait moins de trente jours avant sa demande d’adhésion au présent contrat, à un régime d’assurance complémentaire santé offrant une garantie équivalente ou supérieure sur ce poste."
+   },
+   {
+    "page": 7,
+    "doc": "cg",
+    "citation": "L’assuré justifie de cette couverture par la production d’un certificat établi par son ancien assureur précisant la date de la radiation volontaire, et du tableau de garanties afférent. La non-application du délai de carence est précisée dans le certificat d’adhésion."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "theme": "Changement de formule - augmentation et limite d'âge",
+  "question": "Un médecin de 68 ans, adhérent en GPM Variance depuis 10 ans, veut monter en GPM Excellence. C'est possible ? Sinon quelles options ?",
+  "reponse_reference": "Une augmentation de garantie est possible à tout moment, mais elle est soumise aux mêmes conditions de limite d'âge et d'acceptation qu'une adhésion nouvelle. Or GPM Excellence et Excellence + sont réservées aux membres participants âgés de moins de 67 ans au jour de l'adhésion : à 68 ans, le passage en Excellence n'est donc pas possible selon le texte. Options : passer en GPM Variance + (sans limitation d'âge), ou ajouter à sa Variance les renforts correspondant à Variance + (il ne peut souscrire que des renforts de la formule directement supérieure, au maximum deux). Point à faire confirmer par la gestion : si, après passage en Variance +, il voulait les renforts correspondant à Excellence, le texte ne dit pas clairement si la limite d'âge d'Excellence s'applique au renfort (« limite d'âge (si tel est le cas) »). Dans tous les cas, la demande se fait par écrit et les délais de carence de l'article 5 § 3-B s'appliquent sur le complément.",
+  "sources": [
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "Une demande d’augmentation de garantie (passage à une garantie supérieure ou, le cas échéant, souscription d’un renfort - y compris en cas de remplacement d’un renfort par un autre) est possible à tout moment ; elle est toutefois soumise aux mêmes conditions de limite d’âge (si tel est le cas) et d’acceptation qu’une adhésion nouvelle."
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "âgés de moins de 67 ans au jour de l’adhésion pour les Formules GPM EXCELLENCE et GPM EXCELLENCE +."
+   },
+   {
+    "page": 17,
+    "doc": "cg",
+    "citation": "sans limitation d’âge pour les Formules GPM RÉFÉRENCE, GPM VARIANCE et GPM VARIANCE + ;"
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Le membre participant peut uniquement souscrire deux renforts correspondant à la Formule directement supérieure à sa Formule de base. Au-delà, le membre participant doit souscrire la Formule supérieure."
+   },
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "Le membre participant peut demander un aménagement de ses garanties, sous réserve d’en formuler la demande par écrit et dans la limite des options ou des renforts offerts par la Formule de garanties à laquelle il a adhéré"
+   },
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "Les règles de prise d’effet des garanties, et notamment les délais de carence, visés à l’article 5 § 3-B sont applicables sur le complément."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "theme": "Changement de formule - diminution",
+  "question": "Adhérente en GPM Excellence + depuis le 1er mars 2025. Elle divorce cette année (2026) et veut descendre en GPM Variance pour faire des économies. À partir de quand ?",
+  "reponse_reference": "Règle générale de l'annexe : une diminution de garantie ne peut prendre effet au plus tôt qu'au 1er janvier suivant le deuxième anniversaire de l'adhésion. Ici, deuxième anniversaire au 1er mars 2027, donc diminution au plus tôt au 1er janvier 2028. Exception : si la demande est justifiée par un changement de situation de famille — la liste comprend perte de la qualité d'enfant à charge, décès d'un enfant, mariage, PACS, divorce, séparation — la diminution prend effet au 31 décembre de l'année en cours (ici le 31 décembre 2026). La demande doit être faite par écrit. Il faudra justifier du divorce. Le texte dit « 31 décembre » (et non 1er janvier) : formulation à faire confirmer par la gestion si la date exacte importe.",
+  "sources": [
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "Par dérogation à l’article 8 de la notice d’information « Madelin » Nouvelle Offre, une diminution de garantie ne peut prendre effet au plus tôt qu’au 1er janvier suivant le deuxième anniversaire de l’adhésion à l’une des Formules sauf si la demande est justifiée par un changement de situation de famille (perte de la qualité d’enfant à charge, décès d’un enfant, mariage, PACS, divorce, séparation). Dans ce cas, la diminution de garantie prend alors effet au 31 décembre de l’année en cours."
+   },
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "La diminution de garantie (passage à une garantie inférieure ou suppression de tout ou partie des renforts) ne peut prendre effet qu’au 1er janvier de chaque année et dans les conditions fixées dans l’annexe correspondant à la Formule de garanties choisie."
+   },
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "sous réserve d’en formuler la demande par écrit"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "theme": "Résiliation par l'adhérent",
+  "question": "Un adhérent dont le contrat a pris effet le 1er mai 2025 veut partir à la concurrence maintenant (décembre 2026). Comment et quand ?",
+  "reponse_reference": "Il peut dénoncer son adhésion : à l'échéance (demande avant le 31 octobre pour un effet au 31 décembre suivant), ou de façon infra-annuelle après expiration d'un délai d'un an à compter de la prise d'effet, sans frais ni pénalités. Son contrat ayant plus d'un an, la dénonciation infra-annuelle est possible : elle prend effet un mois après réception de la notification par l'organisme assureur. Notification au choix : lettre au siège, mail à gestion.des.contrats@gpm.fr ou tout autre support durable, déclaration au siège, acte extrajudiciaire, ou par le même mode de communication à distance si le contrat a été conclu ainsi. Une confirmation écrite de réception lui est adressée. Ce droit appartient au membre participant seul, pas aux ayants droit. Effets : plus de prestations pour les frais postérieurs ; en infra-annuel il ne doit que la cotisation jusqu'à la date d'effet, le solde est remboursé sous trente jours. Il doit cesser d'utiliser sa carte tiers payant et la restituer. La cotisation prévention, elle, n'est pas proratisable.",
+  "sources": [
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "A l’échéance : avant le 31 octobre pour une prise d’effet au 31 décembre suivant,"
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "De façon infra-annuelle : après expiration d’un délai d’un an à compter de la prise d’effet du contrat pour lequel la demande de dénonciation est formulée, sans frais ni pénalités."
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "La dénonciation de l’adhésion prend effet un mois après que l’organisme assureur en a reçu notification par le membre participant."
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "Ce droit de dénonciation appartient au membre participant, à l’exclusion de ses ayants droit ou des tiers."
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "Soit par lettre adressée au siège social de l’Assureur, par mail à l’adresse gestion.des.contrats@gpm.fr ou tout autre support durable ;"
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "Lorsque l’adhésion est dénoncée de façon infra annuelle, le membre participant n’est redevable que de la partie de cotisation correspondant à la période pendant laquelle le risque est couvert, cette période étant calculée jusqu’à la date d’effet de la dénonciation. L’organisme assureur est tenu de rembourser, le cas échéant, le solde au membre participant dans un délai de trente jours à compter de la date d’effet de la dénonciation."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "En cas de radiation d’un ayant droit ou en cas de dénonciation ou de résiliation de l’adhésion, le membre participant s’engage à ne plus utiliser sa carte et à la restituer à l’organisme assureur."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "La cotisation est prélevée une fois par an pour toute l’année civile, elle est non proratisable"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "theme": "Renonciation après démarchage",
+  "question": "J'ai fait signer un bulletin à un kiné libéral à son cabinet il y a 5 jours. Il veut renoncer. Entre-temps il a déjà eu une consultation remboursée. Que lui dire ?",
+  "reponse_reference": "Adhésion après démarchage à son lieu de travail (même à sa demande) : faculté de renonciation de quatorze jours calendaires révolus à compter du jour de la signature du bulletin, sans motif ni pénalité, obligatoirement par lettre recommandée ou envoi recommandé électronique avec avis de réception, selon le modèle joint. Le délai expire le dernier jour à 24 heures et n'est pas prorogé en cas de samedi, dimanche ou jour férié. Effet : résiliation à compter de la réception du courrier ; l'assureur garde la quote-part de cotisation correspondant à la période couverte et rembourse le solde au plus tard dans les 30 jours. MAIS : dès lors qu'il a connaissance d'un sinistre mettant en jeu la garantie, il ne peut plus exercer ce droit de renonciation. La notice ne définit pas « sinistre » pour un remboursement santé : si la consultation remboursée est considérée comme un sinistre, la renonciation n'est plus possible. À faire trancher par la gestion. (En vente à distance, le délai de 14 jours court à compter de la prise d'effet de l'adhésion, règles différentes.)",
+  "sources": [
+   {
+    "page": 6,
+    "doc": "cg",
+    "citation": "Lorsque le membre participant adhère au contrat après avoir fait l’objet d’un démarchage à son domicile, à sa résidence ou à son lieu de travail, même à sa demande, il dispose de la faculté d’y renoncer pendant le délai de quatorze jours calendaires révolus à compter du jour de la signature du bulletin d’adhésion, sans avoir à justifier de motif ni à supporter de pénalités."
+   },
+   {
+    "page": 6,
+    "doc": "cg",
+    "citation": "Cette renonciation doit être effectuée obligatoirement par lettre recommandée ou par envoi recommandé électronique avec demande d’avis de réception selon le modèle joint au présent contrat."
+   },
+   {
+    "page": 6,
+    "doc": "cg",
+    "citation": "Dès lors qu’il a connaissance d’un sinistre mettant en jeu la garantie du contrat, le membre participant ne peut plus exercer ce droit de renonciation."
+   },
+   {
+    "page": 6,
+    "doc": "cg",
+    "citation": "L’exercice du droit de renonciation dans le délai prévu ci-dessus entraîne la résiliation de l’adhésion au présent contrat à compter de la date de réception, par l’organisme assureur, de la lettre recommandée ou de l’envoi recommandé électronique."
+   },
+   {
+    "page": 7,
+    "doc": "cg",
+    "citation": "L’organisme assureur est tenu de rembourser le solde au plus tard dans les 30 jours suivant la date de fin d’adhésion."
+   },
+   {
+    "page": 6,
+    "doc": "cg",
+    "citation": "À compter de la date de prise d’effet de l’adhésion, l’adhérent dispose d’un délai de quatorze jours calendaires révolus pour renoncer à son adhésion"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "theme": "Cotisations - montant, paiement et impayés",
+  "question": "Combien coûte la formule Excellence pour un médecin de 45 ans ? Peut-il payer tous les mois ? Et s'il a un prélèvement rejeté ?",
+  "reponse_reference": "La notice ne donne aucun tarif : le montant figure sur le certificat d'adhésion et l'appel de cotisation. Elle précise seulement que la cotisation peut être révisée au renouvellement compte tenu de l'âge atteint (selon le tarif en vigueur) ou en cas de modification du tarif, et qu'une hausse doit être uniforme pour tous les adhérents d'une même formule. La cotisation est annuelle et payable d'avance ; à sa demande, paiement fractionné semestriel, trimestriel ou mensuel, à condition d'opter pour le prélèvement automatique. Première cotisation : si elle n'est pas réglée dans les trente jours, l'adhésion est caduque. Ensuite, à défaut de paiement d'une cotisation ou fraction dans les dix jours de l'échéance, il peut être exclu : l'exclusion intervient quarante jours après la notification de la mise en demeure, sans faire obstacle aux prestations acquises pour la période cotisée.",
+  "sources": [
+   {
+    "page": 3,
+    "doc": "cg",
+    "citation": "le taux, l’assiette ou le montant des cotisations incluant, s’il y a lieu, les taxes, conformément à la réglementation en vigueur, ainsi que leur périodicité de paiement,"
+   },
+   {
+    "page": 12,
+    "doc": "cg",
+    "citation": "La cotisation peut être révisée lors du renouvellement annuel du contrat, compte tenu de l’âge atteint par l’assuré au regard des dispositions prévues par le tarif en vigueur"
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "Si l’organisme assureur décide de majorer les tarifs de l’une des Formules de garanties qu’il propose, la hausse devra être uniforme pour l’ensemble des membres participants ayant adhéré à la Formule de garanties concernée."
+   },
+   {
+    "page": 12,
+    "doc": "cg",
+    "citation": "La cotisation est annuelle. Elle peut toutefois donner lieu à la demande de l’adhérent et, sous réserve qu’il opte pour le prélèvement automatique, à un paiement fractionné, semestriel, trimestriel ou mensuel."
+   },
+   {
+    "page": 12,
+    "doc": "cg",
+    "citation": "Dans tous les cas, faute pour le membre participant d’avoir réglé le montant de la première cotisation dans les trente jours de la date de signature du bulletin d’adhésion, l’acceptation de l’adhésion est caduque et l’adhésion au contrat est de nul effet."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "À défaut de paiement d’une cotisation ou fraction de cotisation due dans les dix jours de son échéance, le membre participant peut être exclu du groupe."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "L’exclusion intervient dans un délai de quarante jours à compter de la notification de la mise en demeure par l’organisme assureur."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "L’exclusion ne peut faire obstacle, le cas échéant, au versement des prestations acquises en contrepartie des cotisations versées antérieurement par l’adhérent."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "theme": "Fin de garanties - perte du statut TNS ou départ à l'étranger",
+  "question": "Un médecin libéral adhérent devient salarié à temps plein à l'hôpital et change de régime d'assurance maladie. Que devient sa complémentaire ? Et s'il partait s'installer à l'étranger ?",
+  "reponse_reference": "Les garanties cessent pour lui et ses ayants droit lorsqu'il change de régime obligatoire en cours d'adhésion avec perte de la qualité de travailleur non salarié non agricole. Il doit déclarer ce changement : la notice prévoit trente jours (article 7.4) et, à l'article 4, une déclaration par lettre recommandée dans le délai d'un mois. Faute de déclaration, si le retard cause un préjudice, la déchéance des garanties peut être invoquée. En application de la loi Évin, l'assureur lui propose, à sa demande, d'adhérer à une formule correspondant aux garanties dont il bénéficiait, aux conditions tarifaires de sa catégorie. Point ambigu : l'article 8.4 prévoit aussi qu'un assuré changeant de régime obligatoire français peut demander à tout moment une modification de garantie sans carence ; articulation avec la cessation de l'article 7.4 à faire préciser par la gestion. Étranger : le membre participant ou l'ayant droit qui déménage à l'étranger, en Polynésie française ou en Nouvelle-Calédonie doit en informer l'assureur un mois avant ; les garanties cessent si l'assuré n'est plus ressortissant d'un régime français de Sécurité sociale. Il doit restituer sa carte tiers payant en cas de résiliation.",
+  "sources": [
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "lorsque l’assuré change de régime d’assurance-maladie obligatoire en cours d’adhésion, entraînant la perte de la qualité de travailleur non salarié non agricole,"
+   },
+   {
+    "page": 8,
+    "doc": "cg",
+    "citation": "lorsque l’assuré n’est plus ressortissant d’un régime français de Sécurité Sociale,"
+   },
+   {
+    "page": 9,
+    "doc": "cg",
+    "citation": "En cas de perte de la qualité de travailleur non salarié non agricole, l’assuré doit faire connaître à l’organisme assureur ce changement de situation dans les trente jours suivant sa survenance. Dans ce cas, en application de l’article 6 de la loi n°89-1009 du 31 décembre 1989, dite « loi Évin », l’organisme assureur propose à l’adhérent au présent contrat, qui lui en fera la demande, d’adhérer à une Formule de garanties correspondant aux garanties dont il bénéficiait avant cette résiliation, aux conditions tarifaires de la catégorie dont il relève."
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "Ces déclarations doivent parvenir à AGMF Prévoyance, par lettre recommandée, dans le délai d’un mois suivant la connaissance par le membre participant de la survenance de l’un de ces événements."
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "Si l’absence ou le retard de déclaration cause un préjudice à AGMF Prévoyance, elle pourra invoquer la déchéance des garanties et ne pas procéder au versement des prestations prévues."
+   },
+   {
+    "page": 10,
+    "doc": "cg",
+    "citation": "Un assuré changeant de régime obligatoire d’assurance-maladie français peut demander, à tout moment, une modification de sa garantie. Dans ce cas, les délais de carence, visés à l’article 5 § 3-B ne sont pas applicables"
+   },
+   {
+    "page": 4,
+    "doc": "cg",
+    "citation": "Le membre participant ou l’ayant droit déménageant à l’Étranger, en Polynésie française ou en Nouvelle-Calédonie a l’obligation d’en informer l’assureur dans un délai d’un mois avant son déménagement afin qu’un conseil adapté à sa situation lui soit apporté."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "theme": "Conditions particulières - objet connecté E-Santé",
+  "question": "Adhérent en GPM Variance : il a acheté un tensiomètre connecté à 120 € pour sa femme (ayant droit) et voudrait une balance connectée l'an prochain. Combien et sous quelles conditions ?",
+  "reponse_reference": "Le forfait Objet Connecté E-Santé est de 75 € en Référence, Variance, Variance + et Excellence, 150 € en Excellence +. Il est exprimé par membre participant (et non par assuré) et sur deux ans, période qui court à compter de la date d'achat du premier objet connecté. Ici : 75 € au maximum pour le tensiomètre (le forfait est versé dans la limite des frais réellement engagés) ; si le forfait est entièrement consommé, rien pour la balance tant que la période de deux ans n'est pas écoulée. Conditions : l'objet doit répondre à la définition (objet autonome muni de capteurs, communiquant avec un appareil tiers) et appartenir à une des trois familles : activités physiques connectées, suivi physiologique connecté (tensiomètre, poids…), observance connectée. Exclus : smartphone, tablette, logiciel (application), et tout appareil ouvrant autrement droit à prise en charge (correction de la vue ou de l'audition). Justificatif : copie de la facture d'achat établie au nom du membre participant, datée après la prise d'effet du contrat — donc la facture doit être à son nom, même si l'objet est pour sa femme.",
+  "sources": [
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "Forfait Objet Connecté E-Santé - A utiliser sur une période de deux ans par membre participant pour la prise en charge des dépenses liées à l’achat d’un “Objet Connecté E-Santé” tel que défini aux dispositions contractuelles."
+   },
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "75 € 75 € 75 € 75 € 150 €"
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "le forfait de la garantie « GPM Objet Connecté E-Santé » est exprimé par membre participant (et non pas par assuré) et sur deux ans. Cette période s’apprécie à compter de la date d’achat du premier « Objet Connecté E-Santé » et s’achève deux ans après."
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "et que le membre participant n’ait pas précédemment utilisé la totalité de cette prestation. Le forfait est versé dans la limite des frais réellement engagés par le membre participant pour l’achat de l’Objet Connecté E-Santé."
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "2. “Suivi physiologique connecté” (exemple : tensiomètre, poids, fréquence cardiaque, glycémie, suivi de grossesse) ;"
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "Est exclue de la garantie « Objet Connecté E-Santé » toute demande de prise en charge concernant :"
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "un smartphone ;"
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "une tablette numérique ;"
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "un logiciel (application mobile par exemple) ;"
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "L’objet connecté E-Santé ne peut en aucun cas consister en un appareil qui ouvrirait autrement droit à prise en charge par le présent contrat. Notamment et de manière non limitative, ne peut être considéré comme un objet connecté E-Santé, un dispositif de correction de la vue ou de l’audition."
+   },
+   {
+    "page": 28,
+    "doc": "cg",
+    "citation": "La prise en charge au titre de la garantie « GPM Objet Connecté E-Santé » ne peut intervenir qu’à réception de la copie de la facture d’achat de l’« Objet Connecté E-Santé » établie au nom du membre participant. La date de la facture doit être postérieure à la date de prise d’effet du contrat."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "theme": "Conditions particulières - forfait maladie grave / coup dur",
+  "question": "La femme d'un adhérent (ayant droit, GPM Variance +) est en ALD pour un cancer depuis 6 mois. Elle a besoin d'une prothèse capillaire et de séances d'activité physique adaptée. Qu'est-ce que le forfait maladie grave peut prendre en charge ?",
+  "reponse_reference": "Le forfait maladie grave/coup dur est de 1 000 € en Variance, Variance +, Excellence et Excellence + (rien en Référence), à utiliser sur une période de deux années civiles par assuré. On entend par maladie grave l'état d'une personne reconnue en ALD par la Sécurité sociale. Il couvre notamment la prothèse capillaire prescrite et acceptée par la Sécurité sociale, et les séances d'activités physiques adaptées : pour ces dernières, l'adhérent doit être en ALD reconnue, séances prescrites par le médecin traitant sur le formulaire Sécurité sociale spécifique, réalisées dans les conditions du décret 2016-1990, et la prise en charge ne peut intervenir que dans les deux années suivant la reconnaissance de l'ALD (ici, dans le délai). Versement sous conditions, sur demande expresse du membre participant, avec la prescription médicale, une facture et la copie de la notification de l'ALD ; pour l'activité physique adaptée : prescription du médecin traitant et facture annuelle des séances. Ces remboursements ne peuvent déroger aux règles du contrat responsable. Le forfait n'est pas visé par les renforts. Par ailleurs, les prothèses capillaires de classe II (100 % Santé) sont prises en charge à 100 % des frais réels dans la limite des prix limites de vente, dans toutes les formules.",
+  "sources": [
+   {
+    "page": 26,
+    "doc": "cg",
+    "citation": "- 1 000 € 1 000 € 1 000 € 1 000 €"
+   },
+   {
+    "page": 21,
+    "doc": "cg",
+    "citation": "Ce forfait est à utiliser sur une période de deux années civiles par assuré et concerne les prestations suivantes :"
+   },
+   {
+    "page": 21,
+    "doc": "cg",
+    "citation": "Prothèse capillaire prescrite et acceptée par la Sécurité Sociale,"
+   },
+   {
+    "page": 21,
+    "doc": "cg",
+    "citation": "Séances d’activités physiques adaptées : concerne les adhérents atteints d’une Affection de Longue Durée reconnue par la Sécurité Sociale. Les séances doivent être prescrites par le médecin traitant sur le formulaire Sécurité Sociale spécifique et réalisées dans les conditions fixées par le Décret n° 2016-1990 du 30 décembre 2016."
+   },
+   {
+    "page": 21,
+    "doc": "cg",
+    "citation": "La prise en charge de ces séances ne peut intervenir que dans les deux années qui suivent la reconnaissance de la pathologie en Affection de Longue Durée par la Sécurité Sociale."
+   },
+   {
+    "page": 21,
+    "doc": "cg",
+    "citation": "On entend par « maladie grave », l’état d’une personne reconnue en Affection de Longue Durée (ALD) par la Sécurité Sociale."
+   },
+   {
+    "page": 28,
+    "doc": "cg",
+    "citation": "La prestation prévue dans le cadre du « Forfait maladie grave/coup dur » est versée sous conditions, sur demande expresse du membre participant, sur présentation de la prescription médicale y afférente, d’une facture justifiant de la dépense et de la copie de la notification de l’ALD."
+   },
+   {
+    "page": 28,
+    "doc": "cg",
+    "citation": "La facture annuelle des séances de sport délivrée par le professionnel ou l’organisme agréé ou habilité dans les conditions fixées par le décret."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Pour les Frais médicaux courants : toutes les prestations sauf la catégorie « Cures thermales », « Dépistage et Prévention » et « Forfait Maladie Grave/coup dur »."
+   },
+   {
+    "page": 20,
+    "doc": "cg",
+    "citation": "sont prises en charge à 100% des frais réels dans la limite des prix limites de vente."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "theme": "Conditions particulières - tiers payant, pièces et prescription",
+  "question": "Un adhérent va être hospitalisé en clinique : comment éviter d'avancer les frais ? Par ailleurs il a retrouvé une facture d'optique d'il y a trois ans jamais envoyée : est-elle encore remboursable ?",
+  "reponse_reference": "Tiers payant : sauf refus notifié par écrit, il bénéficie (pour lui et ses ayants droit) des accords de tiers payant avec les professionnels de santé, pour des actes dans le cadre du parcours de soins, grâce à une carte tiers payant délivrée sur production de l'attestation Vitale. Hospitalisation : la demande n'est prise en compte au titre du tiers payant que s'il a adressé à l'organisme assureur, lors de son admission, une « demande de prise en charge » ; la dispense d'avance de frais dépend des conventions passées avec l'établissement. Hors tiers payant, le règlement sur décompte télétransmis intervient en 48 heures (hors délai interbancaire et si l'assuré a payé l'intégralité). Pièces : pour l'optique et le dentaire, et toute prestation non remboursée par le régime obligatoire, les originaux des factures acquittées détaillées sont nécessaires ; l'assureur peut exiger la prescription pour les verres. Facture ancienne : toutes les actions dérivant du contrat sont prescrites par deux ans à compter de l'événement qui y donne naissance (sauf si les intéressés prouvent l'avoir ignoré), avec les causes d'interruption prévues. À trois ans, la demande risque d'être prescrite ; la notice ne précise pas quel est exactement l'« événement » pour un remboursement de soins : à soumettre à la gestion.",
+  "sources": [
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "Sauf décision contraire de sa part dûment notifiée par écrit, le membre participant peut bénéficier, tant pour lui-même que, le cas échéant, pour ses ayants droit, des accords de tiers payant passés par l’organisme assureur avec les professionnels de santé concernés, sous réserve que les actes soient effectués dans le cadre du parcours de soins."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "Il dispose à cet effet, sous réserve de la production des justificatifs nécessaires (attestation Vitale), d’une carte « tiers payant » lui permettant d’avoir accès à ce service."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "En cas d’hospitalisation dans un établissement, qu’il soit public ou privé, la demande de prestations n’est prise en compte au titre du tiers payant dans le cadre des accords existants, que pour autant que l’assuré a adressé à l’organisme assureur lors de son admission une “demande de prise en charge”."
+   },
+   {
+    "page": 14,
+    "doc": "cg",
+    "citation": "La dispense d’avance de frais peut être accordée dans les conditions et limites prévues aux conventions passées par l’organisme assureur ou par l’Organisme de Tiers Payant avec les établissements hospitaliers considérés."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "Dans ce cas, le règlement des prestations est effectué dans un délai de 48 heures (hors délai interbancaire et si l’intégralité des frais a été payée par l’assuré)."
+   },
+   {
+    "page": 13,
+    "doc": "cg",
+    "citation": "En outre, pour le remboursement des frais dentaires et d’optique ainsi que plus généralement pour les prestations non remboursées par le régime obligatoire et susceptibles d’être prises en charge au titre de la Formule de garanties à laquelle le membre participant a adhéré, les originaux des factures acquittées, faisant état de façon détaillée des frais réellement engagés, doivent être produits."
+   },
+   {
+    "page": 11,
+    "doc": "cg",
+    "citation": "toutes les actions dérivant du présent contrat sont prescrites par deux ans à compter de l’événement qui y donne naissance."
+   },
+   {
+    "page": 11,
+    "doc": "cg",
+    "citation": "en cas de réalisation du risque, que du jour où les intéressés en ont eu connaissance, s’ils prouvent qu’ils l’ont ignoré jusque-là."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "theme": "Conditions particulières - allocation naissance",
+  "question": "Couple de médecins, tous deux assurés sur la même adhésion en GPM Excellence depuis 6 mois. Le bébé est attendu dans 5 mois. Toucheront-ils l'allocation maternité, et combien ?",
+  "reponse_reference": "Montant de l'allocation maternité (par naissance ou adoption) : Variance 200 €, Variance + 300 €, Excellence 400 €, Excellence + 800 € (rien en Référence). Mais elle n'est versée que pour un événement intervenant après un délai de douze mois suivant la prise d'effet de l'adhésion : une naissance environ 11 mois après la prise d'effet est donc dans la carence, sauf si la carence a été supprimée à l'adhésion (reprise d'une complémentaire équivalente résiliée moins de trente jours avant, mention sur le certificat d'adhésion). À vérifier sur le certificat et sur la date exacte de naissance. Une seule allocation par naissance ou adoption lorsque les deux parents sont assurés au titre de la même adhésion. Elle est aussi versée en cas d'enfant mort-né. Demande sur papier libre avec un extrait de l'acte de naissance (ou document d'adoption ; acte d'enfant sans vie pour un enfant mort-né). Le renfort Hospitalisation ne vise pas la maternité.",
+  "sources": [
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "Allocation Maternité (par naissance ou adoption) - 200 € 300 € 400 € 800 €"
+   },
+   {
+    "page": 18,
+    "doc": "cg",
+    "citation": "l’allocation naissance ou adoption est versée pour tout évènement assuré intervenant après un délai de douze mois suivant la prise d’effet de l’adhésion,"
+   },
+   {
+    "page": 19,
+    "doc": "cg",
+    "citation": "L’allocation naissance (ou adoption) est versée après un délai de 12 mois suivant la prise d’effet de l’adhésion. Elle est également versée en cas d’enfant mort-né. Une seule allocation par naissance ou adoption est versée lorsque les deux parents sont assurés au titre de la même adhésion."
+   },
+   {
+    "page": 7,
+    "doc": "cg",
+    "citation": "La non-application du délai de carence est précisée dans le certificat d’adhésion."
+   },
+   {
+    "page": 28,
+    "doc": "cg",
+    "citation": "En cas de naissance ou d’adoption, la demande d’allocation est faite sur papier libre, sur production d’un extrait de l’acte de naissance de l’enfant ou du document attestant de l’adoption."
+   },
+   {
+    "page": 24,
+    "doc": "cg",
+    "citation": "Pour l’Hospitalisation : toutes les prestations sauf celles de la catégorie « Maternité »."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "theme": "Conditions particulières - psychologue (piège : non dit)",
+  "question": "Combien de séances de psychologue sont remboursées par an, et combien en euros par séance ?",
+  "reponse_reference": "La notice ne donne ni le nombre de séances ni de montant en euros. Pour les séances d'accompagnement réalisées par des psychologues conventionnés (dispositif des articles L.162-58 et R.162-62 à R.162-69 du Code de la Sécurité sociale), AGMF prend en charge 100 % du ticket modérateur, dans la limite du nombre de séances défini par l'article R162-65 du Code de la Sécurité sociale, par année civile et par assuré âgé de trois ans ou plus. Le tableau indique 100 % BRSS dans toutes les formules (remboursement Sécurité sociale inclus) : le montant en euros dépend de la BRSS, non indiquée. Ne pas annoncer de nombre de séances ni de montant : renvoyer au texte réglementaire ou à la gestion. Seuls les psychologues conventionnés dans ce dispositif sont visés.",
+  "sources": [
+   {
+    "page": 19,
+    "doc": "cg",
+    "citation": "Prise en charge de séances d’accompagnement réalisées par des psychologues conventionnés dans le cadre des articles L.162-58 et R.162-62 à R.162-69 du Code de la Sécurité Sociale : AGMF Prévoyance prendra en charge 100% du ticket modérateur restant à la charge de l’assuré, dans la limite du nombre de séances définies dans l’article R162-65 du Code de la Sécurité Sociale par année civile et par assuré âgé de trois ans ou plus."
+   },
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "Séances d’accompagnement réalisées par des psychologues conventionnés (conformément aux articles L.162-58 et R.162-62 à R.162-69 du Code de la Sécurité) 100% BRSS 100% BRSS 100% BRSS 100% BRSS 100% BRSS"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "theme": "Conditions particulières - renouvellement lunettes enfant",
+  "question": "Son fils de 10 ans a eu des lunettes remboursées il y a 8 mois ; sa vue a changé. Peut-on renouveler la prise en charge ?",
+  "reponse_reference": "Pour un enfant de plus de 6 ans et de moins de 16 ans, le renouvellement de la prise en charge d'un équipement est possible au terme d'une période minimale d'un an après le dernier remboursement : à 8 mois, pas de renouvellement de l'équipement complet. Par dérogation, pour les enfants de moins de 16 ans, aucun délai minimal ne s'applique au renouvellement des VERRES en cas de dégradation des performances oculaires dans l'une des situations listées (variation d'au moins 0,5 dioptrie d'un verre, etc.), objectivée par un ophtalmologiste sur une prescription médicale. Dans tous les cas, pas de délai minimal pour les verres en cas d'évolution de la réfraction liée à des situations médicales particulières (arrêté du 3 décembre 2018), avec nouvelle prescription ophtalmologique mentionnant ce cas. Les délais s'apprécient à partir de la dernière facturation prise en charge par l'assurance maladie obligatoire. (Jusqu'à 6 ans : 6 mois seulement en cas de mauvaise adaptation de la monture.)",
+  "sources": [
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Pour les enfants de plus de 6 ans et de moins de 16 ans, le renouvellement de la prise en charge d’un équipement (respectivement une monture et deux verres) est possible au terme d’une période minimale d’un an après le dernier remboursement d’un équipement."
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Par dérogation aux dispositions ci-dessus, pour les enfants de moins de 16 ans, aucun délai de renouvellement minimal des verres n’est applicable lorsqu’intervient une dégradation des performances oculaires dans au moins l’une des situations décrites au § 1 objectivée par un ophtalmologiste sur une prescription médicale."
+   },
+   {
+    "page": 23,
+    "doc": "cg",
+    "citation": "Par dérogation aux dispositions ci-dessus, aucun délai de renouvellement minimal des verres n’est applicable en cas d’évolution de la réfraction liée à des situations médicales particulières, précisées par la liste fixée par l’arrêté du 3 décembre 2018 (2) et sous réserve d’une nouvelle prescription médicale ophtalmologique."
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Les différents délais s’entendent à partir de la dernière facturation d’un équipement d’optique médicale ayant fait l’objet d’une prise en charge par l’assurance maladie obligatoire."
+   },
+   {
+    "page": 22,
+    "doc": "cg",
+    "citation": "Pour les enfants jusqu’à 6 ans, le renouvellement de la prise en charge d’un équipement (respectivement d’une monture et deux verres) est possible au terme d’une période minimale de 6 mois après le dernier remboursement d’un équipement uniquement en cas de mauvaise adaptation de la monture à la morphologie du visage de l’enfant entraînant une perte d’efficacité du verre correcteur."
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "theme": "Assistance - après une hospitalisation",
+  "question": "Un adhérent sort d'une hospitalisation de 4 jours après une opération. Sa femme travaille, ils ont deux enfants de 7 et 11 ans. Qu'est-ce que l'assistance peut faire pour eux ?",
+  "reponse_reference": "Hospitalisation supérieure à 2 jours de l'adhérent : aide à domicile jusqu'à 30 heures réparties sur les 30 jours suivant le début ou la fin de l'hospitalisation (certificat médical préalable, durée fixée par le service médical de Filassistance) ; garde des enfants de moins de 16 ans : garde à domicile 10 heures maximum par jour dans la limite de 2 jours, OU transfert chez un proche, OU venue d'un proche (titre de transport) ; accompagnement à l'école/crèche/nourrice : 5 aller/retour par semaine et par enfant, sur 4 semaines maximum, distance limitée à 25 km ; activités extrascolaires : 1 aller/retour par semaine et par enfant, 4 semaines ; aide aux devoirs : 2 heures par semaine et par enfant, 4 semaines, sous réserve d'un répétiteur dans un rayon de 25 km ; transfert post-hospitalisation chez un proche : 200 € TTC maximum, mis en œuvre dans les 5 jours suivant la sortie ; présence d'un proche au chevet, garde des animaux, accompagnement au travail. Ces aides jouent « si personne ne peut s'occuper » des enfants. Conditions : appeler Filassistance (01 70 36 41 01) avant toute intervention, dans un délai maximum de cinq jours calendaires, en citant le contrat F 16 S 0486 ; sans accord préalable, aucune dépense n'est remboursée. Mise en œuvre du lundi au vendredi de 9 heures à 18 heures. Les bénéficiaires doivent résider en France.",
+  "sources": [
+   {
+    "page": 38,
+    "doc": "cg",
+    "citation": "PRESTATIONS ACCESSIBLES EN CAS D’HOSPITALISATION SUPÉRIEURE À 2 JOURS OU D’IMMOBILISATION AU DOMICILE SUPÉRIEURE À 5 JOURS DE L’ADHÉRENT OU DE SON CONJOINT"
+   },
+   {
+    "page": 42,
+    "doc": "cg",
+    "citation": "FILASSISTANCE prend en charge la rémunération du prestataire à hauteur de 30 heures maximum réparties sur les 30 jours suivant le début de l’Hospitalisation ou de l’Immobilisation ou la date de fin d’Hospitalisation ou d’Immobilisation de l’Adhérent ou de son Conjoint."
+   },
+   {
+    "page": 42,
+    "doc": "cg",
+    "citation": "Avant la mise en œuvre de la prestation, un certificat médical devra être adressé à FILASSISTANCE sous pli confidentiel à l’attention du médecin régulateur de FILASSISTANCE."
+   },
+   {
+    "page": 42,
+    "doc": "cg",
+    "citation": "La garde à Domicile : le nombre d’heures de garde attribué est évalué par FILASSISTANCE selon la situation et ne pourra dépasser 10 heures par jour dans la limite de 2 jours par Évènement ;"
+   },
+   {
+    "page": 42,
+    "doc": "cg",
+    "citation": "La prise en charge est limitée à 5 aller/retour par semaine par enfant, sur une période de 4 semaines maximum par Évènement. La distance entre le Domicile de l’Adhérent et l’école, la crèche ou le Domicile de la nourrice est limitée à 25 Km."
+   },
+   {
+    "page": 42,
+    "doc": "cg",
+    "citation": "à raison de 2 heures maximum par semaine par enfant dans la limite 4 semaines par Évènement, hors vacances scolaires et jours fériés."
+   },
+   {
+    "page": 43,
+    "doc": "cg",
+    "citation": "dans la limite de 200 € TTC par Évènement et par année civile. Cette prestation doit être mise en œuvre dans les 5 jours suivant la date de sortie de l’Adhérent ou de son Conjoint de l’Hôpital."
+   },
+   {
+    "page": 33,
+    "doc": "cg",
+    "citation": "Le Bénéficiaire ou son entourage doivent impérativement contacter FILASSISTANCE, au numéro de téléphone indiqué au début de la notice, préalablement à toute intervention ou mise en œuvre d’une garantie, dans un délai maximum de cinq (5) jours calendaires en précisant le numéro de contrat F 16 S 0486"
+   },
+   {
+    "page": 33,
+    "doc": "cg",
+    "citation": "À défaut de respecter cet accord préalable et ce délai, aucune dépense effectuée d’autorité par le Bénéficiaire (ou son entourage) ne sera remboursée."
+   },
+   {
+    "page": 33,
+    "doc": "cg",
+    "citation": "FILASSISTANCE est accessible 24 heures sur 24, 7 jours sur 7 et met en œuvre les prestations garanties, après accord préalable, du lundi au vendredi de 9 heures à 18 heures (hors jours fériés)."
+   },
+   {
+    "page": 32,
+    "doc": "cg",
+    "citation": "Téléphone : 01 70 36 41 01 (depuis la France)"
+   },
+   {
+    "page": 32,
+    "doc": "cg",
+    "citation": "Les Bénéficiaires doivent résider en France telle que définie ci-dessous."
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "theme": "Assistance - pathologie lourde / chimiothérapie",
+  "question": "Un adhérent commence une chimiothérapie. Quelle aide concrète l'assistance peut-elle apporter ?",
+  "reponse_reference": "L'assistance complémentaire pour les pathologies lourdes s'applique notamment en cas de traitement par chimiothérapie, radiothérapie, trithérapie, quadrithérapie ou curiethérapie du bénéficiaire (ou hospitalisation supérieure à 5 jours suite à une pathologie lourde, ou aggravation entraînant une hospitalisation supérieure à 10 jours). Filassistance met à disposition une enveloppe de services limitée à 50 unités, à utiliser sur 12 mois maximum, une seule enveloppe par période de 12 mois, demandée au fur et à mesure des besoins. Exemples de décompte : aide à domicile 1 heure = 1 unité ; transport aux rendez-vous médicaux = 4 unités ; livraison de médicaments = 2 unités ; portage de repas = 1 unité ; garde d'enfant 1 heure = 2 unités ; présence d'un proche (transport + hébergement 2 nuits, 50 € TTC par nuit) = 10 unités. S'ajoutent : téléassistance (frais de mise en service d'un appareil par foyer et 3 mois d'abonnement ; en métropole sous réserve de remise d'un RIB) et bilan situationnel par un ergothérapeute au domicile. Accord préalable de Filassistance obligatoire (appel dans les 5 jours). Le nombre d'unités ne peut plus être modifié une fois l'accord donné et les garanties débutées.",
+  "sources": [
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "Traitement par chimiothérapie, radiothérapie, trithérapie, quadrithérapie ou curiethérapie du Bénéficiaire,"
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "FILASSISTANCE met à disposition du Bénéficiaire une enveloppe de services limitée à 50 unités de consommation à utiliser sur une période maximale de 12 mois. Une seule enveloppe de services est accordée sur une même période de 12 mois."
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "Le nombre d’unité ne pourra être modifié dès lors que l’accord au Bénéficiaire aura été donné pour la mise en œuvre d’une ou plusieurs garanties et que celles-ci auront débuté."
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "Aide à domicile 1 heure 1 unité"
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "Transport aux RDV médicaux 1 Titre de transport 4 unités Livraison de médicaments 1 livraison 2 unités Portage de repas 1 livraison 1 unité"
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "Garde d’enfant 1 heure 2 unités"
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "Présence d’un proche 1 Titre de transport + hébergement* 10 unités"
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "* Dans la limite de 2 nuits, petits déjeuners inclus, à concurrence de 50 € TTC par nuit."
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "FILASSISTANCE prend en charge les frais de mise en service d’un appareil par foyer ainsi que 3 mois d’abonnement."
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "en France Métropolitaine, FILASSISTANCE organise et prend en charge la mise à disposition du service de téléassistance sous réserve de la remise d’un RIB à FILASSISTANCE,"
+   },
+   {
+    "page": 45,
+    "doc": "cg",
+    "citation": "FILASSISTANCE organise et prend en charge la venue d’un ergothérapeute au Domicile de l’Adhérent."
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "theme": "Assistance - voyage et ski à l'étranger",
+  "question": "Une famille d'adhérents part une semaine au ski en Suisse. Si leur fils se casse la jambe sur les pistes, qu'est-ce qui est couvert par l'assistance ?",
+  "reponse_reference": "L'assistance voyage s'applique en cas d'accident ou de maladie soudaine lors d'un déplacement non professionnel à plus de 50 km du domicile, d'une durée inférieure à 90 jours consécutifs. Frais médicaux et d'hospitalisation à l'étranger : en complément de la Sécurité sociale, de la mutuelle et de tout autre organisme, jusqu'à 50 000 € TTC par bénéficiaire, franchise de 30 € déduite ; plafond ramené à 150 € TTC pour les soins dentaires d'urgence. Pour un sinistre en Suisse (comme dans l'UE, en Islande, au Liechtenstein, en Norvège), la garantie est subordonnée à la détention de la Carte Européenne d'Assurance Maladie, à demander avant le départ. Soins prescrits en accord avec les médecins de Filassistance. Frais de secours en montagne : à l'étranger, pris en charge qu'ils soient liés ou non au ski, hors frais de recherche, dans la limite de 160 € TTC par événement. Rapatriement médical décidé par les médecins de Filassistance ; pour un enfant de moins de 16 ans non accompagné, titre de transport pour un proche. Contacter Filassistance avant toute dépense (accord préalable). Point ambigu : les exclusions médicales générales visent « les frais de recherche et de secours de personne en montagne », alors que la garantie D.VI.4 prévoit 160 € de frais de secours : à faire confirmer. Exclusion : participation à une compétition sportive.",
+  "sources": [
+   {
+    "page": 46,
+    "doc": "cg",
+    "citation": "Les garanties d’assistance ci-dessous s’appliquent en cas d’Accident, de Maladie soudaine survenus lors d’un déplacement non professionnel à plus de 50 Km du Domicile en France ou à l’Étranger et dont la durée est inférieure à 90 jours consécutifs"
+   },
+   {
+    "page": 47,
+    "doc": "cg",
+    "citation": "FILASSISTANCE, en complément des prestations dues par les organismes sociaux français, la mutuelle ou tout autre organisme de prévoyance individuelle ou collective dont bénéficie le Bénéficiaire, prend en charge, déduction faite d’une Franchise de 30 €, les frais médicaux et d’Hospitalisation engagés sur place à concurrence de 50 000 € TTC par Bénéficiaire"
+   },
+   {
+    "page": 47,
+    "doc": "cg",
+    "citation": "Ce plafond est ramené à 150 € TTC pour les soins dentaires d’urgence."
+   },
+   {
+    "page": 47,
+    "doc": "cg",
+    "citation": "Attention : pour les sinistres survenus dans un état de l’Union Européenne, en Islande, au Liechtenstein, en Norvège et en Suisse, la mise en œuvre de cette garantie est subordonnée à la détention par le Bénéficiaire de la Carte Européenne d’Assurance Maladie"
+   },
+   {
+    "page": 47,
+    "doc": "cg",
+    "citation": "À l’Étranger, FILASSISTANCE prend en charge les frais de secours en montagne, qu’ils soient liés ou non à la pratique du ski, à l’exception des frais de recherche, dans la limite de 160 € TTC par Évènement."
+   },
+   {
+    "page": 46,
+    "doc": "cg",
+    "citation": "Lorsque le rapatriement concerne un enfant âgé de moins de 16 ans non accompagné, FILASSISTANCE organise et prend en charge systématiquement un Titre de transport pour un proche habitant dans la même Zone de résidence du Bénéficiaire, afin qu’il accompagne cet enfant dans son déplacement."
+   },
+   {
+    "page": 34,
+    "doc": "cg",
+    "citation": "de la participation de l’Adhérent ou d’un Bénéficiaire, en tant que concurrent, à toute épreuve sportive de compétition"
+   },
+   {
+    "page": 35,
+    "doc": "cg",
+    "citation": "les transports primaires d’urgence, les frais de recherche et de secours de personne en montagne, en mer, ou dans le désert (en France ou à l’Étranger) ;"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "theme": "Protection juridique vie privée",
+  "question": "Un adhérent santé me dit : sa compagne (ils vivent en concubinage) a un litige de 1 500 € avec un vendeur de meubles, et lui-même est en litige avec un garage pour la réparation de sa voiture. La protection juridique vie privée peut-elle intervenir ?",
+  "reponse_reference": "La protection juridique vie privée est accordée sans supplément de cotisation aux adhérents ayant un contrat complémentaire santé ou prévoyance AGMF. Est « assuré » : l'adhérent, son conjoint marié ou pacsé, et ses enfants mineurs non émancipés. Une concubine n'est donc pas assurée selon cette définition : son litige n'est pas couvert. Le litige avec le garage n'est pas couvert non plus : sont exclus les litiges liés à l'achat, la vente, la location, la possession ou l'utilisation d'un véhicule terrestre à moteur. Autres exclusions utiles : litiges inférieurs à 300 €, vie professionnelle, fiscal, travaux soumis à déclaration ou autorisation, litiges avec l'AGMF ou le Groupe Pasteur Mutualité. Pour un litige couvert : avis à l'assureur (PANACEA Assurances) par lettre recommandée au plus tard dans les 5 jours ouvrés ; libre choix de l'avocat ; plafond général de 20 000 € par litige (2 000 € pour les biens immobiliers mis en location, 2 000 € pour les expertises), selon le barème par juridiction. Assistance téléphonique du lundi au vendredi de 9h à 18h, 01 40 54 54 54.",
+  "sources": [
+   {
+    "page": 48,
+    "doc": "cg",
+    "citation": "La garantie Protection juridique Vie Privée est accordée, sans supplément de cotisation, à l’ensemble des adhérents membres participants des mutuelles affiliées à AGMF Prévoyance qui disposent d’un contrat complémentaire santé ou prévoyance AGMF"
+   },
+   {
+    "page": 48,
+    "doc": "cg",
+    "citation": "Assuré : l’adhérent défini ci-dessus, son conjoint marié ou pacsé ainsi que ses enfants mineurs non émancipés."
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "Les litiges liés à l’achat, la vente, la location, la possession ou l’utilisation d’un véhicule terrestre à moteur, d’un bateau ou d’un aéronef ;"
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "Les litiges inférieurs à 300 Euros ;"
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "Les litiges relatifs à la vie professionnelle des assurés ;"
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "Les litiges relatifs aux matières fiscales ou douanières ;"
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "Les litiges relatifs à des travaux soumis à déclaration ou autorisation préalable"
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "Les litiges relatifs à l’application du présent contrat, et de façon plus générale, tout litige vous opposant à l’AGMF et/ou au Groupe Pasteur Mutualité."
+   },
+   {
+    "page": 50,
+    "doc": "cg",
+    "citation": "donner, dès qu’il en a connaissance et au plus tard dans un délai de 5 jours ouvrés, avis du litige au siège de l’Assureur par lettre recommandée ;"
+   },
+   {
+    "page": 49,
+    "doc": "cg",
+    "citation": "A - L’Assuré a le libre choix de l’Avocat (ou de toute autre personne qualifiée par la législation pour le défendre) et il conserve la direction du procès."
+   },
+   {
+    "page": 54,
+    "doc": "cg",
+    "citation": "- Plafond général pour un litige : - Sauf pour ceux relatifs aux biens immobiliers appartenant à l’assuré et mis en location : - Plafond relatif aux frais d’expertises (amiable et judiciaire) : 20 000 € 2 000 € 2 000 €"
+   },
+   {
+    "page": 54,
+    "doc": "cg",
+    "citation": "PROTECTION JURIDIQUE - Assistance téléphonique Du lundi au vendredi, de 9h à 18h Tél : 01 40 54 54 54"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "theme": "Prévention - forfait prévention et Programme M",
+  "question": "Qu'est-ce que le « forfait prévention » inclus dans la Nouvelle Offre ? Combien de services peut-il utiliser et combien ça coûte ?",
+  "reponse_reference": "Le règlement prévention est inclus dans la Nouvelle Offre Madelin. Réservé aux membres participants (pas aux ayants droit) à jour de leur cotisation. Thématiques (non exhaustives) : sport santé, troubles musculo-squelettiques, nutrition, santé mentale (stress, épuisement, burn-out), addictions, santé des enfants (troubles Dys), plateforme de prévention et de dépistage précoce des cancers. Accès via l'Espace adhérent (espace-adherent.gpm.fr). Il a un accès illimité aux vidéos et à un seul service par année civile parmi les autres services, quel que soit le nombre de contrats éligibles (pas de cumul). Coût : la notice ne donne pas le montant ; la cotisation annuelle prévention est fixée par le conseil d'administration et indiquée sur l'appel de cotisation. Elle est prélevée une fois par an, non proratisable (adhésion ou résiliation en cours d'année), due une seule fois même avec plusieurs contrats éligibles ; en cas de résiliation, accès fermé sans remboursement du prorata. Il a aussi accès gratuitement au Programme M (écoute et accompagnement des soignants en difficulté) depuis son espace prévention. Les activités ne sont que des recommandations et ne remplacent pas un professionnel de santé.",
+  "sources": [
+   {
+    "page": 29,
+    "doc": "cg",
+    "citation": "Nouvelle Offre Madelin (A .NOSM)"
+   },
+   {
+    "page": 29,
+    "doc": "cg",
+    "citation": "Seuls les membres participants (personnes physiques membres de l’un des groupements souscripteurs du contrat, signataire du bulletin d’adhésion à l’un des produits mentionnés à l’article 1 et acquittant les cotisations à ce titre, ainsi que les cotisations afférentes au règlement prévention) peuvent bénéficier du forfait prévention."
+   },
+   {
+    "page": 29,
+    "doc": "cg",
+    "citation": "Prévention de la santé mentale : mise à disposition d’outils pour la gestion du stress, de l’épuisement professionnel ou du burn-out,"
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "D’un accès en illimité pour les vidéos telles que visées à l’article 3."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "De la consommation d’un seul service par année civile (du 1er janvier au 31 décembre) parmi les autres services disponibles tels que visés à l’article 3 nonobstant le nombre de contrats souscrits éligibles au forfait prévention. Par conséquent, l’accès aux services ne se cumule pas."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "Le montant de la cotisation annuelle prévention fixé par le Conseil d’Administration d’AGMF Prévoyance est indiqué sur l’appel de cotisation du contrat ou règlement visé à l’article 1."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "La cotisation est prélevée une fois par an pour toute l’année civile, elle est non proratisable, même en cas d’adhésion en cours d’année au contrat ou règlement mutualiste dans lequel le règlement prévention est inclus, ou de résiliation de celle-ci en cours d’année."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "Si le membre participant a souscrit à plusieurs contrats collectifs d’assurance ou règlements mutualistes éligibles au forfait prévention, celle-ci n’est due qu’une fois au cours de l’année civile."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "Elle est accessible aux membres participants à jour de leur cotisation pour la durée visée à l’article 4."
+   },
+   {
+    "page": 31,
+    "doc": "cg",
+    "citation": "Le Programme M est proposé à titre gratuit à l’ensemble des professionnels de santé par le Fonds de dotation de la Villa M (entité relevant de Groupe Pasteur Mutualité)."
+   },
+   {
+    "page": 30,
+    "doc": "cg",
+    "citation": "AGMF Prévoyance précise que les activités proposées ne sont que des recommandations et ne doivent pas être assimilées à des dispositifs médicaux."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "theme": "Assistance et prévention - épuisement professionnel",
+  "question": "Une adhérente médecin libérale se dit au bord du burn-out. Qu'est-ce que son contrat santé lui apporte concrètement ?",
+  "reponse_reference": "Assistance Filassistance, dès l'adhésion : « Prévention burn-out » = évaluation de la situation de stress au travail par les psychologues de Filassistance (premier échange téléphonique pour poser un diagnostic), puis entretiens d'accompagnement, limité à 3 entretiens téléphoniques par année civile ; les frais de consultation du spécialiste vers lequel elle est orientée restent à sa charge. Également : conseil social (5 entretiens sur 12 mois consécutifs), coaching forme (5 entretiens par année civile). Règlement prévention : outils de prévention de la santé mentale (stress, épuisement, burn-out) via l'Espace adhérent, dans la limite d'un seul service par année civile ; accès au Programme M dédié à la souffrance des soignants, gratuit. Remboursements : séances avec psychologues conventionnés à 100 % BRSS dans toutes les formules (dans la limite des séances prévues par la réglementation) ; en cas d'hospitalisation psychiatrique, forfait journalier à 100 % des frais réels et chambre particulière selon la formule (90 jours par année civile). Attention : l'« écoute psychologique » de Filassistance (5 entretiens) est réservée au cas d'agression de l'adhérent dans l'exercice de sa profession. Les prestations d'information santé ne remplacent pas le médecin traitant ; en urgence, appeler le médecin traitant, les pompiers ou le SAMU.",
+  "sources": [
+   {
+    "page": 41,
+    "doc": "cg",
+    "citation": "FILASSISTANCE organise et prend en charge une évaluation de la situation de stress au travail."
+   },
+   {
+    "page": 41,
+    "doc": "cg",
+    "citation": "Les frais de consultation du spécialiste restent à la charge du Bénéficiaire."
+   },
+   {
+    "page": 41,
+    "doc": "cg",
+    "citation": "Cette garantie est limitée à 3 entretiens téléphoniques par année civile."
+   },
+   {
+    "page": 41,
+    "doc": "cg",
+    "citation": "FILASSISTANCE organise et prend en charge 5 entretiens téléphoniques avec le Bénéficiaire sur une période de 12 mois consécutifs avec un travailleur social."
+   },
+   {
+    "page": 29,
+    "doc": "cg",
+    "citation": "Prévention de la santé mentale : mise à disposition d’outils pour la gestion du stress, de l’épuisement professionnel ou du burn-out,"
+   },
+   {
+    "page": 31,
+    "doc": "cg",
+    "citation": "Le Programme M est un programme dédié à la souffrance des soignants qui propose d’accéder à un dispositif d’écoute, d’échanges et de rencontres en co-construction avec des soignants-intervenants spécialement formés pour aider leurs confrères en difficulté."
+   },
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "Forfait Journalier Hospitalier (y compris les séjours psychiatriques) 100% des frais réels"
+   },
+   {
+    "page": 44,
+    "doc": "cg",
+    "citation": "12. PRESTATIONS ACCESSIBLES EN CAS D’AGRESSION DE L’ADHÉRENT LORS DE L’EXERCICE DE SA PROFESSION"
+   },
+   {
+    "page": 44,
+    "doc": "cg",
+    "citation": "FILASSISTANCE prend en charge 5 entretiens téléphoniques maximum par année civile."
+   },
+   {
+    "page": 41,
+    "doc": "cg",
+    "citation": "FILASSISTANCE prend en charge 5 entretiens téléphoniques par année civile."
+   },
+   {
+    "page": 34,
+    "doc": "cg",
+    "citation": "en cas d’urgence médicale, le Bénéficiaire doit appeler en priorité son médecin traitant, les pompiers ou les services médicaux d’urgence (SAMU 15)."
+   },
+   {
+    "page": 25,
+    "doc": "cg",
+    "citation": "établissements ou unités psychiatriques"
+   },
+   {
+    "page": 34,
+    "doc": "cg",
+    "citation": "Les informations fournies ne peuvent se substituer à une consultation médicale et ne peuvent donner lieu à une quelconque prescription."
+   }
+  ]
+ }
+]

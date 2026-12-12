@@ -1,0 +1,62 @@
+[
+ {
+  "id": 1,
+  "question": "Mon client est médecin libéral, en GPM Variance. Son dentiste lui propose deux implants. Qu'est-ce que le contrat lui rembourse, et que se passe-t-il s'il ajoute un renfort ?"
+ },
+ {
+  "id": 2,
+  "question": "Adhérent en GPM Excellence, 52 ans, il veut des verres progressifs (hors 100 % Santé) avec une monture à 250 €. Combien peut-il être remboursé et quand pourra-t-il renouveler ?"
+ },
+ {
+  "id": 3,
+  "question": "Mon client est en GPM Variance « avec un renfort », m'a-t-il dit. Il va être hospitalisé 12 jours en clinique en chambre particulière. Combien par jour ? Et si c'était pour un accouchement de sa femme ?"
+ },
+ {
+  "id": 4,
+  "question": "Un adhérent en GPM Variance a fait 5 séances d'ostéopathe cette année. Combien va-t-il toucher ?"
+ },
+ {
+  "id": 5,
+  "question": "Médecin libéral de 50 ans en GPM Excellence +. Son père, 79 ans, vit chez lui. Peut-il l'assurer et combien seraient remboursés des appareils auditifs classe II ?"
+ },
+ {
+  "id": 6,
+  "question": "Sa fille de 12 ans commence un traitement d'orthodontie accepté par la Sécurité sociale. Il est en GPM Variance. Combien va-t-il toucher en euros par semestre ?"
+ },
+ {
+  "id": 7,
+  "question": "Un prospect me demande ce que la complémentaire ne lui remboursera jamais, quelle que soit la formule. Et ses soins faits à l'étranger pendant ses vacances ?"
+ },
+ {
+  "id": 8,
+  "question": "Étudiante en pharmacie, en GPM Variance Étudiants. Elle veut changer ses lunettes (verres simples) et envisage une chirurgie de la myopie. Qu'est-ce qui est prévu ?"
+ },
+ {
+  "id": 9,
+  "question": "Un étudiant en médecine malentendant hésite entre les trois formules Étudiants. Combien pour une aide auditive classe II dans chacune ?"
+ },
+ {
+  "id": 10,
+  "question": "J'ai un interne de 28 ans. Peut-il prendre une formule GPM Étudiants, ou doit-il aller sur la Nouvelle Offre Madelin ? Y a-t-il une limite d'âge pour les Étudiants ?"
+ },
+ {
+  "id": 11,
+  "question": "Médecin généraliste libéral (TNS), marié, sa femme a sa propre Sécurité sociale, ils ont 4 enfants fiscalement à charge. Qui peut-il assurer, avec quels justificatifs, et combien de cotisations enfants paiera-t-il ?"
+ },
+ {
+  "id": 12,
+  "question": "Mon client quitte sa mutuelle actuelle pour la Nouvelle Offre. Y a-t-il des délais de carence, et peut-on les supprimer ?"
+ },
+ {
+  "id": 13,
+  "question": "Un médecin de 68 ans, adhérent en GPM Variance depuis 10 ans, veut monter en GPM Excellence. C'est possible ? Sinon quelles options ?"
+ },
+ {
+  "id": 14,
+  "question": "Adhérente en GPM Excellence + depuis le 1er mars 2025. Elle divorce cette année (2026) et veut descendre en GPM Variance pour faire des économies. À partir de quand ?"
+ },
+ {
+  "id": 15,
+  "question": "Un adhérent dont le contrat a pris effet le 1er mai 2025 veut partir à la concurrence maintenant (décembre 2026). Comment et quand ?"
+ }
+]

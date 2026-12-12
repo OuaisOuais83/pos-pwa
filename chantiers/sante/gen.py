@@ -27,7 +27,7 @@ for f in F:
          "## Questions couvertes"] + [f"- {q}" for q in f["questions"]] + ["","## Ce que disent les CG",""]
     for it in f["items"]:
         t, page, label, quote = it[:4]; k = it[4] if len(it) > 4 else "cg"
-        L += [t,"",f"> [!quote] [[{PDFS[k][0]}#page={page}|{label}]]",f"> {quote}",""]
+        L += [t,"",f"> [!quote] [[{PDFS[k][0]}#page={page}|{label}]]","> " + quote.replace("\n", "\n> "),""]
     if f.get("ambigu"): L += ["## Points ambigus (ne pas trancher seul)"] + [f"- {a}" for a in f["ambigu"]] + [""]
     if f.get("nondit"): L += ["## Ce que les CG ne disent pas"] + [f"- {a}" for a in f["nondit"]] + [""]
     L += ["## À demander à l'adhérent"] + [f"- {a}" for a in f["ademander"]] + [""]
