@@ -22,6 +22,7 @@ Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe �
 - Fiches sourcées : chaque affirmation s'appuie sur une citation \`> [!quote] [[….pdf#page=N|Art. X, p. N]]\` suivie du texte exact ; après écriture, lancer \`verifier\` et corriger jusqu'à « conforme ».
 - Jamais de données de santé d'un contact dans le coffre.
 - Dates au format AAAA-MM-JJ, fuseau Europe/Paris.
+- MAIL D'ADHÉRENT / QUEL SERVICE : quand Stive colle un mail d'adhérent ou demande à qui s'adresser (remboursement, devis, sinistre, RIB, résiliation, réclamation…), lire « CRM GPM/Métier/Services GPM, quel mail pour quelle demande.md » et donner le bon service, la bonne adresse et un projet de réponse.
 - RAPIDITÉ : chaque appel d'outil rallonge la réponse. Question produit, garanties, CG, caisses, fiscalité, argumentaire → \`repondre\` d'abord : il renvoie directement les passages utiles (fiches sourcées, textes intégraux avec page) et suffit le plus souvent. Question sur des personnes → \`dossier_contact\` (fiche + derniers échanges en un appel). Qui rappeler / quoi faire aujourd'hui → \`etat_crm\` seul (il inclut le dernier échange des contacts à relancer). N'enchaîne \`chercher\`/\`lire\` que si ces outils ne suffisent pas. Réponses courtes par défaut.`;
 
 const text = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
