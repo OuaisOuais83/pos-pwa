@@ -9,6 +9,7 @@ import { isPdf, pdfPages, readPdf } from "./pdf.js";
 import { pdfToMarkdown, verifierFiche, estValidee, motifsNonProuvee } from "./fiches.js";
 import { etatCrm, todayParis, CRM_ROOT } from "./crm.js";
 import { classer } from "./repondre.js";
+import { USAGES, deviner, repondreVente, DOSSIER_LIVRE, DOSSIER_PLAYBOOK, DOSSIER_COPILOTE } from "./vente.js";
 
 const INSTRUCTIONS = `Connecteur du coffre Obsidian « Vie » de Stive (synchronisé par Obsidian Sync : ce que tu écris arrive sur son iPhone, son iPad et son Mac).
 Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe ».
@@ -23,7 +24,9 @@ Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe �
 - Jamais de données de santé d'un contact dans le coffre.
 - Dates au format AAAA-MM-JJ, fuseau Europe/Paris.
 - MAIL D'ADHÉRENT / QUEL SERVICE : quand Stive colle un mail d'adhérent ou demande à qui s'adresser (remboursement, devis, sinistre, RIB, résiliation, réclamation…), lire « CRM GPM/Métier/Services GPM, quel mail pour quelle demande.md » et donner le bon service, la bonne adresse et un projet de réponse.
-- RAPIDITÉ : chaque appel d'outil rallonge la réponse. Question produit, garanties, CG, caisses, fiscalité, argumentaire → \`repondre\` d'abord : il renvoie directement les passages utiles (fiches sourcées, textes intégraux avec page) et suffit le plus souvent. Question sur des personnes → \`dossier_contact\` (fiche + derniers échanges en un appel). Qui rappeler / quoi faire aujourd'hui → \`etat_crm\` seul (il inclut le dernier échange des contacts à relancer). N'enchaîne \`chercher\`/\`lire\` que si ces outils ne suffisent pas. Réponses courtes par défaut.`;
+- VENTE (objection, découverte, argumentation, prix, conclusion, phoning, préparation d'un rendez-vous) → \`repondre\` avec usage « vente ». Stive veut un raisonnement sur sa situation, pas une réplique toute faite. Partir des fiches du livre d'Aguilar : situer l'étape de la vente où ça coince (une objection vient souvent d'une découverte incomplète ou d'un manque de confiance), dire ce que le client exprime probablement, puis la démarche, et une formulation avec les mots de Stive. Respecter ce que les fiches marquent « à écarter ». Leur maturité « Brouillon » n'empêche pas de s'en servir : c'est de la méthode, pas du contrat. Citer la fiche du livre utilisée.
+- COPILOTE : « CRM GPM/Playbook/Copilote » contient les phrases courtes que l'app souffle pendant un appel en direct. Usage « copilote » seulement si Stive parle de l'app ou demande ces phrases ; ailleurs, elles appauvrissent la réponse. Ces notes sont générées depuis l'app : pour les changer, modifier l'app puis les régénérer.
+- RAPIDITÉ : chaque appel d'outil rallonge la réponse. Question produit, garanties, CG, caisses, fiscalité → \`repondre\` d'abord : il renvoie directement les passages utiles (fiches sourcées, textes intégraux avec page) et suffit le plus souvent. Question sur des personnes → \`dossier_contact\` (fiche + derniers échanges en un appel). Qui rappeler / quoi faire aujourd'hui → \`etat_crm\` seul (il inclut le dernier échange des contacts à relancer). N'enchaîne \`chercher\`/\`lire\` que si ces outils ne suffisent pas. Réponses courtes par défaut ; un conseil de vente prend la place que demande le raisonnement.`;
 
 const text = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
 const json = (v: unknown) => text(JSON.stringify(v, null, 1));
@@ -504,26 +507,33 @@ export function buildServer(): McpServer {
     {
       title: "Répondre à une question (en un appel)",
       description:
-        "À utiliser EN PREMIER pour toute question sur les produits, garanties, conditions générales, caisses, fiscalité, profils ou argumentaires. " +
-        "Prend la question telle quelle (langage naturel, plusieurs mots-clés possibles) et renvoie directement les sections les plus pertinentes des notes : " +
-        "fiches sourcées (avec leurs citations et leur maturité), synthèses, et textes intégraux des CG (une section = une page, numéro de page fourni). " +
-        "Suffit le plus souvent : pas besoin d'enchaîner chercher puis lire.",
+        "Premier outil pour une question sur les produits, garanties, conditions générales, caisses, fiscalité, profils, ou sur la vente. " +
+        "Prend la question telle quelle, en langage naturel. Usage « produit » : renvoie les sections les plus pertinentes des fiches sourcées (citations et maturité), " +
+        "des synthèses et des textes intégraux des CG (numéro de page fourni). Usage « vente » : renvoie en entier les deux fiches du livre « Vendeur d'élite » les plus proches, " +
+        "la liste des autres, et la matière GPM du Playbook. Usage « copilote » : renvoie les phrases courtes de l'app d'appel. " +
+        "Les usages ne se mélangent pas : pour une question qui touche à la vente et à un contrat, faire un appel par usage.",
       inputSchema: {
         question: z.string().min(3).describe("La question, ex : « Sérénité revenus délai de carence maladie suppression »"),
-        dossier: z.string().default("CRM GPM/Métier").describe("Dossier où chercher ; « CRM GPM » pour inclure le Playbook"),
+        dossier: z.string().default("CRM GPM/Métier").describe("Dossier où chercher (usage « produit » seulement)"),
+        usage: z.enum(USAGES).default("auto").describe("« vente » = conseil, objection, méthode, préparation de rendez-vous ; « produit » = contrat, garantie, caisse, fiscalité ; « copilote » = phrases de l'app d'appel ; « auto » = deviné d'après la question"),
         max_sections: z.number().int().min(1).max(15).default(6),
       },
       annotations: { readOnlyHint: true },
     },
-    async ({ question, dossier, max_sections }) => {
+    async ({ question, dossier, usage, max_sections }) => {
       try {
-        const out = await withVault(async () => {
+        const lireDossier = async (d: string) => {
           const docs = [];
-          for (const p of await walk(await resolveInVault(dossier))) {
+          for (const p of await walk(await resolveInVault(d))) {
             if (p.endsWith(".md")) docs.push({ chemin: toRel(p), texte: await readText(p) });
           }
-          return classer(docs, question, max_sections);
-        });
+          return docs;
+        };
+        const reel = usage === "auto" ? deviner(question) : usage;
+        if (reel === "vente") {
+          return text(await withVault(async () => repondreVente(await lireDossier(DOSSIER_LIVRE), await lireDossier(DOSSIER_PLAYBOOK), question)));
+        }
+        const out = await withVault(async () => classer(await lireDossier(reel === "copilote" ? DOSSIER_COPILOTE : dossier), question, max_sections));
         if (!out.sections.length) return text(`Rien trouvé pour « ${question} » (termes : ${out.termes.join(", ") || "aucun"}). Essayer \`chercher\` avec un mot précis.`);
         const blocs = out.sections.map(
           (s) =>
