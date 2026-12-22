@@ -9,7 +9,7 @@ import { isPdf, pdfPages, readPdf } from "./pdf.js";
 import { pdfToMarkdown, verifierFiche, estValidee, motifsNonProuvee } from "./fiches.js";
 import { etatCrm, todayParis, CRM_ROOT } from "./crm.js";
 import { classer } from "./repondre.js";
-import { USAGES, deviner, repondreVente, DOSSIER_LIVRE, DOSSIER_PLAYBOOK, DOSSIER_COPILOTE } from "./vente.js";
+import { USAGES, deviner, repondreVente, DOSSIER_LIVRE, DOSSIER_PLAYBOOK, DOSSIER_COPILOTE, NOTE_RDV } from "./vente.js";
 
 const INSTRUCTIONS = `Connecteur du coffre Obsidian « Vie » de Stive (synchronisé par Obsidian Sync : ce que tu écris arrive sur son iPhone, son iPad et son Mac).
 Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe ».
@@ -24,7 +24,8 @@ Deux espaces : « CRM GPM » (CRM commercial prévoyance GPM) et « Garde-robe �
 - Jamais de données de santé d'un contact dans le coffre.
 - Dates au format AAAA-MM-JJ, fuseau Europe/Paris.
 - MAIL D'ADHÉRENT / QUEL SERVICE : quand Stive colle un mail d'adhérent ou demande à qui s'adresser (remboursement, devis, sinistre, RIB, résiliation, réclamation…), lire « CRM GPM/Métier/Services GPM, quel mail pour quelle demande.md » et donner le bon service, la bonne adresse et un projet de réponse.
-- VENTE (objection, découverte, argumentation, prix, conclusion, phoning, préparation d'un rendez-vous) → \`repondre\` avec usage « vente ». Stive veut un raisonnement sur sa situation, pas une réplique toute faite. Partir des fiches du livre d'Aguilar : situer l'étape de la vente où ça coince (une objection vient souvent d'une découverte incomplète ou d'un manque de confiance), dire ce que le client exprime probablement, puis la démarche, et une formulation avec les mots de Stive. Respecter ce que les fiches marquent « à écarter ». Leur maturité « Brouillon » n'empêche pas de s'en servir : c'est de la méthode, pas du contrat. Citer la fiche du livre utilisée.
+- VENTE (objection, découverte, argumentation, prix, conclusion, phoning, préparation d'un rendez-vous) → \`repondre\` avec usage « vente ». Stive veut un raisonnement sur sa situation, pas une réplique toute faite. Partir des fiches du livre d'Aguilar : situer l'étape de la vente où ça coince (une objection vient souvent d'une découverte incomplète ou d'un manque de confiance), dire ce que le client exprime probablement, puis la démarche, et une formulation avec les mots de Stive. Respecter ce que les fiches marquent « à écarter ». Leur maturité « Brouillon » n'empêche pas de s'en servir : c'est de la méthode, pas du contrat. Citer la fiche du livre utilisée. La méthode d'Aguilar prime : si une autre note de vente s'en écarte, suivre le livre et le signaler.
+- À DIRE EN RENDEZ-VOUS : « CRM GPM/À dire en rendez-vous.md » est le pense-bête de Stive. Quand Stive dit une chose à ne pas oublier en rendez-vous, l'y ajouter dans la section de la situation (en créer une si besoin), avec ses idées, la formulation et ce qui est à vérifier, sans nom de client ni donnée de santé. La relire pour préparer un rendez-vous. Quand Stive demande de comparer avec un enregistrement (Granola), dire ce qui a été dit, oublié, et ce qui a fait réagir le client, puis ajouter une ligne à « Retours après rendez-vous ».
 - COPILOTE : « CRM GPM/Playbook/Copilote » contient les phrases courtes que l'app souffle pendant un appel en direct. Usage « copilote » seulement si Stive parle de l'app ou demande ces phrases ; ailleurs, elles appauvrissent la réponse. Ces notes sont générées depuis l'app : pour les changer, modifier l'app puis les régénérer.
 - RAPIDITÉ : chaque appel d'outil rallonge la réponse. Question produit, garanties, CG, caisses, fiscalité → \`repondre\` d'abord : il renvoie directement les passages utiles (fiches sourcées, textes intégraux avec page) et suffit le plus souvent. Question sur des personnes → \`dossier_contact\` (fiche + derniers échanges en un appel). Qui rappeler / quoi faire aujourd'hui → \`etat_crm\` seul (il inclut le dernier échange des contacts à relancer). N'enchaîne \`chercher\`/\`lire\` que si ces outils ne suffisent pas. Réponses courtes par défaut ; un conseil de vente prend la place que demande le raisonnement.`;
 
@@ -531,7 +532,10 @@ export function buildServer(): McpServer {
         };
         const reel = usage === "auto" ? deviner(question) : usage;
         if (reel === "vente") {
-          return text(await withVault(async () => repondreVente(await lireDossier(DOSSIER_LIVRE), await lireDossier(DOSSIER_PLAYBOOK), question)));
+          return text(await withVault(async () => {
+            const noteRdv = await readText(await resolveInVault(NOTE_RDV)).then((texte) => ({ chemin: NOTE_RDV, texte }), () => undefined);
+            return repondreVente(await lireDossier(DOSSIER_LIVRE), await lireDossier(DOSSIER_PLAYBOOK), question, noteRdv);
+          }));
         }
         const out = await withVault(async () => classer(await lireDossier(reel === "copilote" ? DOSSIER_COPILOTE : dossier), question, max_sections));
         if (!out.sections.length) return text(`Rien trouvé pour « ${question} » (termes : ${out.termes.join(", ") || "aucun"}). Essayer \`chercher\` avec un mot précis.`);

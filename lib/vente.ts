@@ -8,6 +8,8 @@ import { classer, termes, type Doc } from "./repondre.js";
 export const DOSSIER_LIVRE = "CRM GPM/Formation/Vendeur d'élite";
 export const DOSSIER_PLAYBOOK = "CRM GPM/Playbook";
 export const DOSSIER_COPILOTE = "CRM GPM/Playbook/Copilote";
+/** Pense-bête personnel de Stive, hors des dossiers partagés aux collègues. */
+export const NOTE_RDV = "CRM GPM/À dire en rendez-vous.md";
 export const USAGES = ["auto", "produit", "vente", "copilote"] as const;
 export type Usage = (typeof USAGES)[number];
 
@@ -92,7 +94,7 @@ function ficheLisible(doc: Doc): string {
   return `### ${doc.chemin}\n${corps}`;
 }
 
-export function repondreVente(livre: Doc[], playbook: Doc[], question: string): string {
+export function repondreVente(livre: Doc[], playbook: Doc[], question: string, noteRdv?: Doc): string {
   const rang = classerLivre(livre, question);
   const retenues = rang.filter((r, i) => i < 2 && r.score > 0);
   // Les rebonds (quel signal ouvre quel produit) n'existent que dans les notes du Copilote : seulement si on en parle.
@@ -105,7 +107,12 @@ export function repondreVente(livre: Doc[], playbook: Doc[], question: string): 
     .map((d) => nomDe(d.chemin).replace(/^Vendeur d'élite /, ""))
     .sort((a, b) => a.localeCompare(b, "fr", { numeric: true }));
 
+  // La logique d'ensemble du livre part avec chaque réponse : deux fiches isolées ne disent pas où la vente a coincé.
+  const index = livre.find((d) => /\(index\)/.test(d.chemin));
+  const logique = index && sections(index.texte).find((s) => s.titre.startsWith("La logique d'Aguilar"))?.texte;
+
   const blocs = [
+    ...(logique ? [`## La logique d'ensemble (${index!.chemin})\n${logique}`] : []),
     "## 1. Le livre (Vendeur d'élite, M. Aguilar) : base du raisonnement",
     retenues.length ? retenues.map((r) => ficheLisible(r.doc)).join("\n\n") : "Aucune fiche ne ressort : choisir dans la liste ci-dessous et l'ouvrir avec `lire`.",
     `Autres fiches du livre, à ouvrir avec \`lire\` si la situation relève d'une autre étape de la vente (« ${DOSSIER_LIVRE}/Vendeur d'élite <titre>.md ») : ${plan.join(" ; ")}`,
@@ -115,6 +122,16 @@ export function repondreVente(livre: Doc[], playbook: Doc[], question: string): 
       "## 2. Matière GPM (Playbook) : pour adapter au métier, sans remplacer le raisonnement",
       ...matiere.map((s) => `### ${s.chemin} › ${s.titre}\n${s.texte}`),
     );
+  // Entière pour préparer un rendez-vous ou parler du prix (seule situation qu'elle couvre au départ) ; sinon signalée.
+  const q = stripAccents(question);
+  if (noteRdv) {
+    const utile = (/\b(rdv|rendez-vous)\b/.test(q) && !/prise de (rdv|rendez-vous)/.test(q)) || /\b(trop cher|paie trop|prix|budget)/.test(q);
+    blocs.push(
+      utile
+        ? `## 3. Ce que Stive veut penser à dire (${NOTE_RDV})\n${splitFrontmatter(noteRdv.texte).body.trim()}`
+        : `Pense-bête de Stive pour ses rendez-vous : « ${NOTE_RDV} ».`,
+    );
+  }
   blocs.push(
     "Non inclus : les phrases courtes du Copilote (`repondre` avec usage « copilote ») et les faits de contrat ou de caisse (usage « produit »).",
   );
