@@ -23,7 +23,8 @@ const SITUATIONS: [RegExp, string[]][] = [
   [/\b(objection|(me|m'a|il|elle|client|medecin|praticien|adherent|prospect) (dit|repond|sort)|deja (assure|couvert|equipe|un contrat)|reflechir|hesite|attendre|relance|(sa femme|son mari|conjoint|associe|comptable)|pas (interesse|besoin|confiance)|mefian\w*)/, ["2.7"]],
   [/\b(pas le temps|rappele[zr]|(un|une|la|par) (doc|documentation|mail)|deja (assure|couvert)|pas interesse|au telephone|en phoning|raccroche)/, ["1.5"]],
   [/\b(accroche|phoning|appel a froid|debut d'appel|me presenter)/, ["1.3", "1.4"]],
-  [/\b(trop cher|moins cher|le prix|budget)/, ["3.2", "2.6"]],
+  [/\b(trop cher|moins cher|budget)/, ["3.2"]],
+  [/\b(annoncer|presenter|donner) (le|mon|un) (prix|tarif)/, ["2.6"]],
 ];
 
 /** Usage réel quand Claude laisse « auto ». */
@@ -49,6 +50,9 @@ function sections(texte: string): { titre: string; texte: string }[] {
     });
 }
 
+/** Mots de la question qui n'indiquent aucune étape de la vente (« que répondre » n'est pas « Répondre à c'est trop cher »). */
+const BANALS = new Set(["trop", "repondre", "reponds", "client", "dit", "objection"]);
+
 /** Fiches du livre de la plus à la moins pertinente. Titre et « Questions auxquelles répond cette fiche » pèsent plus que le corps. */
 export function classerLivre(docs: Doc[], question: string): { doc: Doc; score: number }[] {
   const fiches = docs
@@ -59,7 +63,7 @@ export function classerLivre(docs: Doc[], question: string): { doc: Doc; score: 
       const phrase = s.find((x) => x.titre.startsWith("En une phrase"))?.texte ?? "";
       return { doc, titre: stripAccents(nomDe(doc.chemin).replace(/^Vendeur d'élite /, "")), questions: stripAccents(q + " " + phrase), corps: stripAccents(doc.texte) };
     });
-  const ts = termes(question);
+  const ts = termes(question).filter((x) => !BANALS.has(x));
   const q = stripAccents(question).replace(/’/g, "'");
   const remontees = SITUATIONS.filter(([re]) => re.test(q)).flatMap(([, n]) => n);
   return fiches
@@ -91,7 +95,9 @@ function ficheLisible(doc: Doc): string {
 export function repondreVente(livre: Doc[], playbook: Doc[], question: string): string {
   const rang = classerLivre(livre, question);
   const retenues = rang.filter((r, i) => i < 2 && r.score > 0);
-  const terrain = playbook.filter((d) => !d.chemin.startsWith(DOSSIER_COPILOTE) || /Rebonds produit/.test(d.chemin));
+  // Les rebonds (quel signal ouvre quel produit) n'existent que dans les notes du Copilote : seulement si on en parle.
+  const rebond = /\b(rebond|signa(l|ux))/.test(stripAccents(question));
+  const terrain = playbook.filter((d) => !d.chemin.startsWith(DOSSIER_COPILOTE) || (rebond && /Rebonds produit/.test(d.chemin)));
   const matiere = classer(terrain, question, 2, 3_500).sections;
   const pris = new Set(retenues.map((r) => r.doc.chemin));
   const plan = livre
