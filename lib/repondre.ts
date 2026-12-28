@@ -27,6 +27,10 @@ export function termes(question: string): string[] {
 
 /** Transcriptions brutes de formations : de l'oral, long et approximatif. */
 export const estTranscription = (chemin: string) => /\/Formations enregistrées\/Transcriptions\//i.test(chemin.normalize("NFC"));
+/** Tout ce qui vient d'une formation orale (synthèses comprises). */
+const estOral = (chemin: string) => /\/Formations enregistrées\//i.test(chemin.normalize("NFC"));
+/** « RCP » dans la question retrouve aussi les fiches nommées « RC Pro ». */
+const contient = (norm: string, t: string) => norm.includes(t) || (t === "rcp" && norm.includes("rc pro"));
 /** La question porte sur ce qui a été dit en formation : les transcriptions passent alors au premier plan. */
 const VEUT_ORAL = /\b(transcriptions?|enregistrements?|enregistree?s?|formateurs?|formatrices?|granola|formations?)\b/;
 
@@ -125,16 +129,16 @@ export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000
   if (!ts.length) return { termes: ts, sections: [], autres: [] };
   const toutes: S[] = docs.flatMap((d) => sectionsDe(d).map((s) => ({ ...s, score: 0 })));
   const n = toutes.length || 1;
-  const idf = new Map(ts.map((t) => [t, Math.log(1 + n / (1 + toutes.filter((s) => s.norm.includes(t) || s.normChemin.includes(t)).length))]));
+  const idf = new Map(ts.map((t) => [t, Math.log(1 + n / (1 + toutes.filter((s) => contient(s.norm, t) || contient(s.normChemin, t)).length))]));
   const oral = VEUT_ORAL.test(stripAccents(question).toLowerCase());
   for (const s of toutes) {
     let score = 0;
     let trouves = 0;
     for (const t of ts) {
       const w = idf.get(t)!;
-      const dansTexte = s.norm.includes(t);
+      const dansTexte = contient(s.norm, t);
       if (dansTexte) trouves++;
-      score += (dansTexte ? w : 0) + (s.normTitre.includes(t) ? w : 0) + (s.normChemin.includes(t) ? 1.5 * w : 0);
+      score += (dansTexte ? w : 0) + (contient(s.normTitre, t) ? w : 0) + (contient(s.normChemin, t) ? 1.5 * w : 0);
     }
     if (!trouves) {
       s.score = 0;
@@ -147,6 +151,7 @@ export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000
     if (s.page === undefined && !estTranscription(s.chemin)) score *= 1.3;
     // L'oral ne passe pas devant les fiches, sauf si on le demande.
     if (estTranscription(s.chemin) && !oral) score *= 0.3;
+    else if (estOral(s.chemin) && !oral) score *= 0.6;
     s.score = Math.round(score * 100) / 100;
   }
   const tri = toutes.filter((s) => s.score > 0).sort((a, b) => b.score - a.score);
