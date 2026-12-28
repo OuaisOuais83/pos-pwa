@@ -13,6 +13,7 @@ import path from "node:path";
 import { createRequire } from "node:module";
 import { marked } from "marked";
 import { splitFrontmatter, parseProps, stripAccents } from "./markdown.js";
+import { estTranscription } from "./repondre.js";
 
 const require = createRequire(import.meta.url);
 
@@ -305,7 +306,9 @@ export async function chercher(q: unknown): Promise<Trouve[]> {
   const out: Trouve[] = [];
   const entrees = (await lister()).filter((e) => e.genre === "note");
   // Les fiches d'abord, le texte intégral des conditions générales ensuite.
-  entrees.sort((a, b) => Number(a.type === "texte-integral") - Number(b.type === "texte-integral"));
+  // Les transcriptions de formations (oral) en dernier.
+  const rang = (e: Entree) => (estTranscription(`/${e.chemin}`) ? 2 : e.type === "texte-integral" ? 1 : 0);
+  entrees.sort((a, b) => rang(a) - rang(b));
   for (const e of entrees) {
     const { body } = splitFrontmatter(nfc(await fs.readFile(path.join(root, e.chemin), "utf8")));
     let page: number | undefined;

@@ -25,6 +25,11 @@ export function termes(question: string): string[] {
   return [...out];
 }
 
+/** Transcriptions brutes de formations : de l'oral, long et approximatif. */
+export const estTranscription = (chemin: string) => /\/Formations enregistrées\/Transcriptions\//i.test(chemin.normalize("NFC"));
+/** La question porte sur ce qui a été dit en formation : les transcriptions passent alors au premier plan. */
+const VEUT_ORAL = /\b(transcriptions?|enregistrements?|enregistree?s?|formateurs?|formatrices?|granola|formations?)\b/;
+
 export type Doc = { chemin: string; texte: string };
 export type Section = {
   chemin: string;
@@ -121,6 +126,7 @@ export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000
   const toutes: S[] = docs.flatMap((d) => sectionsDe(d).map((s) => ({ ...s, score: 0 })));
   const n = toutes.length || 1;
   const idf = new Map(ts.map((t) => [t, Math.log(1 + n / (1 + toutes.filter((s) => s.norm.includes(t) || s.normChemin.includes(t)).length))]));
+  const oral = VEUT_ORAL.test(stripAccents(question).toLowerCase());
   for (const s of toutes) {
     let score = 0;
     let trouves = 0;
@@ -138,14 +144,18 @@ export function classer(docs: Doc[], question: string, max = 6, plafond = 14_000
     score *= 0.5 + trouves / ts.length;
     if (s.maturite === "Validé") score *= 1.15;
     // Les fiches et synthèses (courtes, déjà sourcées) passent avant les pages brutes des CG.
-    if (s.page === undefined) score *= 1.3;
+    if (s.page === undefined && !estTranscription(s.chemin)) score *= 1.3;
+    // L'oral ne passe pas devant les fiches, sauf si on le demande.
+    if (estTranscription(s.chemin) && !oral) score *= 0.3;
     s.score = Math.round(score * 100) / 100;
   }
   const tri = toutes.filter((s) => s.score > 0).sort((a, b) => b.score - a.score);
   const sections: Section[] = [];
   let total = 0;
+  let transcrits = 0;
   for (const s of tri) {
     if (sections.length >= max) break;
+    if (estTranscription(s.chemin) && ++transcrits > (oral ? 3 : 1)) continue;
     const texte = s.texte.length > 5_000 ? extraits(s.texte, s.norm, ts) : s.texte;
     if (total + texte.length > plafond && sections.length) break;
     total += texte.length;
